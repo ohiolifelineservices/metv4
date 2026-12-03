@@ -1,0 +1,524 @@
+marketKey,city,state,canonicalPath,existingMarket,archiveQuality,directZIPCount,primaryZIPCount,primaryReportedZIPLocationSum,allAssociatedZIPLocationSumNonAdditive,highestZIPPercent,lowestZIPPercent,ZIPComparisonRows,censusMatch,externalContextArchived,externalSourceCount,externalSourcesReverified,publicationStatus
+glendale-az,Glendale,AZ,/city/glendale-az,False,INDEX_CANDIDATE,2,2,3357,3357,11.067,10.407,2,True,True,2,False,hold-pending-eligibility-and-editorial-review
+phoenix-az,Phoenix,AZ,/city/phoenix-az,False,EDITORIAL_EVIDENCE_HOLD,3,0,0,32,0.13,0.033,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+prescott-az,Prescott,AZ,/city/prescott-az,False,INDEX_CANDIDATE,2,2,123,123,0.831,0.201,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+williamson-az,Williamson,AZ,/city/williamson-az,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,23,0.204,0.204,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+arvada-co,Arvada,CO,/city/arvada-co,False,INDEX_CANDIDATE,1,1,599,599,5.956,5.956,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+black-forest-co,Black Forest,CO,/city/black-forest-co,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,72,0.733,0.733,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+cimarron-hills-co,Cimarron Hills,CO,/city/cimarron-hills-co,False,INDEX_CANDIDATE,1,1,3770,3770,47.697,47.697,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+colorado-springs-co,Colorado Springs,CO,/city/colorado-springs,True,INDEX_CANDIDATE,12,11,31278,35048,77.018,0.833,12,True,True,3,False,existing-retain
+westminster-co,Westminster,CO,/city/westminster-co,False,INDEX_CANDIDATE,1,1,3971,3971,42.075,42.075,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+shelton-ct,Shelton,CT,/city/shelton-ct,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.023,0.023,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+alafaya-fl,Alafaya,FL,/city/alafaya-fl,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,27,0.152,0.152,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+altamonte-springs-fl,Altamonte Springs,FL,/city/altamonte-springs,True,INDEX_CANDIDATE,2,2,5824,5824,64.756,17.916,2,True,True,1,False,existing-retain
+apopka-fl,Apopka,FL,/city/apopka,True,INDEX_CANDIDATE,2,2,9269,9269,32.933,15.43,2,True,True,1,False,existing-retain
+black-hammock-fl,Black Hammock,FL,/city/black-hammock-fl,False,INDEX_CANDIDATE,1,1,420,420,2.047,2.047,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+bunnell-fl,Bunnell,FL,/city/bunnell-fl,False,INDEX_CANDIDATE,1,1,674,674,13.115,13.115,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+casselberry-fl,Casselberry,FL,/city/casselberry-fl,False,INDEX_CANDIDATE,1,1,3335,3335,27.704,27.704,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+daytona-beach-fl,Daytona Beach,FL,/city/daytona-beach,True,INDEX_CANDIDATE,4,3,3725,7569,40.251,0.548,4,True,True,1,False,existing-retain
+fern-park-fl,Fern Park,FL,/city/fern-park-fl,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.055,0.055,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+flagler-beach-fl,Flagler Beach,FL,/city/flagler-beach,True,INDEX_CANDIDATE,1,1,461,461,9.041,9.041,1,True,False,0,False,existing-retain
+goldenrod-fl,Goldenrod,FL,/city/goldenrod-fl,False,INDEX_CANDIDATE,1,1,2697,2697,19.806,19.806,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+horizon-west-fl,Horizon West,FL,/city/horizon-west-fl,False,INDEX_CANDIDATE,1,1,3757,3757,10.721,10.721,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+liberty-triangle-fl,Liberty Triangle,FL,/city/liberty-triangle-fl,False,INDEX_CANDIDATE,1,1,4020,4020,26.607,26.607,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+longwood-fl,Longwood,FL,/city/longwood,True,INDEX_CANDIDATE,1,1,698,698,7.18,7.18,1,True,False,0,False,existing-retain
+maitland-fl,Maitland,FL,/city/maitland,True,INDEX_CANDIDATE,1,1,526,526,7.825,7.825,1,True,False,0,False,existing-retain
+marion-oaks-fl,Marion Oaks,FL,/city/marion-oaks-fl,False,INDEX_CANDIDATE,1,1,4867,4867,39.998,39.998,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+new-smyrna-beach-fl,New Smyrna Beach,FL,/city/new-smyrna-beach-fl,False,INDEX_CANDIDATE,1,1,159,159,0.978,0.978,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+ocala-fl,Ocala,FL,/city/ocala-fl,False,INDEX_CANDIDATE,3,3,5502,5502,36.464,10.654,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+ocoee-fl,Ocoee,FL,/city/ocoee-fl,False,INDEX_CANDIDATE,1,1,307,307,2.029,2.029,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+on-top-of-the-world-fl,On Top of the World,FL,/city/on-top-of-the-world-fl,False,INDEX_CANDIDATE,1,1,194,194,1.182,1.182,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+orlando-fl,Orlando,FL,/city/orlando,True,INDEX_CANDIDATE,1,1,1081,1081,11.55,11.55,1,True,False,0,False,existing-retain
+ormond-beach-fl,Ormond Beach,FL,/metronet/ormond-beach,True,INDEX_CANDIDATE,1,1,10021,10021,39.703,39.703,1,True,True,1,False,existing-retain
+palm-coast-fl,Palm Coast,FL,/city/palm-coast,True,INDEX_CANDIDATE,2,2,28771,28771,65.692,59.922,2,True,True,2,False,existing-retain
+pine-hills-fl,Pine Hills,FL,/city/pine-hills-fl,False,INDEX_CANDIDATE,1,1,2194,2194,17.129,17.129,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+port-orange-fl,Port Orange,FL,/city/port-orange,True,INDEX_CANDIDATE,3,3,10158,10158,45.629,14.651,3,True,True,1,False,existing-retain
+silver-springs-fl,Silver Springs,FL,/city/silver-springs-fl,False,INDEX_CANDIDATE,1,1,324,324,5.405,5.405,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+silver-springs-shores-fl,Silver Springs Shores,FL,/city/silver-springs-shores-fl,False,INDEX_CANDIDATE,1,1,407,407,2.954,2.954,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+south-daytona-fl,South Daytona,FL,/city/south-daytona,True,INDEX_CANDIDATE,1,1,3844,3844,40.251,40.251,1,True,True,1,False,existing-retain
+tallahassee-fl,Tallahassee,FL,/metronet/tallahassee,True,INDEX_CANDIDATE,11,11,60610,60610,89.362,12.474,11,True,True,1,False,existing-retain
+university-fl,University,FL,/city/university-fl,False,INDEX_CANDIDATE,1,1,2248,2248,21.011,21.011,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+wekiwa-springs-fl,Wekiwa Springs,FL,/city/wekiwa-springs-fl,False,INDEX_CANDIDATE,1,1,5362,5362,52.548,52.548,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+winter-springs-fl,Winter Springs,FL,/city/winter-springs-fl,False,INDEX_CANDIDATE,1,1,1126,1126,6.891,6.891,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+altoona-ia,Altoona,IA,/city/altoona,True,INDEX_CANDIDATE,1,1,5370,5370,72.548,72.548,1,True,True,1,False,existing-retain
+ames-ia,Ames,IA,/city/ames,True,INDEX_CANDIDATE,4,4,12798,12798,82.353,62.791,4,True,True,1,False,existing-retain
+ankeny-ia,Ankeny,IA,/city/ankeny,True,INDEX_CANDIDATE,2,2,18885,18885,83.906,69.262,2,True,True,1,False,existing-retain
+bettendorf-ia,Bettendorf,IA,/city/bettendorf,True,INDEX_CANDIDATE,1,1,14274,14274,96.819,96.819,1,True,True,1,False,existing-retain
+bondurant-ia,Bondurant,IA,/city/bondurant-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,50,1.4,1.4,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+carlisle-ia,Carlisle,IA,/city/carlisle-ia,False,INDEX_CANDIDATE,1,1,1614,1614,61.768,61.768,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+cedar-falls-ia,Cedar Falls,IA,/city/cedar-falls-ia,False,INDEX_CANDIDATE,1,1,210,210,1.417,1.417,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+clive-ia,Clive,IA,/city/clive,True,INDEX_CANDIDATE,1,1,4991,4991,87.808,87.808,1,True,True,1,False,existing-retain
+coralville-ia,Coralville,IA,/city/coralville,True,INDEX_CANDIDATE,1,1,4556,4556,78.027,78.027,1,True,True,1,False,existing-retain
+council-bluffs-ia,Council Bluffs,IA,/city/council-bluffs-ia,False,INDEX_CANDIDATE,2,2,4375,4375,32.807,0.084,2,True,True,2,False,hold-pending-eligibility-and-editorial-review
+davenport-ia,Davenport,IA,/city/davenport,True,INDEX_CANDIDATE,6,6,34031,34031,98.059,85.965,6,True,True,1,False,existing-retain
+des-moines-ia,Des Moines,IA,/city/des-moines,True,INDEX_CANDIDATE,12,12,62130,62130,95.465,30.117,12,True,True,2,False,existing-retain
+eldridge-ia,Eldridge,IA,/city/eldridge-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,25,0.707,0.707,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+elkhart-ia,Elkhart,IA,/city/elkhart-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,13,1.568,1.568,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+evansdale-ia,Evansdale,IA,/city/evansdale-ia,False,INDEX_CANDIDATE,1,1,3097,3097,92.228,92.228,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+gilbert-ia,Gilbert,IA,/city/gilbert,True,INDEX_CANDIDATE,1,1,500,500,88.496,88.496,1,True,False,0,False,existing-retain
+grimes-ia,Grimes,IA,/metronet/grimes,True,INDEX_CANDIDATE,1,1,4528,4528,77.415,77.415,1,True,True,1,False,existing-retain
+hampton-ia,Hampton,IA,/city/hampton-ia,True,INDEX_CANDIDATE,1,1,1855,1855,66.369,66.369,1,True,False,0,False,existing-retain
+iowa-city-ia,Iowa City,IA,/city/iowa-city,True,INDEX_CANDIDATE,4,4,4014,4014,78.224,1.461,4,True,True,1,False,existing-retain
+iowa-falls-ia,Iowa Falls,IA,/city/iowa-falls,True,INDEX_CANDIDATE,1,1,2254,2254,67.892,67.892,1,True,False,0,False,existing-retain
+jewell-ia,Jewell,IA,/city/jewell,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,0,False,existing-retain
+jewell-junction-ia,Jewell Junction,IA,/city/jewell-junction-ia,False,INDEX_CANDIDATE,1,1,565,565,65.545,65.545,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+johnston-ia,Johnston,IA,/city/johnston,True,INDEX_CANDIDATE,1,1,6208,6208,89.157,89.157,1,True,True,1,False,existing-retain
+le-claire-ia,Le Claire,IA,/city/le-claire,True,INDEX_CANDIDATE,1,1,2039,2039,75.799,75.799,1,True,True,1,False,existing-retain
+marshalltown-ia,Marshalltown,IA,/city/marshalltown-ia,False,INDEX_CANDIDATE,1,1,8967,8967,76.937,76.937,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+mason-city-ia,Mason City,IA,/city/mason-city,True,INDEX_CANDIDATE,1,1,10956,10956,85.247,85.247,1,True,True,1,False,existing-retain
+mitchellville-ia,Mitchellville,IA,/city/mitchellville-ia,False,INDEX_CANDIDATE,1,1,647,647,55.728,55.728,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+nevada-ia,Nevada,IA,/city/nevada,True,INDEX_CANDIDATE,1,1,2295,2295,63.206,63.206,1,True,True,1,False,existing-retain
+north-liberty-ia,North Liberty,IA,/city/north-liberty-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,15,0.216,0.216,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+norwalk-ia,Norwalk,IA,/city/norwalk,True,INDEX_CANDIDATE,1,1,4144,4144,67.536,67.536,1,True,True,1,False,existing-retain
+pleasant-hill-ia,Pleasant Hill,IA,/city/pleasant-hill,True,INDEX_CANDIDATE,1,1,3137,3137,79.599,79.599,1,True,True,1,False,existing-retain
+polk-city-ia,Polk City,IA,/city/polk-city,True,INDEX_CANDIDATE,1,1,652,652,23.935,23.935,1,True,True,1,False,existing-retain
+raymond-ia,Raymond,IA,/city/raymond-ia,False,INDEX_CANDIDATE,1,1,332,332,93.258,93.258,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+riceville-ia,Riceville,IA,/city/riceville-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.097,0.097,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+runnells-ia,Runnells,IA,/city/runnells-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,19,1.45,1.45,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+sergeant-bluff-ia,Sergeant Bluff,IA,/city/sergeant-bluff-ia,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,9,0.474,0.474,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+sheffield-ia,Sheffield,IA,/city/sheffield,True,INDEX_CANDIDATE,1,1,599,599,64.687,64.687,1,True,False,0,False,existing-retain
+sioux-city-ia,Sioux City,IA,/metronet/sioux-city,True,INDEX_CANDIDATE,8,8,25413,25413,95.581,11.232,8,True,True,1,False,existing-retain
+urbandale-ia,Urbandale,IA,/city/urbandale,True,INDEX_CANDIDATE,2,2,15271,15271,93.195,91.648,2,True,True,2,False,existing-retain
+waterloo-ia,Waterloo,IA,/city/waterloo,True,INDEX_CANDIDATE,4,3,23215,26312,92.228,81.599,4,True,True,2,False,existing-retain
+waukee-ia,Waukee,IA,/city/waukee-ia,False,INDEX_CANDIDATE,1,1,287,287,2.884,2.884,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+west-des-moines-ia,West Des Moines,IA,/metronet/west-des-moines,True,INDEX_CANDIDATE,2,2,1009,1009,8.483,2.107,2,True,True,1,False,existing-retain
+windsor-heights-ia,Windsor Heights,IA,/city/windsor-heights-ia,False,INDEX_CANDIDATE,1,1,1797,1797,95.332,95.332,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+aurora-il,Aurora,IL,/city/aurora-il,False,INDEX_CANDIDATE,4,4,4749,4749,26.619,0.258,4,True,True,1,False,hold-pending-eligibility-and-editorial-review
+bartlett-il,Bartlett,IL,/city/bartlett-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.022,0.022,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+batavia-il,Batavia,IL,/city/batavia,True,INDEX_CANDIDATE,2,2,8469,8469,87.65,10.526,2,True,True,1,False,existing-retain
+bloomington-il,Bloomington,IL,/city/bloomington,True,INDEX_CANDIDATE,3,3,23322,23322,88.138,50.662,3,True,True,2,False,existing-retain
+bolingbrook-il,Bolingbrook,IL,/city/bolingbrook-il,False,INDEX_CANDIDATE,2,2,659,659,9.637,0.092,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+bristol-il,Bristol,IL,/city/bristol,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,0,False,existing-retain
+burr-ridge-il,Burr Ridge,IL,/city/burr-ridge-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.012,0.012,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+campton-hills-il,Campton Hills,IL,/city/campton-hills-il,False,INDEX_CANDIDATE,1,1,2375,2375,27.778,27.778,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+carbon-cliff-il,Carbon Cliff,IL,/city/carbon-cliff,True,INDEX_CANDIDATE,1,1,427,427,95.1,95.1,1,True,True,1,False,existing-retain
+carpentersville-il,Carpentersville,IL,/city/carpentersville-il,False,INDEX_CANDIDATE,1,1,908,908,11.394,11.394,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+colona-il,Colona,IL,/city/colona,True,INDEX_CANDIDATE,1,1,2331,2331,77.288,77.288,1,True,True,1,False,existing-retain
+cortland-il,Cortland,IL,/city/cortland,True,INDEX_CANDIDATE,1,1,1262,1262,91.119,91.119,1,True,True,1,False,existing-retain
+darien-il,Darien,IL,/city/darien-il,False,INDEX_CANDIDATE,1,1,815,815,10.907,10.907,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+dekalb-il,DeKalb,IL,/city/dekalb,True,INDEX_CANDIDATE,1,1,8760,8760,86.068,86.068,1,True,True,1,False,existing-retain
+downers-grove-il,Downers Grove,IL,/city/downers-grove-il,False,INDEX_CANDIDATE,1,1,554,554,5.449,5.449,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+downs-il,Downs,IL,/city/downs-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,46,5.431,5.431,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+east-moline-il,East Moline,IL,/city/east-moline,True,INDEX_CANDIDATE,1,1,7211,7211,86.452,86.452,1,True,True,1,False,existing-retain
+elburn-il,Elburn,IL,/metronet/elburn,True,INDEX_CANDIDATE,1,1,2417,2417,60.485,60.485,1,True,True,1,False,existing-retain
+elgin-il,Elgin,IL,/city/elgin,True,INDEX_CANDIDATE,3,3,531,531,3.643,0.653,3,True,False,0,False,existing-retain
+geneseo-il,Geneseo,IL,/city/geneseo-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,18,0.339,0.339,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+geneva-il,Geneva,IL,/city/geneva-il,True,INDEX_CANDIDATE,1,1,9723,9723,95.727,95.727,1,True,True,2,False,existing-retain
+genoa-il,Genoa,IL,/city/genoa,True,INDEX_CANDIDATE,1,1,2289,2289,81.43,81.43,1,True,True,2,False,existing-retain
+grayslake-il,Grayslake,IL,/city/grayslake-il,False,INDEX_CANDIDATE,1,1,353,353,2.676,2.676,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+hampton-il,Hampton,IL,/city/hampton-il,True,INDEX_CANDIDATE,1,1,475,475,90.304,90.304,1,True,True,1,False,existing-retain
+hanover-park-il,Hanover Park,IL,/city/hanover-park-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,14,0.148,0.148,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+joliet-il,Joliet,IL,/city/joliet-il,False,INDEX_CANDIDATE,1,1,3076,3076,20.526,20.526,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+kingston-il,Kingston,IL,/city/kingston-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,93,9.163,9.163,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+lake-villa-il,Lake Villa,IL,/city/lake-villa-il,False,INDEX_CANDIDATE,1,1,102,102,0.86,0.86,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+lawrenceville-il,Lawrenceville,IL,/city/lawrenceville-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,7,0.177,0.177,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+le-roy-il,Le Roy,IL,/metronet/le-roy,True,INDEX_CANDIDATE,1,1,1500,1500,76.065,76.065,1,True,True,1,False,existing-retain
+long-lake-il,Long Lake,IL,/city/long-lake-il,False,INDEX_CANDIDATE,1,1,312,312,7.041,7.041,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+loves-park-il,Loves Park,IL,/city/loves-park-il,False,INDEX_CANDIDATE,2,2,6777,6777,76.438,21.122,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+machesney-park-il,Machesney Park,IL,/city/machesney-park-il,False,INDEX_CANDIDATE,1,1,8538,8538,94.416,94.416,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+maple-park-il,Maple Park,IL,/city/maple-park-il,False,INDEX_CANDIDATE,1,1,252,252,11.592,11.592,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+milan-il,Milan,IL,/city/milan,True,INDEX_CANDIDATE,1,1,2930,2930,55.45,55.45,1,True,True,1,False,existing-retain
+moline-il,Moline,IL,/city/moline,True,INDEX_CANDIDATE,1,1,16155,16155,92.701,92.701,1,True,True,1,False,existing-retain
+montgomery-il,Montgomery,IL,/city/montgomery,True,INDEX_CANDIDATE,1,1,7039,7039,91.821,91.821,1,True,True,1,False,existing-retain
+naperville-il,Naperville,IL,/metronet/naperville,True,INDEX_CANDIDATE,1,1,408,408,2.876,2.876,1,True,True,1,False,existing-retain
+normal-il,Normal,IL,/city/normal,True,INDEX_CANDIDATE,1,1,13015,13015,88.011,88.011,1,True,True,2,False,existing-retain
+north-aurora-il,North Aurora,IL,/city/north-aurora,True,INDEX_CANDIDATE,1,1,5469,5469,93.631,93.631,1,True,True,1,False,existing-retain
+oswego-il,Oswego,IL,/city/oswego,True,INDEX_CANDIDATE,1,1,11533,11533,82.261,82.261,1,True,True,1,False,existing-retain
+plainfield-il,Plainfield,IL,/city/plainfield,True,INDEX_CANDIDATE,3,2,13171,16247,82.361,20.526,3,True,True,1,False,existing-retain
+plano-il,Plano,IL,/metronet/plano,True,INDEX_CANDIDATE,1,1,3974,3974,77.541,77.541,1,True,True,2,False,existing-retain
+port-byron-il,Port Byron,IL,/city/port-byron-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,4,0.222,0.222,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+rockford-il,Rockford,IL,/city/rockford-il,False,INDEX_CANDIDATE,2,2,352,352,3.433,1.081,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+rock-island-il,Rock Island,IL,/city/rock-island,True,INDEX_CANDIDATE,1,1,12633,12633,95.078,95.078,1,True,True,1,False,existing-retain
+rockton-il,Rockton,IL,/city/rockton-il,False,INDEX_CANDIDATE,1,1,3337,3337,74.52,74.52,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+romeoville-il,Romeoville,IL,/city/romeoville,True,INDEX_CANDIDATE,1,1,10075,10075,83.527,83.527,1,True,True,1,False,existing-retain
+roscoe-il,Roscoe,IL,/city/roscoe-il,False,INDEX_CANDIDATE,1,1,2591,2591,35.305,35.305,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+round-lake-il,Round Lake,IL,/city/round-lake-il,False,INDEX_CANDIDATE,1,1,8531,8531,50.277,50.277,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+sandwich-il,Sandwich,IL,/city/sandwich,True,INDEX_CANDIDATE,1,1,2627,2627,51.601,51.601,1,True,True,1,False,existing-retain
+shorewood-il,Shorewood,IL,/city/shorewood-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.013,0.013,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+silvis-il,Silvis,IL,/city/silvis-il,False,INDEX_CANDIDATE,1,1,2683,2683,93.615,93.615,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+somonauk-il,Somonauk,IL,/city/somonauk-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.165,0.165,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+south-beloit-il,South Beloit,IL,/city/south-beloit-il,False,INDEX_CANDIDATE,1,1,396,396,9.351,9.351,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+south-elgin-il,South Elgin,IL,/city/south-elgin-il,False,INDEX_CANDIDATE,1,1,6544,6544,87.44,87.44,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+st-charles-il,St Charles,IL,/city/st-charles,True,INDEX_CANDIDATE,1,1,8925,8925,88.166,88.166,1,True,True,2,False,existing-retain
+streamwood-il,Streamwood,IL,/city/streamwood-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,6,0.054,0.054,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+sugar-grove-il,Sugar Grove,IL,/city/sugar-grove,True,INDEX_CANDIDATE,1,1,4091,4091,92.619,92.619,1,True,True,1,False,existing-retain
+sycamore-il,Sycamore,IL,/city/sycamore,True,INDEX_CANDIDATE,1,1,5893,5893,77.366,77.366,1,True,True,1,False,existing-retain
+towanda-il,Towanda,IL,/city/towanda-il,False,INDEX_CANDIDATE,1,1,554,554,63.026,63.026,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+wayne-il,Wayne,IL,/city/wayne-il,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,12,1.246,1.246,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+west-chicago-il,West Chicago,IL,/city/west-chicago-il,False,INDEX_CANDIDATE,1,1,441,441,4.438,4.438,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+west-dundee-il,West Dundee,IL,/city/west-dundee-il,False,INDEX_CANDIDATE,1,1,2610,2610,38.303,38.303,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+woodridge-il,Woodridge,IL,/city/woodridge-il,False,INDEX_CANDIDATE,1,1,118,118,1.477,1.477,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+yorkville-il,Yorkville,IL,/city/yorkville,True,INDEX_CANDIDATE,2,2,6015,6015,61.694,35.857,2,True,True,1,False,existing-retain
+bargersville-in,Bargersville,IN,/city/bargersville,True,INDEX_CANDIDATE,1,1,2418,2418,63.951,63.951,1,True,True,1,False,existing-retain
+battle-ground-in,Battle Ground,IN,/city/battle-ground-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,10,0.77,0.77,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+brownstown-in,Brownstown,IN,/city/brownstown-in,False,INDEX_CANDIDATE,1,1,179,179,6.987,6.987,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+carmel-in,Carmel,IN,/city/carmel,True,INDEX_CANDIDATE,4,4,23437,23437,85.175,18.391,4,True,True,1,False,existing-retain
+cicero-in,Cicero,IN,/city/cicero-in,False,INDEX_CANDIDATE,1,1,135,135,3.863,3.863,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+cloverdale-in,Cloverdale,IN,/city/cloverdale-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,89,2.951,2.951,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+connersville-in,Connersville,IN,/city/connersville,True,INDEX_CANDIDATE,1,1,6576,6576,62.504,62.504,1,True,True,1,False,existing-retain
+crawfordsville-in,Crawfordsville,IN,/city/crawfordsville,True,INDEX_CANDIDATE,1,1,7467,7467,63.473,63.473,1,True,True,1,False,existing-retain
+elkhart-in,Elkhart,IN,/city/elkhart-in,False,EDITORIAL_EVIDENCE_HOLD,2,0,0,83,0.406,0.138,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+elwood-in,Elwood,IN,/city/elwood-in,False,INDEX_CANDIDATE,1,1,4256,4256,70.945,70.945,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+fillmore-in,Fillmore,IN,/city/fillmore-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,56,5.622,5.622,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+fishers-in,Fishers,IN,/city/fishers,True,INDEX_CANDIDATE,3,3,24700,24700,90.052,4.048,3,True,True,1,False,existing-retain
+franklin-in,Franklin,IN,/city/franklin,True,INDEX_CANDIDATE,1,1,8611,8611,65.498,65.498,1,True,True,2,False,existing-retain
+granger-in,Granger,IN,/city/granger,True,INDEX_CANDIDATE,2,2,10449,10449,80.03,50.264,2,True,True,1,False,existing-retain
+greencastle-in,Greencastle,IN,/city/greencastle,True,INDEX_CANDIDATE,1,1,4271,4271,57.983,57.983,1,True,True,1,False,existing-retain
+greenwood-in,Greenwood,IN,/city/greenwood,True,INDEX_CANDIDATE,2,2,26978,26978,90.083,79.394,2,True,True,1,False,existing-retain
+hanover-in,Hanover,IN,/city/hanover,True,INDEX_CANDIDATE,1,1,1143,1143,50.375,50.375,1,True,False,0,False,existing-retain
+huntington-in,Huntington,IN,/city/huntington,True,INDEX_CANDIDATE,1,1,7405,7405,63.011,63.011,1,True,True,1,False,existing-retain
+indianapolis-in,Indianapolis,IN,/city/indianapolis,True,INDEX_CANDIDATE,17,17,44304,44304,74.689,0.011,17,True,True,1,False,existing-retain
+kokomo-in,Kokomo,IN,/city/kokomo-in,False,INDEX_CANDIDATE,3,3,13140,13140,49.254,34.548,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+lafayette-in,Lafayette,IN,/city/lafayette,True,INDEX_CANDIDATE,3,3,14780,14780,86.793,56.671,3,True,True,1,False,existing-retain
+la-fontaine-in,La Fontaine,IN,/metronet/la-fontaine,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+lawrence-in,Lawrence,IN,/city/lawrence-in,False,INDEX_CANDIDATE,2,2,8890,8890,83.128,28.55,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+lebanon-in,Lebanon,IN,/city/lebanon,True,INDEX_CANDIDATE,1,1,6367,6367,64.365,64.365,1,True,True,1,False,existing-retain
+logansport-in,Logansport,IN,/city/logansport-in,False,INDEX_CANDIDATE,1,1,1160,1160,9.743,9.743,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+madison-in,Madison,IN,/city/madison,True,INDEX_CANDIDATE,1,1,5695,5695,57.07,57.07,1,True,True,1,False,existing-retain
+marion-in,Marion,IN,/city/marion,True,INDEX_CANDIDATE,2,2,700,700,6.032,1.607,2,True,False,0,False,existing-retain
+mccordsville-in,McCordsville,IN,/city/mccordsville-in,False,INDEX_CANDIDATE,1,1,716,716,10.221,10.221,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+milton-in,Milton,IN,/city/milton-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,18,3.077,3.077,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+mishawaka-in,Mishawaka,IN,/city/mishawaka-in,False,INDEX_CANDIDATE,2,2,592,592,7.449,0.016,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+monticello-in,Monticello,IN,/city/monticello-in,False,INDEX_CANDIDATE,1,1,335,335,3.207,3.207,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+new-castle-in,New Castle,IN,/metronet/new-castle,True,INDEX_CANDIDATE,1,1,9008,9008,72.598,72.598,1,True,True,2,False,existing-retain
+new-whiteland-in,New Whiteland,IN,/city/new-whiteland,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,True,1,False,existing-retain
+noblesville-in,Noblesville,IN,/city/noblesville,True,INDEX_CANDIDATE,2,2,19285,19285,64.882,59.019,2,True,True,1,False,existing-retain
+north-manchester-in,North Manchester,IN,/city/north-manchester,True,INDEX_CANDIDATE,1,1,2065,2065,53.79,53.79,1,True,True,1,False,existing-retain
+north-vernon-in,North Vernon,IN,/city/north-vernon,True,INDEX_CANDIDATE,1,1,3025,3025,33.701,33.701,1,True,True,1,False,existing-retain
+notre-dame-in,Notre Dame,IN,/city/notre-dame-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,16,3.053,3.053,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+osceola-in,Osceola,IN,/city/osceola,True,INDEX_CANDIDATE,1,1,3543,3543,65.165,65.165,1,True,True,1,False,existing-retain
+pendleton-in,Pendleton,IN,/metronet/pendleton,True,INDEX_CANDIDATE,1,1,1579,1579,21.457,21.457,1,True,True,2,False,existing-retain
+peru-in,Peru,IN,/city/peru-in,False,INDEX_CANDIDATE,1,1,464,464,4.092,4.092,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+pierceton-in,Pierceton,IN,/city/pierceton-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,5,0.149,0.149,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+roanoke-in,Roanoke,IN,/city/roanoke,True,INDEX_CANDIDATE,1,1,785,785,23.239,23.239,1,True,False,0,False,existing-retain
+seymour-in,Seymour,IN,/city/seymour,True,INDEX_CANDIDATE,1,1,8341,8341,65.246,65.246,1,True,True,1,False,existing-retain
+shadeland-in,Shadeland,IN,/city/shadeland-in,False,INDEX_CANDIDATE,1,1,12384,12384,82.423,82.423,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+sheridan-in,Sheridan,IN,/city/sheridan-in,False,INDEX_CANDIDATE,1,1,870,870,20.577,20.577,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+somerset-in,Somerset,IN,/city/somerset-in,False,INDEX_CANDIDATE,1,1,374,374,30.884,30.884,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+south-bend-in,South Bend,IN,/city/south-bend,True,INDEX_CANDIDATE,8,8,1118,1118,13.373,0.195,8,True,True,1,False,existing-retain
+thorntown-in,Thorntown,IN,/metronet/thorntown,True,INDEX_CANDIDATE,1,1,640,640,39.168,39.168,1,True,False,0,False,existing-retain
+vincennes-in,Vincennes,IN,/city/vincennes,True,INDEX_CANDIDATE,1,1,7375,7375,67.015,67.015,1,True,False,0,False,existing-retain
+wabash-in,Wabash,IN,/metronet/wabash,True,INDEX_CANDIDATE,1,1,4740,4740,61.831,61.831,1,True,True,1,False,existing-retain
+warsaw-in,Warsaw,IN,/city/warsaw,True,INDEX_CANDIDATE,2,2,1904,1904,12.218,11.299,2,True,False,0,False,existing-retain
+westfield-in,Westfield,IN,/city/westfield,True,INDEX_CANDIDATE,1,1,16047,16047,87.708,87.708,1,True,True,1,False,existing-retain
+west-lafayette-in,West Lafayette,IN,/city/west-lafayette,True,INDEX_CANDIDATE,2,2,10748,10748,100.0,65.642,2,True,True,1,False,existing-retain
+whiteland-in,Whiteland,IN,/city/whiteland-in,False,INDEX_CANDIDATE,1,1,4241,4241,80.079,80.079,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+winona-lake-in,Winona Lake,IN,/city/winona-lake-in,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,46,3.279,3.279,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+zionsville-in,Zionsville,IN,/city/zionsville,True,INDEX_CANDIDATE,1,1,4417,4417,36.525,36.525,1,True,True,1,False,existing-retain
+berea-ky,Berea,KY,/city/berea,True,INDEX_CANDIDATE,3,3,6863,6863,77.273,16.926,3,True,True,1,False,existing-retain
+lexington-ky,Lexington,KY,/city/lexington,True,INDEX_CANDIDATE,15,15,93030,93030,99.123,27.327,15,True,True,1,False,existing-retain
+midway-ky,Midway,KY,/city/midway,True,INDEX_CANDIDATE,1,1,706,706,45.725,45.725,1,True,False,0,False,existing-retain
+milton-ky,Milton,KY,/city/milton-ky,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,20,1.045,1.045,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+nicholasville-ky,Nicholasville,KY,/city/nicholasville,True,INDEX_CANDIDATE,1,1,13298,13298,73.114,73.114,1,True,True,1,False,existing-retain
+paint-lick-ky,Paint Lick,KY,/city/paint-lick,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,0,False,existing-retain
+richmond-ky,Richmond,KY,/city/richmond,True,INDEX_CANDIDATE,1,1,10723,10723,48.968,48.968,1,True,True,1,False,existing-retain
+versailles-ky,Versailles,KY,/city/versailles,True,INDEX_CANDIDATE,1,1,6587,6587,64.845,64.845,1,True,True,1,False,existing-retain
+wilmore-ky,Wilmore,KY,/city/wilmore,True,INDEX_CANDIDATE,1,1,1438,1438,67.102,67.102,1,True,True,2,False,existing-retain
+abita-springs-la,Abita Springs,LA,/city/abita-springs-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,6,0.151,0.151,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+alexandria-la,Alexandria,LA,/city/alexandria-la,False,INDEX_CANDIDATE,4,4,5513,5513,39.684,0.993,4,True,True,1,False,hold-pending-eligibility-and-editorial-review
+amite-city-la,Amite City,LA,/city/amite-city-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,72,1.242,1.242,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+baton-rouge-la,Baton Rouge,LA,/city/baton-rouge-la,False,INDEX_CANDIDATE,4,4,6854,6854,33.813,14.919,4,True,True,1,False,hold-pending-eligibility-and-editorial-review
+brownfields-la,Brownfields,LA,/city/brownfields-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.021,0.021,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+carlyss-la,Carlyss,LA,/city/carlyss-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,12,0.218,0.218,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+covington-la,Covington,LA,/city/covington-la,False,EDITORIAL_EVIDENCE_HOLD,2,0,0,51,0.3,0.011,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+hammond-la,Hammond,LA,/city/hammond-la,False,INDEX_CANDIDATE,2,2,127,127,1.001,0.409,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+independence-la,Independence,LA,/city/independence-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,78,1.927,1.927,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+lake-charles-la,Lake Charles,LA,/city/lake-charles-la,False,INDEX_CANDIDATE,4,4,11606,11606,56.198,0.191,4,True,True,1,False,hold-pending-eligibility-and-editorial-review
+mandeville-la,Mandeville,LA,/city/mandeville-la,False,EDITORIAL_EVIDENCE_HOLD,2,0,0,65,0.545,0.118,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+pineville-la,Pineville,LA,/city/pineville-la,False,INDEX_CANDIDATE,2,2,3767,3767,69.325,24.85,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+ponchatoula-la,Ponchatoula,LA,/city/ponchatoula-la,False,INDEX_CANDIDATE,1,1,315,315,2.154,2.154,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+slidell-la,Slidell,LA,/city/slidell-la,False,INDEX_CANDIDATE,3,3,1153,1153,5.047,1.807,3,True,False,0,False,hold-pending-eligibility-and-editorial-review
+st-george-la,St. George,LA,/city/st-george-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,4,0.047,0.047,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+sulphur-la,Sulphur,LA,/city/sulphur-la,False,INDEX_CANDIDATE,1,1,2905,2905,25.665,25.665,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+westlake-la,Westlake,LA,/city/westlake-la,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,50,1.079,1.079,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+ann-arbor-mi,Ann Arbor,MI,/city/ann-arbor,True,INDEX_CANDIDATE,3,3,1921,1921,24.935,0.011,3,True,True,2,False,existing-retain
+augusta-mi,Augusta,MI,/city/augusta-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,14,0.869,0.869,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+battle-creek-mi,Battle Creek,MI,/city/battle-creek-mi,False,INDEX_CANDIDATE,5,5,7654,7654,84.298,4.489,5,True,True,1,False,hold-pending-eligibility-and-editorial-review
+berkley-mi,Berkley,MI,/city/berkley-mi,False,INDEX_CANDIDATE,1,1,335,335,4.71,4.71,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+birmingham-mi,Birmingham,MI,/city/birmingham-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,11,0.133,0.133,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+bloomfield-hills-mi,Bloomfield Hills,MI,/city/bloomfield-hills-mi,False,INDEX_CANDIDATE,1,1,155,155,2.767,2.767,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+byron-center-mi,Byron Center,MI,/city/byron-center-mi,False,INDEX_CANDIDATE,1,1,494,494,5.851,5.851,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+caledonia-mi,Caledonia,MI,/city/caledonia-mi,False,INDEX_CANDIDATE,1,1,179,179,2.051,2.051,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+climax-mi,Climax,MI,/city/climax,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+comstock-northwest-mi,Comstock Northwest,MI,/city/comstock-northwest-mi,False,INDEX_CANDIDATE,1,1,316,316,3.583,3.583,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+detroit-mi,Detroit,MI,/city/detroit,True,EDITORIAL_EVIDENCE_HOLD,1,0,0,15,4.451,4.451,1,True,False,0,False,existing-retain
+dewitt-mi,DeWitt,MI,/city/dewitt-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,24,0.359,0.359,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+dimondale-mi,Dimondale,MI,/city/dimondale,True,INDEX_CANDIDATE,1,1,850,850,32.344,32.344,1,True,False,0,False,existing-retain
+east-lansing-mi,East Lansing,MI,/city/east-lansing,True,INDEX_CANDIDATE,3,3,8264,8264,95.082,57.664,3,True,True,1,False,existing-retain
+edwardsburg-mi,Edwardsburg,MI,/city/edwardsburg-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,21,0.418,0.418,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+flint-mi,Flint,MI,/city/flint-mi,False,INDEX_CANDIDATE,2,2,1524,1524,20.738,0.698,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+forest-hills-mi,Forest Hills,MI,/city/forest-hills-mi,False,INDEX_CANDIDATE,1,1,2227,2227,25.695,25.695,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+galesburg-mi,Galesburg,MI,/city/galesburg,True,INDEX_CANDIDATE,1,1,297,297,9.98,9.98,1,True,False,0,False,existing-retain
+grand-ledge-mi,Grand Ledge,MI,/city/grand-ledge,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+grand-rapids-mi,Grand Rapids,MI,/city/grand-rapids,True,INDEX_CANDIDATE,6,5,19906,27730,73.686,15.834,6,True,True,1,False,existing-retain
+grandville-mi,Grandville,MI,/city/grandville-mi,False,INDEX_CANDIDATE,1,1,3764,3764,40.491,40.491,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+haslett-mi,Haslett,MI,/city/haslett,True,INDEX_CANDIDATE,2,1,2796,10865,72.897,61.343,2,True,True,1,False,existing-retain
+hickory-corners-mi,Hickory Corners,MI,/city/hickory-corners-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,2,0.216,0.216,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+holt-mi,Holt,MI,/metronet/holt,True,INDEX_CANDIDATE,1,1,5612,5612,75.817,75.817,1,True,True,1,False,existing-retain
+hudsonville-mi,Hudsonville,MI,/city/hudsonville,True,INDEX_CANDIDATE,1,1,3604,3604,28.66,28.66,1,True,True,1,False,existing-retain
+huntington-woods-mi,Huntington Woods,MI,/city/huntington-woods,True,INDEX_CANDIDATE,1,1,1660,1660,70.161,70.161,1,True,True,2,False,existing-retain
+jackson-mi,Jackson,MI,/city/jackson-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,9,0.119,0.119,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+jenison-mi,Jenison,MI,/city/jenison,True,INDEX_CANDIDATE,1,1,6754,6754,74.828,74.828,1,True,True,1,False,existing-retain
+kalamazoo-mi,Kalamazoo,MI,/city/kalamazoo,True,INDEX_CANDIDATE,7,7,9441,9441,64.514,0.486,7,True,True,1,False,existing-retain
+kentwood-mi,Kentwood,MI,/city/kentwood-mi,False,INDEX_CANDIDATE,2,2,10428,10428,73.686,64.567,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+lansing-mi,Lansing,MI,/metronet/lansing,True,INDEX_CANDIDATE,6,6,31549,31549,91.912,57.822,6,True,True,1,False,existing-retain
+marshall-mi,Marshall,MI,/city/marshall-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,7,0.109,0.109,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+mason-mi,Mason,MI,/city/mason-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,27,0.351,0.351,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+mattawan-mi,Mattawan,MI,/city/mattawan,True,INDEX_CANDIDATE,1,1,101,101,2.298,2.298,1,True,False,0,False,existing-retain
+mendon-mi,Mendon,MI,/city/mendon-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.065,0.065,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+niles-mi,Niles,MI,/city/niles-mi,False,INDEX_CANDIDATE,1,1,203,203,1.26,1.26,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+northview-mi,Northview,MI,/city/northview-mi,False,INDEX_CANDIDATE,1,1,837,837,8.443,8.443,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+oak-park-mi,Oak Park,MI,/city/oak-park-mi,False,INDEX_CANDIDATE,1,1,142,142,1.368,1.368,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+okemos-mi,Okemos,MI,/metronet/okemos,True,INDEX_CANDIDATE,1,1,5562,5562,81.626,81.626,1,True,True,1,False,existing-retain
+paw-paw-mi,Paw Paw,MI,/city/paw-paw-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,88,1.446,1.446,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+portage-mi,Portage,MI,/city/portage,True,INDEX_CANDIDATE,2,2,8248,8248,71.515,20.201,2,True,True,2,False,existing-retain
+royal-oak-mi,Royal Oak,MI,/city/royal-oak-mi,False,INDEX_CANDIDATE,1,1,435,435,3.912,3.912,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+saline-mi,Saline,MI,/city/saline-mi,False,INDEX_CANDIDATE,1,1,689,689,7.846,7.846,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+schoolcraft-mi,Schoolcraft,MI,/city/schoolcraft-mi,False,INDEX_CANDIDATE,1,1,115,115,4.12,4.12,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+scotts-mi,Scotts,MI,/city/scotts,True,INDEX_CANDIDATE,1,1,211,211,13.287,13.287,1,True,False,0,False,existing-retain
+south-gull-lake-mi,South Gull Lake,MI,/city/south-gull-lake-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,12,0.313,0.313,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+swartz-creek-mi,Swartz Creek,MI,/city/swartz-creek-mi,False,INDEX_CANDIDATE,1,1,123,123,1.391,1.391,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+three-rivers-mi,Three Rivers,MI,/city/three-rivers-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.034,0.034,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+vicksburg-mi,Vicksburg,MI,/city/vicksburg-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,18,0.361,0.361,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+wacousta-mi,Wacousta,MI,/city/wacousta-mi,False,INDEX_CANDIDATE,1,1,4394,4394,58.587,58.587,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+walker-mi,Walker,MI,/city/walker-mi,False,INDEX_CANDIDATE,1,1,1793,1793,23.112,23.112,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+waverly-mi,Waverly,MI,/city/waverly-mi,False,INDEX_CANDIDATE,1,1,9792,9792,84.385,84.385,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+williamston-mi,Williamston,MI,/city/williamston-mi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,33,0.714,0.714,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+wyoming-mi,Wyoming,MI,/city/wyoming,True,INDEX_CANDIDATE,4,3,17401,21165,82.116,40.491,4,True,True,1,False,existing-retain
+ypsilanti-mi,Ypsilanti,MI,/city/ypsilanti,True,INDEX_CANDIDATE,2,2,2309,2309,9.414,4.701,2,True,True,2,False,existing-retain
+adams-mn,Adams,MN,/city/adams,True,INDEX_CANDIDATE,1,1,461,461,68.398,68.398,1,True,False,0,False,existing-retain
+albert-lea-mn,Albert Lea,MN,/city/albert-lea-mn,False,INDEX_CANDIDATE,1,1,5629,5629,61.966,61.966,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+albertville-mn,Albertville,MN,/city/albertville,True,INDEX_CANDIDATE,1,1,282,282,6.188,6.188,1,True,False,0,False,existing-retain
+apple-valley-mn,Apple Valley,MN,/city/apple-valley-mn,False,INDEX_CANDIDATE,1,1,5699,5699,36.617,36.617,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+austin-mn,Austin,MN,/city/austin,True,INDEX_CANDIDATE,1,1,8990,8990,79.522,79.522,1,True,True,1,False,existing-retain
+belle-plaine-mn,Belle Plaine,MN,/city/belle-plaine,True,INDEX_CANDIDATE,1,1,2519,2519,70.858,70.858,1,True,True,2,False,existing-retain
+blooming-prairie-mn,Blooming Prairie,MN,/city/blooming-prairie,True,INDEX_CANDIDATE,1,1,1096,1096,63.573,63.573,1,True,False,0,False,existing-retain
+bloomington-mn,Bloomington,MN,/city/bloomington-mn,False,EDITORIAL_EVIDENCE_HOLD,3,0,0,21,0.275,0.058,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+brownsdale-mn,Brownsdale,MN,/metronet/brownsdale,True,INDEX_CANDIDATE,1,1,382,382,74.031,74.031,1,True,False,0,False,existing-retain
+burnsville-mn,Burnsville,MN,/city/burnsville-mn,False,INDEX_CANDIDATE,2,2,1834,1834,12.583,9.858,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+byron-mn,Byron,MN,/metronet/byron,True,INDEX_CANDIDATE,1,1,2515,2515,78.791,78.791,1,True,False,0,False,existing-retain
+cannon-falls-mn,Cannon Falls,MN,/city/cannon-falls,True,INDEX_CANDIDATE,1,1,946,946,26.685,26.685,1,True,False,0,False,existing-retain
+carver-mn,Carver,MN,/city/carver,True,INDEX_CANDIDATE,1,1,2367,2367,94.946,94.946,1,True,True,2,False,existing-retain
+chanhassen-mn,Chanhassen,MN,/metronet/chanhassen,True,INDEX_CANDIDATE,1,1,765,765,11.176,11.176,1,True,True,2,False,existing-retain
+chaska-mn,Chaska,MN,/city/chaska-mn,False,INDEX_CANDIDATE,1,1,3871,3871,38.944,38.944,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+claremont-mn,Claremont,MN,/city/claremont-mn,False,INDEX_CANDIDATE,1,1,388,388,65.101,65.101,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+clarks-grove-mn,Clarks Grove,MN,/city/clarks-grove,True,INDEX_CANDIDATE,1,1,394,394,74.34,74.34,1,True,False,0,False,existing-retain
+cleveland-mn,Cleveland,MN,/city/cleveland,True,INDEX_CANDIDATE,1,1,326,326,26.678,26.678,1,True,False,0,False,existing-retain
+cologne-mn,Cologne,MN,/city/cologne,True,INDEX_CANDIDATE,1,1,1484,1484,95.006,95.006,1,True,True,2,False,existing-retain
+credit-river-mn,Credit River,MN,/city/credit-river-mn,False,INDEX_CANDIDATE,1,1,2735,2735,21.706,21.706,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+delano-mn,Delano,MN,/city/delano,True,INDEX_CANDIDATE,1,1,139,139,3.618,3.618,1,True,False,0,False,existing-retain
+dennison-mn,Dennison,MN,/city/dennison-mn,False,INDEX_CANDIDATE,1,1,105,105,22.777,22.777,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+dexter-mn,Dexter,MN,/city/dexter,True,INDEX_CANDIDATE,1,1,254,254,60.911,60.911,1,True,False,0,False,existing-retain
+dodge-center-mn,Dodge Center,MN,/city/dodge-center-mn,False,INDEX_CANDIDATE,1,1,183,183,10.517,10.517,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+dundas-mn,Dundas,MN,/city/dundas,True,INDEX_CANDIDATE,1,1,698,698,78.339,78.339,1,True,False,0,False,existing-retain
+eagan-mn,Eagan,MN,/city/eagan-mn,False,INDEX_CANDIDATE,1,1,177,177,1.877,1.877,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+eagle-lake-mn,Eagle Lake,MN,/city/eagle-lake,True,INDEX_CANDIDATE,1,1,887,887,71.938,71.938,1,True,False,0,False,existing-retain
+eden-prairie-mn,Eden Prairie,MN,/city/eden-prairie-mn,False,EDITORIAL_EVIDENCE_HOLD,3,0,0,27,0.238,0.044,3,True,True,2,False,hold-pending-eligibility-and-editorial-review
+edina-mn,Edina,MN,/city/edina-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,35,1.154,1.154,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+elko-new-market-mn,Elko New Market,MN,/city/elko-new-market,True,INDEX_CANDIDATE,3,3,1405,1405,77.954,29.375,3,True,True,1,False,existing-retain
+elkton-mn,Elkton,MN,/city/elkton-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,71,59.167,59.167,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+ellendale-mn,Ellendale,MN,/city/ellendale,True,INDEX_CANDIDATE,1,1,561,561,51.896,51.896,1,True,False,0,False,existing-retain
+elysian-mn,Elysian,MN,/metronet/elysian,True,INDEX_CANDIDATE,1,1,492,492,60.442,60.442,1,True,False,0,False,existing-retain
+empire-mn,Empire,MN,/city/empire-mn,False,INDEX_CANDIDATE,1,1,602,602,5.058,5.058,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+excelsior-mn,Excelsior,MN,/city/excelsior,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+eyota-mn,Eyota,MN,/city/eyota,True,INDEX_CANDIDATE,1,1,768,768,57.143,57.143,1,True,False,0,False,existing-retain
+faribault-mn,Faribault,MN,/city/faribault,True,INDEX_CANDIDATE,1,1,7350,7350,68.936,68.936,1,True,True,1,False,existing-retain
+geneva-mn,Geneva,MN,/city/geneva-mn,True,INDEX_CANDIDATE,1,1,168,168,93.855,93.855,1,True,False,0,False,existing-retain
+glenville-mn,Glenville,MN,/city/glenville,True,INDEX_CANDIDATE,1,1,375,375,35.444,35.444,1,True,False,0,False,existing-retain
+grand-meadow-mn,Grand Meadow,MN,/city/grand-meadow-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,50,5.995,5.995,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+green-isle-mn,Green Isle,MN,/city/green-isle-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.172,0.172,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+hamburg-mn,Hamburg,MN,/city/hamburg,True,INDEX_CANDIDATE,1,1,330,330,79.71,79.71,1,True,True,1,False,existing-retain
+hayfield-mn,Hayfield,MN,/city/hayfield,True,INDEX_CANDIDATE,1,1,749,749,63.908,63.908,1,True,False,1,False,existing-retain
+hayward-mn,Hayward,MN,/city/hayward,True,EDITORIAL_EVIDENCE_HOLD,1,0,0,45,19.313,19.313,1,True,False,0,False,existing-retain
+henderson-mn,Henderson,MN,/metronet/henderson,True,INDEX_CANDIDATE,1,1,443,443,43.861,43.861,1,True,False,0,False,existing-retain
+hollandale-mn,Hollandale,MN,/city/hollandale,True,INDEX_CANDIDATE,1,1,311,311,65.474,65.474,1,True,False,0,False,existing-retain
+independence-mn,Independence,MN,/city/independence-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,20,0.782,0.782,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+janesville-mn,Janesville,MN,/city/janesville-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,94,4.521,4.521,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+jordan-mn,Jordan,MN,/metronet/jordan,True,INDEX_CANDIDATE,1,1,983,983,25.652,25.652,1,True,False,0,False,existing-retain
+kasota-mn,Kasota,MN,/city/kasota,True,INDEX_CANDIDATE,1,1,165,165,22.297,22.297,1,True,False,0,False,existing-retain
+kasson-mn,Kasson,MN,/city/kasson-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,43,1.359,1.359,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+kenyon-mn,Kenyon,MN,/metronet/kenyon,True,INDEX_CANDIDATE,1,1,815,815,52.177,52.177,1,True,False,0,False,existing-retain
+kilkenny-mn,Kilkenny,MN,/city/kilkenny,True,INDEX_CANDIDATE,1,1,149,149,35.308,35.308,1,True,False,0,False,existing-retain
+lakeville-mn,Lakeville,MN,/city/lakeville,True,INDEX_CANDIDATE,1,1,13791,13791,66.319,66.319,1,True,True,1,False,existing-retain
+lansing-mn,Lansing,MN,/city/lansing-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,72,94.737,94.737,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+le-center-mn,Le Center,MN,/city/le-center,True,INDEX_CANDIDATE,1,1,1038,1038,58.38,58.38,1,True,False,0,False,existing-retain
+le-roy-mn,Le Roy,MN,/city/le-roy-mn,True,INDEX_CANDIDATE,1,1,642,642,78.388,78.388,1,True,False,0,False,existing-retain
+lester-prairie-mn,Lester Prairie,MN,/city/lester-prairie-mn,False,INDEX_CANDIDATE,1,1,688,688,60.457,60.457,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+le-sueur-mn,Le Sueur,MN,/city/le-sueur,True,INDEX_CANDIDATE,1,1,1672,1672,64.932,64.932,1,True,False,0,False,existing-retain
+lonsdale-mn,Lonsdale,MN,/city/lonsdale-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,9,0.369,0.369,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+lyle-mn,Lyle,MN,/city/lyle,True,INDEX_CANDIDATE,1,1,245,245,57.647,57.647,1,True,False,0,False,existing-retain
+madison-lake-mn,Madison Lake,MN,/city/madison-lake,True,INDEX_CANDIDATE,1,1,1135,1135,67.041,67.041,1,True,False,1,False,existing-retain
+mankato-mn,Mankato,MN,/city/mankato,True,INDEX_CANDIDATE,1,1,171,171,1.115,1.115,1,True,False,0,False,existing-retain
+mantorville-mn,Mantorville,MN,/city/mantorville-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,2,0.179,0.179,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+mayer-mn,Mayer,MN,/metronet/mayer,True,INDEX_CANDIDATE,1,1,1244,1244,94.889,94.889,1,True,True,1,False,existing-retain
+medford-mn,Medford,MN,/city/medford-mn,False,INDEX_CANDIDATE,1,1,910,910,82.428,82.428,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+minneapolis-mn,Minneapolis,MN,/city/minneapolis-mn,False,EDITORIAL_EVIDENCE_HOLD,2,0,0,3,0.606,0.432,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+minnetonka-mn,Minnetonka,MN,/city/minnetonka-mn,False,INDEX_CANDIDATE,1,1,146,146,1.895,1.895,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+minnetrista-mn,Minnetrista,MN,/city/minnetrista-mn,False,INDEX_CANDIDATE,1,1,899,899,73.03,73.03,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+montgomery-mn,Montgomery,MN,/city/montgomery-mn,False,INDEX_CANDIDATE,1,1,593,593,25.738,25.738,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+montrose-mn,Montrose,MN,/city/montrose-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,4,0.225,0.225,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+morristown-mn,Morristown,MN,/city/morristown-mn,False,INDEX_CANDIDATE,1,1,111,111,10.521,10.521,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+nerstrand-mn,Nerstrand,MN,/city/nerstrand,True,INDEX_CANDIDATE,1,1,179,179,35.306,35.306,1,True,False,0,False,existing-retain
+new-germany-mn,New Germany,MN,/metronet/new-germany,True,INDEX_CANDIDATE,1,1,417,417,95.205,95.205,1,True,True,1,False,existing-retain
+new-prague-mn,New Prague,MN,/city/new-prague-mn,False,INDEX_CANDIDATE,1,1,763,763,15.946,15.946,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+new-richland-mn,New Richland,MN,/city/new-richland,True,INDEX_CANDIDATE,1,1,837,837,66.587,66.587,1,True,False,0,False,existing-retain
+northfield-mn,Northfield,MN,/metronet/northfield,True,INDEX_CANDIDATE,1,1,5403,5403,72.738,72.738,1,True,True,1,False,existing-retain
+north-mankato-mn,North Mankato,MN,/city/north-mankato-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,37,0.655,0.655,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+norwood-young-america-mn,Norwood Young America,MN,/city/norwood-young-america,True,INDEX_CANDIDATE,2,2,1815,1815,93.611,90.643,2,True,True,2,False,existing-retain
+oakland-mn,Oakland,MN,/city/oakland,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,1,False,existing-retain
+oronoco-mn,Oronoco,MN,/city/oronoco-mn,False,INDEX_CANDIDATE,1,1,432,432,21.643,21.643,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+ostrander-mn,Ostrander,MN,/city/ostrander-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,2,0.893,0.893,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+owatonna-mn,Owatonna,MN,/city/owatonna,True,INDEX_CANDIDATE,1,1,10239,10239,91.411,91.411,1,True,True,2,False,existing-retain
+plato-mn,Plato,MN,/city/plato-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,5,1.404,1.404,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+plymouth-mn,Plymouth,MN,/city/plymouth-mn,False,INDEX_CANDIDATE,3,3,1065,1065,15.965,0.064,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+prior-lake-mn,Prior Lake,MN,/city/prior-lake,True,EDITORIAL_EVIDENCE_HOLD,1,0,0,2735,21.706,21.706,1,True,True,1,False,existing-retain
+racine-mn,Racine,MN,/city/racine-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,2,0.512,0.512,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+randolph-mn,Randolph,MN,/city/randolph-mn,False,INDEX_CANDIDATE,1,1,250,250,44.405,44.405,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+richfield-mn,Richfield,MN,/city/richfield-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,4,0.04,0.04,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+rochester-mn,Rochester,MN,/metronet/rochester,True,INDEX_CANDIDATE,4,4,37098,37098,91.473,74.465,4,True,True,1,False,existing-retain
+rose-creek-mn,Rose Creek,MN,/city/rose-creek-mn,False,INDEX_CANDIDATE,1,1,408,408,76.262,76.262,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+rosemount-mn,Rosemount,MN,/city/rosemount,True,INDEX_CANDIDATE,1,1,6065,6065,50.762,50.762,1,True,True,1,False,existing-retain
+sargeant-mn,Sargeant,MN,/city/sargeant-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,55,36.184,36.184,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+savage-mn,Savage,MN,/city/savage-mn,False,INDEX_CANDIDATE,1,1,114,114,1.242,1.242,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+shakopee-mn,Shakopee,MN,/metronet/shakopee,True,INDEX_CANDIDATE,1,1,8762,8762,60.195,60.195,1,True,True,1,False,existing-retain
+shorewood-mn,Shorewood,MN,/city/shorewood-mn,False,INDEX_CANDIDATE,1,1,1754,1754,22.313,22.313,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+stewartville-mn,Stewartville,MN,/metronet/stewartville,True,INDEX_CANDIDATE,1,1,2121,2121,64.001,64.001,1,True,False,0,False,existing-retain
+saint-paul-mn,Saint Paul,MN,/metronet/saint-paul,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+st-peter-mn,Saint Peter,MN,/metronet/saint-peter,True,INDEX_CANDIDATE,1,1,2003,2003,46.025,46.025,1,True,False,0,False,existing-retain
+taopi-mn,Taopi,MN,/city/taopi-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,52,55.319,55.319,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+victoria-mn,Victoria,MN,/city/victoria,True,INDEX_CANDIDATE,2,1,2254,3153,73.757,73.03,2,True,True,1,False,existing-retain
+waconia-mn,Waconia,MN,/city/waconia,True,INDEX_CANDIDATE,1,1,4486,4486,89.274,89.274,1,True,True,2,False,existing-retain
+waltham-mn,Waltham,MN,/city/waltham-mn,False,INDEX_CANDIDATE,1,1,129,129,58.636,58.636,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+waseca-mn,Waseca,MN,/city/waseca,True,INDEX_CANDIDATE,1,1,2177,2177,44.266,44.266,1,True,False,0,False,existing-retain
+watertown-mn,Watertown,MN,/city/watertown,True,INDEX_CANDIDATE,1,1,2149,2149,82.464,82.464,1,True,True,2,False,existing-retain
+waterville-mn,Waterville,MN,/city/waterville,True,INDEX_CANDIDATE,1,1,1058,1058,63.164,63.164,1,True,False,0,False,existing-retain
+waverly-mn,Waverly,MN,/city/waverly-mn,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,5,0.297,0.297,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+west-concord-mn,West Concord,MN,/city/west-concord-mn,False,INDEX_CANDIDATE,1,1,386,386,46.45,46.45,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+winsted-mn,Winsted,MN,/city/winsted,True,INDEX_CANDIDATE,1,1,273,273,23.393,23.393,1,True,False,0,False,existing-retain
+zumbro-falls-mn,Zumbro Falls,MN,/city/zumbro-falls,True,INDEX_CANDIDATE,1,1,123,123,15.57,15.57,1,True,False,0,False,existing-retain
+st-joseph-mo,St. Joseph,MO,/city/st-joseph-mo,False,INDEX_CANDIDATE,6,6,17931,17931,91.665,0.043,6,True,True,1,False,hold-pending-eligibility-and-editorial-review
+picayune-ms,Picayune,MS,/city/picayune-ms,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,2,0.016,0.016,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+anderson-creek-nc,Anderson Creek,NC,/city/anderson-creek-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,36,0.397,0.397,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+ayden-nc,Ayden,NC,/city/ayden,True,INDEX_CANDIDATE,1,1,2112,2112,42.206,42.206,1,True,False,0,False,existing-retain
+conover-nc,Conover,NC,/city/conover-nc,False,INDEX_CANDIDATE,1,1,109,109,1.144,1.144,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+eastover-nc,Eastover,NC,/city/eastover-nc,False,INDEX_CANDIDATE,1,1,4023,4023,43.648,43.648,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+fayetteville-nc,Fayetteville,NC,/metronet/fayetteville,True,INDEX_CANDIDATE,9,9,66936,66936,90.844,1.368,9,True,True,1,False,existing-retain
+five-points-nc,Five Points,NC,/city/five-points-nc,False,INDEX_CANDIDATE,1,1,12553,12553,67.1,67.1,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+greenville-nc,Greenville,NC,/city/greenville,True,INDEX_CANDIDATE,2,2,21858,21858,71.339,50.678,2,True,True,1,False,existing-retain
+grimesland-nc,Grimesland,NC,/city/grimesland,True,INDEX_CANDIDATE,1,1,1031,1031,34.914,34.914,1,True,False,0,False,existing-retain
+havelock-nc,Havelock,NC,/metronet/havelock,True,INDEX_CANDIDATE,1,1,4443,4443,59.846,59.846,1,True,True,1,False,existing-retain
+hickory-nc,Hickory,NC,/city/hickory,True,INDEX_CANDIDATE,2,2,9775,9775,34.09,23.104,2,True,True,1,False,existing-retain
+hope-mills-nc,Hope Mills,NC,/city/hope-mills,True,INDEX_CANDIDATE,1,1,10686,10686,73.519,73.519,1,True,True,1,False,existing-retain
+jacksonville-nc,Jacksonville,NC,/city/jacksonville,True,INDEX_CANDIDATE,3,3,26066,26066,82.712,55.883,3,True,True,1,False,existing-retain
+linden-nc,Linden,NC,/city/linden,True,INDEX_CANDIDATE,1,1,371,371,14.346,14.346,1,True,False,0,False,existing-retain
+lumber-bridge-nc,Lumber Bridge,NC,/city/lumber-bridge-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,27,1.944,1.944,1,True,False,1,False,hold-pending-eligibility-and-editorial-review
+midway-park-nc,Midway Park,NC,/city/midway-park,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,0,False,existing-retain
+new-bern-nc,New Bern,NC,/city/new-bern,True,INDEX_CANDIDATE,2,2,20978,20978,77.016,53.006,2,True,True,1,False,existing-retain
+newton-nc,Newton,NC,/city/newton-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,74,0.653,0.653,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+parkton-nc,Parkton,NC,/city/parkton,True,INDEX_CANDIDATE,1,1,639,639,21.194,21.194,1,True,False,0,False,existing-retain
+piney-green-nc,Piney Green,NC,/city/piney-green-nc,False,INDEX_CANDIDATE,1,1,677,677,29.68,29.68,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+pollocksville-nc,Pollocksville,NC,/city/pollocksville-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,53,4.557,4.557,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+raeford-nc,Raeford,NC,/city/raeford,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+red-oak-nc,Red Oak,NC,/city/red-oak-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,13,0.58,0.58,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+richlands-nc,Richlands,NC,/city/richlands-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,5,0.059,0.059,1,True,False,1,False,hold-pending-eligibility-and-editorial-review
+rocky-mount-nc,Rocky Mount,NC,/city/rocky-mount,True,INDEX_CANDIDATE,3,3,7963,7963,47.258,0.317,3,True,True,2,False,existing-retain
+simpson-nc,Simpson,NC,/city/simpson-nc,False,INDEX_CANDIDATE,1,1,297,297,96.743,96.743,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+wade-nc,Wade,NC,/city/wade-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,33,2.322,2.322,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+wilmington-nc,Wilmington,NC,/city/wilmington-nc,False,INDEX_CANDIDATE,3,3,10000,10000,51.542,2.307,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+winterville-nc,Winterville,NC,/city/winterville,True,INDEX_CANDIDATE,1,1,9383,9383,80.867,80.867,1,True,True,1,False,existing-retain
+wrightsville-beach-nc,Wrightsville Beach,NC,/city/wrightsville-beach-nc,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,8,0.746,0.746,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+bennington-ne,Bennington,NE,/city/bennington,True,INDEX_CANDIDATE,1,1,3629,3629,50.277,50.277,1,True,True,2,False,existing-retain
+elkhorn-ne,Elkhorn,NE,/city/elkhorn,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,0,False,existing-retain
+gretna-ne,Gretna,NE,/city/gretna-ne,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,9,0.109,0.109,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+omaha-ne,Omaha,NE,/metronet/omaha,True,INDEX_CANDIDATE,10,10,34460,34460,77.877,0.795,10,True,True,1,False,existing-retain
+south-sioux-city-ne,South Sioux City,NE,/city/south-sioux-city-ne,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,12,0.24,0.24,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+waterloo-ne,Waterloo,NE,/city/waterloo-ne,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,76,4.6,4.6,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+albuquerque-nm,Albuquerque,NM,/city/albuquerque-nm,False,INDEX_CANDIDATE,6,6,10147,10147,48.298,0.431,6,True,True,1,False,hold-pending-eligibility-and-editorial-review
+las-cruces-nm,Las Cruces,NM,/city/las-cruces-nm,False,INDEX_CANDIDATE,4,4,11121,11121,58.655,8.886,4,True,True,2,False,hold-pending-eligibility-and-editorial-review
+sandia-heights-nm,Sandia Heights,NM,/city/sandia-heights-nm,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,41,0.594,0.594,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+university-park-nm,University Park,NM,/city/university-park-nm,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,8,33.333,33.333,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+beavercreek-oh,Beavercreek,OH,/metronet/beavercreek,True,INDEX_CANDIDATE,6,5,14206,16736,96.667,37.47,6,True,True,2,False,existing-retain
+beavercreek-township-oh,Beavercreek Township,OH,/city/beavercreek-township,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,False,False,2,False,existing-retain
+bellbrook-oh,Bellbrook,OH,/city/bellbrook,True,INDEX_CANDIDATE,1,1,3589,3589,82.734,82.734,1,True,True,1,False,existing-retain
+brookville-oh,Brookville,OH,/metronet/brookville,True,INDEX_CANDIDATE,1,1,2364,2364,46.747,46.747,1,True,True,1,False,existing-retain
+centerville-oh,Centerville,OH,/city/centerville-oh,False,INDEX_CANDIDATE,2,2,266,266,2.283,0.425,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+clayton-oh,Clayton,OH,/city/clayton,True,INDEX_CANDIDATE,3,3,11813,11813,91.326,53.708,3,True,True,1,False,existing-retain
+crystal-lakes-oh,Crystal Lakes,OH,/city/crystal-lakes-oh,False,INDEX_CANDIDATE,1,1,930,930,49.706,49.706,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+dayton-oh,Dayton,OH,/city/dayton,True,INDEX_CANDIDATE,4,2,3333,8110,83.608,0.021,4,True,True,1,False,existing-retain
+donnelsville-oh,Donnelsville,OH,/city/donnelsville-oh,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,91,78.448,78.448,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+englewood-oh,Englewood,OH,/metronet/englewood,True,EDITORIAL_EVIDENCE_HOLD,1,0,0,7781,91.326,91.326,1,True,True,1,False,existing-retain
+fairborn-oh,Fairborn,OH,/city/fairborn,True,INDEX_CANDIDATE,1,1,1024,1024,7.485,7.485,1,True,True,1,False,existing-retain
+findlay-oh,Findlay,OH,/city/findlay,True,INDEX_CANDIDATE,1,1,16298,16298,73.833,73.833,1,True,True,1,False,existing-retain
+huber-heights-oh,Huber Heights,OH,/city/huber-heights-oh,False,INDEX_CANDIDATE,1,1,16154,16154,85.017,85.017,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+kent-oh,Kent,OH,/city/kent-oh,False,INDEX_CANDIDATE,1,1,899,899,7.376,7.376,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+kettering-oh,Kettering,OH,/city/kettering-oh,False,INDEX_CANDIDATE,2,2,2589,2589,37.47,0.587,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+medway-oh,Medway,OH,/city/medway,True,EDITORIAL_EVIDENCE_HOLD,0,0,0,0,,,0,True,False,0,False,existing-retain
+new-carlisle-oh,New Carlisle,OH,/city/new-carlisle,True,INDEX_CANDIDATE,1,1,3531,3531,50.035,50.035,1,True,True,1,False,existing-retain
+phillipsburg-oh,Phillipsburg,OH,/city/phillipsburg-oh,False,INDEX_CANDIDATE,1,1,254,254,92.364,92.364,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+piqua-oh,Piqua,OH,/metronet/piqua,True,INDEX_CANDIDATE,1,1,8654,8654,81.319,81.319,1,True,True,2,False,existing-retain
+springfield-oh,Springfield,OH,/city/springfield-oh,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,33,0.497,0.497,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+spring-valley-oh,Spring Valley,OH,/city/spring-valley-oh,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,24,2.089,2.089,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+stow-oh,Stow,OH,/city/stow-oh,False,INDEX_CANDIDATE,1,1,2123,2123,16.6,16.6,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+tipp-city-oh,Tipp City,OH,/city/tipp-city,True,INDEX_CANDIDATE,1,1,7396,7396,77.526,77.526,1,True,True,1,False,existing-retain
+toledo-oh,Toledo,OH,/metronet/toledo,True,EDITORIAL_EVIDENCE_HOLD,2,0,0,26,0.645,0.123,2,True,False,0,False,existing-retain
+trotwood-oh,Trotwood,OH,/city/trotwood-oh,False,INDEX_CANDIDATE,1,1,697,697,12.622,12.622,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+troy-oh,Troy,OH,/city/troy,True,INDEX_CANDIDATE,1,1,12620,12620,85.27,85.27,1,True,True,1,False,existing-retain
+vandalia-oh,Vandalia,OH,/city/vandalia,True,INDEX_CANDIDATE,1,1,4718,4718,83.608,83.608,1,True,True,1,False,existing-retain
+west-milton-oh,West Milton,OH,/metronet/west-milton,True,INDEX_CANDIDATE,2,2,1743,1743,60.062,0.517,2,True,True,1,False,existing-retain
+xenia-oh,Xenia,OH,/city/xenia-oh,False,INDEX_CANDIDATE,1,1,1921,1921,11.479,11.479,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+broken-arrow-ok,Broken Arrow,OK,/city/broken-arrow-ok,False,INDEX_CANDIDATE,3,3,14499,14499,42.842,20.269,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+tulsa-ok,Tulsa,OK,/city/tulsa-ok,False,INDEX_CANDIDATE,2,2,799,799,11.604,0.024,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+north-sioux-city-sd,North Sioux City,SD,/city/north-sioux-city-sd,False,INDEX_CANDIDATE,1,1,159,159,5.404,5.404,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+abernathy-tx,Abernathy,TX,/city/abernathy-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.189,0.189,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+abilene-tx,Abilene,TX,/city/abilene-tx,False,INDEX_CANDIDATE,5,5,1080,1080,6.608,0.109,5,True,False,0,False,hold-pending-eligibility-and-editorial-review
+alamo-tx,Alamo,TX,/city/alamo-tx,False,INDEX_CANDIDATE,1,1,2241,2241,18.267,18.267,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+alton-tx,Alton,TX,/city/alton-tx,False,INDEX_CANDIDATE,1,1,4458,4458,35.238,35.238,1,True,True,2,False,hold-pending-eligibility-and-editorial-review
+amarillo-tx,Amarillo,TX,/city/amarillo-tx,False,INDEX_CANDIDATE,13,13,911,911,4.521,0.066,13,True,True,2,False,hold-pending-eligibility-and-editorial-review
+borger-tx,Borger,TX,/city/borger-tx,False,INDEX_CANDIDATE,1,1,5931,5931,87.285,87.285,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+bryan-tx,Bryan,TX,/city/bryan,True,INDEX_CANDIDATE,5,5,25178,25178,88.849,35.072,5,True,True,2,False,existing-retain
+burkburnett-tx,Burkburnett,TX,/city/burkburnett-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,31,0.607,0.607,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+canyon-tx,Canyon,TX,/city/canyon-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,30,0.326,0.326,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+college-station-tx,College Station,TX,/city/college-station-tx,False,INDEX_CANDIDATE,2,2,318,318,1.005,0.635,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+copperas-cove-tx,Copperas Cove,TX,/city/copperas-cove-tx,False,INDEX_CANDIDATE,1,1,11050,11050,72.63,72.63,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+denison-tx,Denison,TX,/city/denison-tx,False,INDEX_CANDIDATE,2,2,4915,4915,33.811,26.917,2,True,True,3,False,hold-pending-eligibility-and-editorial-review
+donna-tx,Donna,TX,/city/donna-tx,False,INDEX_CANDIDATE,1,1,159,159,0.955,0.955,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+edinburg-tx,Edinburg,TX,/city/edinburg-tx,False,INDEX_CANDIDATE,2,2,2473,2473,10.799,7.826,2,True,True,2,False,hold-pending-eligibility-and-editorial-review
+grape-creek-tx,Grape Creek,TX,/city/grape-creek-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,11,0.089,0.089,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+harlingen-tx,Harlingen,TX,/city/harlingen-tx,False,INDEX_CANDIDATE,2,2,1390,1390,6.351,2.362,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+huntsville-tx,Huntsville,TX,/city/huntsville-tx,False,INDEX_CANDIDATE,2,2,1434,1434,15.653,0.008,2,True,False,0,False,hold-pending-eligibility-and-editorial-review
+iowa-park-tx,Iowa Park,TX,/city/iowa-park-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.021,0.021,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+kempner-tx,Kempner,TX,/city/kempner-tx,False,INDEX_CANDIDATE,1,1,159,159,3.873,3.873,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+killeen-tx,Killeen,TX,/city/killeen-tx,False,INDEX_CANDIDATE,3,3,5372,5372,14.775,1.103,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+la-feria-tx,La Feria,TX,/city/la-feria-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,10,0.19,0.19,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+la-homa-tx,La Homa,TX,/city/la-homa-tx,False,INDEX_CANDIDATE,1,1,5420,5420,29.374,29.374,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+lake-colorado-city-tx,Lake Colorado City,TX,/city/lake-colorado-city-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,55,1.48,1.48,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+laredo-tx,Laredo,TX,/city/laredo-tx,False,INDEX_CANDIDATE,5,5,15914,15914,39.913,2.637,5,True,True,1,False,hold-pending-eligibility-and-editorial-review
+lindale-tx,Lindale,TX,/city/lindale-tx,False,INDEX_CANDIDATE,1,1,400,400,9.884,9.884,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+linn-tx,Linn,TX,/city/linn-tx,False,INDEX_CANDIDATE,1,1,3546,3546,14.434,14.434,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+littlefield-tx,Littlefield,TX,/city/littlefield-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,6,0.167,0.167,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+lubbock-tx,Lubbock,TX,/city/lubbock-tx,False,INDEX_CANDIDATE,14,14,8724,8724,47.849,0.989,14,True,True,1,False,hold-pending-eligibility-and-editorial-review
+mcallen-tx,McAllen,TX,/city/mcallen-tx,False,INDEX_CANDIDATE,2,2,2163,2163,11.77,0.054,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+mission-tx,Mission,TX,/city/mission-tx,False,INDEX_CANDIDATE,1,1,7441,7441,25.94,25.94,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+nacogdoches-tx,Nacogdoches,TX,/city/nacogdoches-tx,False,INDEX_CANDIDATE,3,3,3170,3170,23.669,0.821,3,True,False,0,False,hold-pending-eligibility-and-editorial-review
+olton-tx,Olton,TX,/city/olton-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,35,2.737,2.737,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+pampa-tx,Pampa,TX,/city/pampa-tx,False,INDEX_CANDIDATE,1,1,327,327,3.194,3.194,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+pharr-tx,Pharr,TX,/city/pharr-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.004,0.004,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+plainview-tx,Plainview,TX,/city/plainview-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,1,0.01,0.01,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+san-angelo-tx,San Angelo,TX,/city/san-angelo-tx,False,INDEX_CANDIDATE,4,4,4017,4017,62.416,0.615,4,True,True,2,False,hold-pending-eligibility-and-editorial-review
+san-juan-tx,San Juan,TX,/city/san-juan-tx,False,INDEX_CANDIDATE,1,1,1435,1435,10.899,10.899,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+shallowater-tx,Shallowater,TX,/city/shallowater-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,11,0.406,0.406,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+slaton-tx,Slaton,TX,/city/slaton-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,5,0.129,0.129,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+tyler-tx,Tyler,TX,/city/tyler-tx,False,INDEX_CANDIDATE,8,8,17304,17304,65.98,2.047,8,True,True,2,False,hold-pending-eligibility-and-editorial-review
+weslaco-tx,Weslaco,TX,/city/weslaco-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,10,0.071,0.071,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+whitehouse-tx,Whitehouse,TX,/city/whitehouse-tx,False,INDEX_CANDIDATE,1,1,1741,1741,30.384,30.384,1,True,True,1,False,hold-pending-eligibility-and-editorial-review
+wichita-falls-tx,Wichita Falls,TX,/city/wichita-falls-tx,False,INDEX_CANDIDATE,8,8,11723,11723,54.914,0.52,8,True,True,1,False,hold-pending-eligibility-and-editorial-review
+wolfforth-tx,Wolfforth,TX,/city/wolfforth-tx,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,68,1.519,1.519,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+chesapeake-va,Chesapeake,VA,/city/chesapeake-va,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,3,0.045,0.045,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+norfolk-va,Norfolk,VA,/city/norfolk,True,INDEX_CANDIDATE,14,14,53269,53269,97.637,13.761,14,True,True,1,False,existing-retain
+virginia-beach-va,Virginia Beach,VA,/city/virginia-beach-va,False,INDEX_CANDIDATE,3,3,139,139,62.147,0.035,3,True,True,1,False,hold-pending-eligibility-and-editorial-review
+beloit-wi,Beloit,WI,/city/beloit-wi,False,INDEX_CANDIDATE,1,1,148,148,0.832,0.832,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+la-crosse-wi,La Crosse,WI,/metronet/la-crosse,True,INDEX_CANDIDATE,2,2,9138,9138,48.342,36.188,2,True,True,2,False,existing-retain
+mount-pleasant-wi,Mount Pleasant,WI,/city/mount-pleasant-wi,False,INDEX_CANDIDATE,2,2,3492,3492,41.7,1.087,2,True,True,1,False,hold-pending-eligibility-and-editorial-review
+onalaska-wi,Onalaska,WI,/city/onalaska,True,INDEX_CANDIDATE,1,1,971,971,11.428,11.428,1,True,True,1,False,existing-retain
+racine-wi,Racine,WI,/city/racine-wi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,13,0.144,0.144,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
+raymond-wi,Raymond,WI,/city/raymond-wi,False,EDITORIAL_EVIDENCE_HOLD,1,0,0,17,0.556,0.556,1,True,False,0,False,hold-pending-eligibility-and-editorial-review
