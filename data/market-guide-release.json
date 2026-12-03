@@ -1,0 +1,308 @@
+{
+  "purpose": "Second opt-in expansion cohort: local internet guides using historical ZIP evidence and attributed local context, not confirmed current Metronet retail markets.",
+  "batch": 1,
+  "records": [
+    {
+      "slug": "huber-heights-oh",
+      "largestHistoricalPrimaryZipLocations": 16154,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "five-points-nc",
+      "largestHistoricalPrimaryZipLocations": 12553,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "shadeland-in",
+      "largestHistoricalPrimaryZipLocations": 12384,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "waverly-mi",
+      "largestHistoricalPrimaryZipLocations": 9792,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "lawrence-in",
+      "largestHistoricalPrimaryZipLocations": 8514,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "kentwood-mi",
+      "largestHistoricalPrimaryZipLocations": 7824,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "mission-tx",
+      "largestHistoricalPrimaryZipLocations": 7441,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "south-elgin-il",
+      "largestHistoricalPrimaryZipLocations": 6544,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "las-cruces-nm",
+      "largestHistoricalPrimaryZipLocations": 5913,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "la-homa-tx",
+      "largestHistoricalPrimaryZipLocations": 5420,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "wekiwa-springs-fl",
+      "largestHistoricalPrimaryZipLocations": 5362,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "marion-oaks-fl",
+      "largestHistoricalPrimaryZipLocations": 4867,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "alton-tx",
+      "largestHistoricalPrimaryZipLocations": 4458,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "wacousta-mi",
+      "largestHistoricalPrimaryZipLocations": 4394,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "aurora-il",
+      "largestHistoricalPrimaryZipLocations": 4173,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "eastover-nc",
+      "largestHistoricalPrimaryZipLocations": 4023,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "liberty-triangle-fl",
+      "largestHistoricalPrimaryZipLocations": 4020,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "cimarron-hills-co",
+      "largestHistoricalPrimaryZipLocations": 3770,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "grandville-mi",
+      "largestHistoricalPrimaryZipLocations": 3764,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "horizon-west-fl",
+      "largestHistoricalPrimaryZipLocations": 3757,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "linn-tx",
+      "largestHistoricalPrimaryZipLocations": 3546,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "casselberry-fl",
+      "largestHistoricalPrimaryZipLocations": 3335,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "evansdale-ia",
+      "largestHistoricalPrimaryZipLocations": 3097,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "ocala-fl",
+      "largestHistoricalPrimaryZipLocations": 3013,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "credit-river-mn",
+      "largestHistoricalPrimaryZipLocations": 2735,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "goldenrod-fl",
+      "largestHistoricalPrimaryZipLocations": 2697,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "silvis-il",
+      "largestHistoricalPrimaryZipLocations": 2683,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "west-dundee-il",
+      "largestHistoricalPrimaryZipLocations": 2610,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "kettering-oh",
+      "largestHistoricalPrimaryZipLocations": 2530,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "campton-hills-il",
+      "largestHistoricalPrimaryZipLocations": 2375,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "university-fl",
+      "largestHistoricalPrimaryZipLocations": 2248,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "alamo-tx",
+      "largestHistoricalPrimaryZipLocations": 2241,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "forest-hills-mi",
+      "largestHistoricalPrimaryZipLocations": 2227,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "pine-hills-fl",
+      "largestHistoricalPrimaryZipLocations": 2194,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "mcallen-tx",
+      "largestHistoricalPrimaryZipLocations": 2153,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "stow-oh",
+      "largestHistoricalPrimaryZipLocations": 2123,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "xenia-oh",
+      "largestHistoricalPrimaryZipLocations": 1921,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "windsor-heights-ia",
+      "largestHistoricalPrimaryZipLocations": 1797,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "walker-mi",
+      "largestHistoricalPrimaryZipLocations": 1793,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "carlisle-ia",
+      "largestHistoricalPrimaryZipLocations": 1614,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "edinburg-tx",
+      "largestHistoricalPrimaryZipLocations": 1532,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "flint-mi",
+      "largestHistoricalPrimaryZipLocations": 1438,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "san-juan-tx",
+      "largestHistoricalPrimaryZipLocations": 1435,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "logansport-in",
+      "largestHistoricalPrimaryZipLocations": 1160,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "winter-springs-fl",
+      "largestHistoricalPrimaryZipLocations": 1126,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "harlingen-tx",
+      "largestHistoricalPrimaryZipLocations": 971,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "crystal-lakes-oh",
+      "largestHistoricalPrimaryZipLocations": 930,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "kent-oh",
+      "largestHistoricalPrimaryZipLocations": 899,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "minnetrista-mn",
+      "largestHistoricalPrimaryZipLocations": 899,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "northview-mi",
+      "largestHistoricalPrimaryZipLocations": 837,
+      "evidenceTier": "primary-historical-ZIP"
+    }
+  ],
+  "slugs": [
+    "huber-heights-oh",
+    "five-points-nc",
+    "shadeland-in",
+    "waverly-mi",
+    "lawrence-in",
+    "kentwood-mi",
+    "mission-tx",
+    "south-elgin-il",
+    "las-cruces-nm",
+    "la-homa-tx",
+    "wekiwa-springs-fl",
+    "marion-oaks-fl",
+    "alton-tx",
+    "wacousta-mi",
+    "aurora-il",
+    "eastover-nc",
+    "liberty-triangle-fl",
+    "cimarron-hills-co",
+    "grandville-mi",
+    "horizon-west-fl",
+    "linn-tx",
+    "casselberry-fl",
+    "evansdale-ia",
+    "ocala-fl",
+    "credit-river-mn",
+    "goldenrod-fl",
+    "silvis-il",
+    "west-dundee-il",
+    "kettering-oh",
+    "campton-hills-il",
+    "university-fl",
+    "alamo-tx",
+    "forest-hills-mi",
+    "pine-hills-fl",
+    "mcallen-tx",
+    "stow-oh",
+    "xenia-oh",
+    "windsor-heights-ia",
+    "walker-mi",
+    "carlisle-ia",
+    "edinburg-tx",
+    "flint-mi",
+    "san-juan-tx",
+    "logansport-in",
+    "winter-springs-fl",
+    "harlingen-tx",
+    "crystal-lakes-oh",
+    "kent-oh",
+    "minnetrista-mn",
+    "northview-mi"
+  ]
+}

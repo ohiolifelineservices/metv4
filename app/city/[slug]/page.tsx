@@ -10,7 +10,7 @@ import { HeroConversionCtas } from "@/components/hero-conversion-ctas"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import {
   getAllCitySlugs, slugToCity, getStateForSlug, getCitiesForState,
-  cityToSlug, getStateAbbreviation, stateToSlug, PRIORITY_MARKET_SLUGS, getExpansionEvidence,
+  cityToSlug, getStateAbbreviation, stateToSlug, PRIORITY_MARKET_SLUGS, getExpansionEvidence, isGuideReleaseMarket,
 } from "@/lib/city-data"
 import { cityIntro, cityAngle, cityAvailabilityNote, cityFaqs, citySecondaryContent } from "@/lib/city-content"
 import { getPriorityCityContent } from "@/lib/priority-city-content"
@@ -56,6 +56,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
   const secondary = priorityContent?.secondary ?? citySecondaryContent(city, state)
   const availabilityNote = priorityContent?.availability ?? cityAvailabilityNote(city)
   const candidate = Boolean(getExpansionEvidence(slug))
+  const guide = isGuideReleaseMarket(slug)
   const faqs = cityFaqs(city, state, abbr).map(faq => !candidate ? faq : { ...faq, answer: faq.answer.replace(`Metroconet offers Metronet's current lineup in ${city}:`, `The published plan catalog for eligible addresses includes`).replace(`Pricing in ${city} matches Metronet's standard residential pricing:`, `Published residential plan pricing, subject to address eligibility:`).replace(`Enter your zip code in the availability checker to confirm your area`, `Use the availability checker as a starting point`).replace(`for new Metronet service in ${city} and across ${state}`, `for eligible new Metronet service`) })
 
   return (
@@ -81,7 +82,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
           </p>
           <PromoBadge className="mb-6" />
           <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-display font-extrabold text-white max-w-3xl leading-[1.04]" data-testid="city-heading">
-            Metronet Fiber Internet in <span className="text-gradient-purple">{city}, {abbr}</span>
+            {guide ? "Internet plans and fiber coverage in" : "Metronet Fiber Internet in"} <span className="text-gradient-purple">{city}, {abbr}</span>
           </h1>
           <p className="text-white/65 text-base sm:text-lg max-w-2xl mt-6 leading-relaxed">
             Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline} {candidate && "Subject to address and offer eligibility."}
@@ -108,7 +109,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
           <div className="lg:col-span-7">
             <ScrollReveal className="prose-mc">
               <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-white leading-[1.15] mb-6">
-                Why choose Metronet fiber in {city}?
+                {guide ? `Comparing internet options in ${city}` : `Why choose Metronet fiber in ${city}?`}
               </h2>
               <p>{candidate ? `Compare the current published Metronet plans while researching internet for ${city}, ${abbr}. Availability and offers depend on the exact installation address.` : intro}</p>
 
@@ -174,7 +175,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
                   data-testid="city-sidebar-cta"
                   className="btn-shine block text-center mt-8 bg-mc-purple text-white font-display font-bold text-sm py-3.5 rounded-full hover:bg-mc-green hover:text-black transition-colors"
                 >
-                  Order Metronet in {city}
+                  {guide ? "Compare plans & check eligibility" : `Order Metronet in ${city}`}
                 </Link>
               </div>
             </ScrollReveal>

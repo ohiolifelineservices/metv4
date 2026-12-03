@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { PRIORITY_MARKET_SLUGS } from "@/lib/city-data"
+import { PRIORITY_MARKET_SLUGS, isGuideReleaseMarket } from "@/lib/city-data"
 
 const SITE_URL = "https://metroconet.com"
 const OG_IMAGE = "/og-image.png"
@@ -64,10 +64,11 @@ function stableVariantIndex(value: string, count: number): number {
 }
 
 export function cityMetadata(slug: string, city: string, abbr: string, canonicalPath: string): Metadata {
-  const title = `Metronet ${city}, ${abbr} | Plans from $60 | FREE Month`
+  const guide = isGuideReleaseMarket(slug)
+  const title = guide ? `Internet in ${city}, ${abbr} | Metronet Plans & Coverage` : `Metronet ${city}, ${abbr} | Plans from $60 | FREE Month`
   const explicit = TOP_CITY_DESCRIPTIONS[slug]
   const priorityIndex = PRIORITY_MARKET_SLUGS.indexOf(slug)
-  const description = explicit
+  const description = guide ? `Compare internet options in ${city}, ${abbr}, including historical fiber coverage, local networks and published Metronet plans. Check address eligibility.` : explicit
     ? explicit(city, abbr)
     : priorityIndex >= 0
       ? PRIORITY_CITY_VARIANTS[priorityIndex % PRIORITY_CITY_VARIANTS.length](city, abbr)

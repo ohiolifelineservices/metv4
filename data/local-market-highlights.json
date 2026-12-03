@@ -18,7 +18,7 @@
     },
     {
       "slug": "cimarron-hills-co",
-      "text": "Cimarron Hills is a distinct community surrounded by Colorado Springs, according to August 2025 reporting; a Colorado Springs service result should not be assumed to apply to every Cimarron Hills address.",
+      "text": "August 2025 reporting describes Cimarron Hills as a distinct community surrounded by Colorado Springs. A Colorado Springs service result cannot automatically be applied here.",
       "url": "https://gazette.com/2025/08/10/annexations-across-northeast-colorado-springs-expand-the-city-into-enclaves/"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "slug": "casselberry-fl",
-      "text": "Seminole County’s broadband assessment identifies gaps in higher-speed coverage in parts of Casselberry.",
+      "text": "Seminole County’s broadband assessment discusses Spectrum and higher-speed coverage gaps in parts of Casselberry and Altamonte Springs.",
       "url": "https://beta.seminolecountyfl.gov/departments-services/county-managers-office/broadband"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "slug": "evansdale-ia",
-      "text": "The Evansdale public library’s local resource directory lists CenturyLink, Mediacom and Metronet as internet options.",
+      "text": "Evansdale’s public library local resource directory lists CenturyLink, Mediacom and Metronet fiber. Review which providers can actually connect your home.",
       "url": "https://www.evansdale.lib.ia.us/online-resources/local-info"
     },
     {
@@ -123,7 +123,7 @@
     },
     {
       "slug": "huber-heights-oh",
-      "text": "Huber Heights maintains municipal information about the Metronet fiber construction project.",
+      "text": "Huber Heights publishes information about Metronet’s fiber construction project, a useful starting point for residents looking into installation in their neighborhood.",
       "url": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction"
     },
     {
@@ -180,6 +180,236 @@
       "slug": "plato-mn",
       "text": "Nuvera markets fiber service in Plato, subject to an address check.",
       "url": "https://nuvera.net/service-locations/plato/"
+    },
+    {
+      "slug": "five-points-nc",
+      "text": "ZIP 28376 covers Five Points and other Hoke County communities. A service result for Raeford or another part of this postal area is not necessarily the result for a Five Points address.",
+      "url": "https://www.zipdatamaps.com/28376"
+    },
+    {
+      "slug": "shadeland-in",
+      "text": "A report on Tippecanoe County broadband investment identifies Shadeland among the locations in a Tipmont Wintek fiber project. Compare that network separately from Metronet.",
+      "url": "https://www.benton.org/headlines/tippecanoe-county-indiana-invests-15-million-american-rescue-plan-funds-broadband"
+    },
+    {
+      "slug": "waverly-mi",
+      "text": "Waverly is a census-designated community rather than an incorporated municipality, as described in Delta Township’s planning material. Postal and township coverage are not interchangeable.",
+      "url": "https://cms9files.revize.com/deltatwpmi/Document_Center/How%20Do%20I/Major%20Delta%20Township%20Plan/test%202023%20Parks%20and%20Recreation%20Master%20Plan.pdf"
+    },
+    {
+      "slug": "lawrence-in",
+      "text": "A December 2022 Metronet announcement identified Lawrence and Granger as markets in its multi-gig rollout. Current speed choices still depend on the specific address.",
+      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2022-12-27-metronet-connects-granger-and-lawrence-to-symmetrical-multi-gigabit-speeds"
+    },
+    {
+      "slug": "kentwood-mi",
+      "text": "A May 2024 Gaines Township board memo discussed existing Kentwood fiber installation alongside a Metronet request for work north of M-6 in Gaines Township; those are separate service geographies.",
+      "url": "https://cms2.revize.com/revize/gaines/05_13_2024%20Township%20Board%20Meeting%20Agenda%20Packet%204.pdf"
+    },
+    {
+      "slug": "mission-tx",
+      "text": "Vexus announced its initial fiber launch in Mission neighborhoods in July 2024. Confirm the network and current retail offer at your installation address.",
+      "url": "https://www.vexusfiber.com/press-releases/vexus-offers-fiber-internet-in-mission/"
+    },
+    {
+      "slug": "south-elgin-il",
+      "text": "Broadband Map’s local comparison identifies Metronet and AT&T fiber in South Elgin; check the actual plans at your address rather than assuming both networks reach the same streets.",
+      "url": "https://broadbandmap.com/internet-providers/south-elgin-il/"
+    },
+    {
+      "slug": "las-cruces-nm",
+      "text": "A July 22, 2025 city street-work notice described aerial and underground fiber installation by crews working for Metronet and Vexus in Las Cruces.",
+      "url": "https://lascruces.gov/rt-update/street-work-notice-fiber-line-installations-july-22-2025/"
+    },
+    {
+      "slug": "la-homa-tx",
+      "text": "Broadband Map’s local comparison identifies Metronet and Smartcom Telephone fiber in La Homa. Reported network presence is not a live order qualification.",
+      "url": "https://broadbandmap.com/internet-providers/la-homa-tx/"
+    },
+    {
+      "slug": "wekiwa-springs-fl",
+      "text": "A local broadband comparison lists several reported fiber networks, including Metronet, WOW and Quantum Fiber, as well as Spectrum cable.",
+      "url": "https://broadbandmap.com/internet-providers/wekiwa-springs-fl/"
+    },
+    {
+      "slug": "marion-oaks-fl",
+      "text": "Marion County’s broadband initiative describes Comcast fiber grant activity covering parts of Marion Oaks and other communities. Grant boundaries should not be interpreted as completed service coverage.",
+      "url": "https://www.marionfl.org/our-county/marion-county-broadband-initiative"
+    },
+    {
+      "slug": "alton-tx",
+      "text": "A comparison based on December 2025 FCC reporting identifies Metronet fiber in Alton. Check your individual property for current network and plan options.",
+      "url": "https://broadbandtrail.com/internet/texas/alton/"
+    },
+    {
+      "slug": "wacousta-mi",
+      "text": "Clinton County describes a Frontier grant project scheduled for 2025–2026, targeting about 3,600 locations countywide; that total is not a Wacousta coverage count.",
+      "url": "https://www.clinton-county.org/909/Broadband-Initiative"
+    },
+    {
+      "slug": "aurora-il",
+      "text": "Aurora’s September 8, 2026 approval of a conditional use for a Metronet communications utility facility documents infrastructure activity, not confirmation that every home can order fiber.",
+      "url": "https://aurora-il.legistar.com/LegislationDetail.aspx?FullText=1&GUID=B876C883-6A18-4037-AF09-59F3E5F99F87&ID=8194182&Options=&Search="
+    },
+    {
+      "slug": "eastover-nc",
+      "text": "A March 2022 Cumberland County economic development announcement named Eastover and Hope Mills in the planned expansion beyond Fayetteville.",
+      "url": "https://fcedc.com/metronet-launches-gigabit-internet-service-in-cumberland-county/"
+    },
+    {
+      "slug": "liberty-triangle-fl",
+      "text": "BroadbandTrail identifies Metronet among reported internet options in portions of Liberty Triangle. Compare availability at the actual property rather than the whole census-designated place.",
+      "url": "https://broadbandtrail.com/internet/florida/liberty-triangle/"
+    },
+    {
+      "slug": "grandville-mi",
+      "text": "A local broadband comparison identifies Metronet and AT&T fiber alongside Xfinity cable in Grandville. Compare upload speeds, regular pricing and installation at your address.",
+      "url": "https://broadbandmap.com/internet-providers/grandville-mi/"
+    },
+    {
+      "slug": "horizon-west-fl",
+      "text": "A local comparison identifies AT&T, Quantum Fiber and Spectrum among reported fiber networks in Horizon West; check which network actually reaches your development.",
+      "url": "https://broadbandmap.com/internet-providers/horizon-west-fl/"
+    },
+    {
+      "slug": "linn-tx",
+      "text": "A comparison for ZIP 78542 is labeled Edinburg and reports Metronet. Because the postal area is shared, it does not establish service in Linn itself.",
+      "url": "https://www.inmyarea.com/internet/78542/providers"
+    },
+    {
+      "slug": "ocala-fl",
+      "text": "Ocala offers residential inquiries through its municipal Ocala Fiber Network. Compare that separate local network with other options at the address.",
+      "url": "https://www.ocalafl.gov/government/city-departments-i-z/ocala-fiber-network/"
+    },
+    {
+      "slug": "credit-river-mn",
+      "text": "Broadband Map’s Credit River comparison identifies Netwave and Metronet fiber; coverage can vary between properties.",
+      "url": "https://broadbandmap.com/internet-providers/credit-river-mn/"
+    },
+    {
+      "slug": "goldenrod-fl",
+      "text": "A local broadband comparison identifies Metronet, Quantum Fiber and Summit among fiber networks, alongside Spectrum and Xfinity cable.",
+      "url": "https://broadbandmap.com/internet-providers/goldenrod-fl/"
+    },
+    {
+      "slug": "silvis-il",
+      "text": "A draft regional economic development strategy identifies Silvis and Milan among communities working with Metronet. This historical planning context does not guarantee residential installation.",
+      "url": "https://bistateonline.org/documents/economic-development/5132-bi-state-region-comprehensive-economic-development-strategy-ceds-2026-draft/file#page=88"
+    },
+    {
+      "slug": "west-dundee-il",
+      "text": "A summary of the April 6, 2026 West Dundee village board meeting discusses ongoing Metronet construction issues. Check the installation status of your particular address.",
+      "url": "https://mytownview.com/illinois/kane/west-dundee/meetings/62-village-board-2026-04-06"
+    },
+    {
+      "slug": "kettering-oh",
+      "text": "The Miami Valley Communications Council describes a shared 44-mile municipal fiber backbone that includes Kettering. Municipal backbone infrastructure is distinct from residential retail service.",
+      "url": "https://www.mvcc.net/gateway-network/"
+    },
+    {
+      "slug": "campton-hills-il",
+      "text": "Campton Hills publishes a right-of-way permit application for infrastructure work. A general permit process does not establish a particular provider’s construction or residential service.",
+      "url": "https://camptonhills.illinois.gov/village-of-campton-hills-building-zoning/permit-applications/"
+    },
+    {
+      "slug": "university-fl",
+      "text": "This guide concerns University in Orange County, Florida, not the similarly named census-designated place in Hillsborough County. Confirm your address and county before comparing offers.",
+      "url": "https://www.census.gov/quickfacts/fact/table/universitycdporangecountyflorida/POP060210"
+    },
+    {
+      "slug": "alamo-tx",
+      "text": "Vexus maintains a residential fiber page for Alamo. Check the current retail brand, available tiers and installation at the property.",
+      "url": "https://www.vexusfiber.com/locations/alamo-tx/"
+    },
+    {
+      "slug": "forest-hills-mi",
+      "text": "A Forest Hills broadband comparison identifies Metronet and AT&T fiber and Xfinity cable. Postal-area network presence does not establish coverage across the whole community.",
+      "url": "https://broadbandmap.com/internet-providers/forest-hills-mi/"
+    },
+    {
+      "slug": "pine-hills-fl",
+      "text": "June 2023 local reporting described AT&T’s planned fiber expansion in Pine Hills, another network to compare at eligible addresses.",
+      "url": "https://www.clickorlando.com/news/local/2023/06/26/att-expands-home-internet-access-into-pine-hills-in-effort-to-close-digital-gap/"
+    },
+    {
+      "slug": "mcallen-tx",
+      "text": "A January 2023 Vexus announcement reported initial service to some residents in McAllen and Harlingen. The launch was not a claim of citywide availability.",
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-begins-construction-in-rio-grande-valley/"
+    },
+    {
+      "slug": "stow-oh",
+      "text": "Stow’s June 8, 2026 notice described planned Summit Connects fiber installation near Seasons Road and Hudson Drive. This construction project is distinct from confirmed residential service.",
+      "url": "https://stowohio.gov/m/newsflash/home/detail/572"
+    },
+    {
+      "slug": "xenia-oh",
+      "text": "A secondary transcript of the April 9, 2026 Xenia council meeting names AT&T, Altafiber and Metronet as installers. Construction activity does not confirm an individual home can order.",
+      "url": "https://www.myhamlet.com/xenia-oh/city-council--942/04-09-2026/ba9c3359-e047-44e0-b0bd-352875cb65d3?t=4044"
+    },
+    {
+      "slug": "windsor-heights-ia",
+      "text": "Windsor Heights’ municipal utility directory lists Metronet as an internet contact. Address eligibility still needs confirmation.",
+      "url": "https://www.windsorheights.org/719/Utilities"
+    },
+    {
+      "slug": "walker-mi",
+      "text": "Walker Public Works provides information about Metronet installation in neighborhoods and easements, useful for understanding local construction.",
+      "url": "https://www.walkermi.gov/733/MetroNet-Fiber-Installation"
+    },
+    {
+      "slug": "carlisle-ia",
+      "text": "Carlisle’s utility start and end service page lists MetroNet as an internet contact. Use an address check to confirm new service.",
+      "url": "https://www.carlisleiowa.org/1199/Utility-StartEnd-Service"
+    },
+    {
+      "slug": "edinburg-tx",
+      "text": "Vexus maintains an Edinburg residential fiber marketing page. Check the current retail offer and network availability at the property.",
+      "url": "https://www.vexusfiber.com/locations/edinburg-tx/"
+    },
+    {
+      "slug": "flint-mi",
+      "text": "Flint Township is distinct from the city of Flint. A broadband table for the township cannot establish service within the city; confirm the actual street address.",
+      "url": "https://mytownview.com/michigan/genesee/charter-township-of-flint/infrastructure/broadband"
+    },
+    {
+      "slug": "san-juan-tx",
+      "text": "A Hidalgo County broadband comparison identifies Metronet Holdings in San Juan. This reporting entity is not necessarily the current retail brand or an address-level result.",
+      "url": "https://mytownview.com/texas/hidalgo/infrastructure/broadband"
+    },
+    {
+      "slug": "logansport-in",
+      "text": "A local broadband comparison identifies Frontier and Metronet fiber in Logansport. Compare the offers each can actually provide at your address.",
+      "url": "https://broadbandmap.com/internet-providers/logansport-in/"
+    },
+    {
+      "slug": "winter-springs-fl",
+      "text": "A Winter Springs internet comparison identifies reported Metronet fiber; use current address-specific options to compare prices and installation.",
+      "url": "https://www.inmyarea.com/internet/florida/winter-springs"
+    },
+    {
+      "slug": "harlingen-tx",
+      "text": "A January 2023 Vexus announcement reported early service to some residents in Harlingen and McAllen. Confirm current installation eligibility rather than relying on the launch announcement.",
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-begins-construction-in-rio-grande-valley/"
+    },
+    {
+      "slug": "crystal-lakes-oh",
+      "text": "A local comparison identifies reported Metronet fiber and Spectrum cable in Crystal Lakes. Check the exact property rather than relying on the postal area's coverage.",
+      "url": "https://broadbandmap.com/internet-providers/crystal-lakes-oh/"
+    },
+    {
+      "slug": "kent-oh",
+      "text": "Kent’s indexed 2025–2029 consolidated plan identifies Metronet and Omni Fiber as companies recently laying fiber. That describes construction, not complete residential availability.",
+      "url": "https://www.kentohio.gov/media/v3up5ol5/2025-2029-cdbg-consolidated-plan.pdf#page=78"
+    },
+    {
+      "slug": "minnetrista-mn",
+      "text": "Midco markets fiber internet in Minnetrista and surrounding areas; compare the plans offered at your actual property.",
+      "url": "https://midco.com/about/service-areas/minnesota/minnetrista/"
+    },
+    {
+      "slug": "northview-mi",
+      "text": "Local FOX 17 reporting describes Metronet building fiber on behalf of T-Fiber along Plainfield Avenue in Plainfield Township. That corridor is useful construction context, not a guarantee for every Northview address.",
+      "url": "https://www.fox17online.com/news/local-news/walker-northview-comstock-park/whats-going-on-what-to-know-about-the-work-on-plainfield-avenue"
     }
   ]
 }
