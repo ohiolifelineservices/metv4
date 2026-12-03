@@ -1,0 +1,159 @@
+{
+  "purpose": "Evidence review ledger. Only factual claims supported by retrieved source excerpts; full editorial review before public rendering. No claims of current address or sales eligibility.",
+  "sources": [
+    {
+      "slug": "norfolk",
+      "url": "https://www.norfolk.gov/5116/MetroNet",
+      "publisher": "City of Norfolk",
+      "type": "Construction notice",
+      "fact": "The municipal notice anticipated residential fiber construction beginning as early as December 2021.",
+      "limitation": "Historical construction notice; not proof of completion.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "huber-heights-oh",
+      "url": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction",
+      "publisher": "City of Huber Heights",
+      "type": "Construction guidance",
+      "fact": "The city provides dedicated information for the Metronet fiber construction project.",
+      "limitation": "Historical guidance; no current address guarantee.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "waterloo",
+      "url": "https://waterloofiber.com/about/history/",
+      "publisher": "Waterloo Fiber",
+      "type": "Municipal network history",
+      "fact": "Waterloo has a separate city-owned fiber initiative; compare the municipal provider and Metronet separately.",
+      "limitation": "Not evidence of Metronet coverage.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "palm-coast",
+      "url": "https://www.palmcoast.gov/Newsroom/Home/Details/metro-net-to-make-palm-coast-certified-gigabit-city",
+      "publisher": "City of Palm Coast",
+      "type": "2021 project announcement",
+      "fact": "The city announced a privately funded Metronet fiber rollout in December 2021.",
+      "limitation": "Announcement not proof of full completion.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "sioux-city",
+      "url": "https://www.ktiv.com/2024/03/14/progress-new-fiber-optic-internet-service-is-halfway-completed-sioux-city/",
+      "publisher": "KTIV",
+      "type": "2024 construction report",
+      "fact": "Local reporting in March 2024 described the construction project as approximately halfway complete.",
+      "limitation": "Historical progress report; no claim about current completion.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "davenport",
+      "url": "https://www.kwqc.com/2022/12/29/fully-wired-quad-cities-embraces-fiber-optic-speeds/",
+      "publisher": "KWQC",
+      "type": "2022 regional reporting",
+      "fact": "Local coverage discussed fiber infrastructure development in the Quad Cities in December 2022.",
+      "limitation": "Regional context; no individual Davenport address guarantee.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "tyler-tx",
+      "url": "https://markets.chroniclejournal.com/thepilotnews/article/bizwire-2021-12-7-tyler-on-way-to-gaining-certified-gigabit-city-status",
+      "publisher": "Metronet via Business Wire",
+      "type": "2021 construction announcement",
+      "fact": "Metronet announced construction of its Tyler fiber network in December 2021.",
+      "limitation": "Announcement, not current citywide service verification.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "kokomo-in",
+      "url": "https://markets.chroniclejournal.com/thepilotnews/article/bizwire-2025-6-23-metronet-lights-up-kokomo-with-100-fiber-optic-internet",
+      "publisher": "Metronet via Business Wire",
+      "type": "2025 residential activation announcement",
+      "fact": "On June 23, 2025, Metronet announced initial activation of its new residential network in Kokomo.",
+      "limitation": "Initial activation does not establish universal serviceability.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "lexington",
+      "url": "https://lexington.legistar.com/LegislationDetail.aspx?GUID=A6DCDC7C-4AC1-4789-AC5C-816415A53F46&ID=7257782&Options=&Search=",
+      "publisher": "Lexington-Fayette Urban County Government",
+      "type": "Resolution R-121-2025",
+      "fact": "On March 20, 2025, Lexington-Fayette enacted a nonexclusive telecommunications franchise resolution accepting the bid from CMN-RUS, LLC doing business as Metronet.",
+      "limitation": "Franchise authority is not a measure of homes passed.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "bloomington",
+      "url": "https://www.wglt.org/local-news/2026-08-12/scattered-internet-outages-reported-in-bloomington-normal",
+      "publisher": "WGLT",
+      "type": "2026 outage reporting",
+      "fact": "August 12, 2026 local reporting discussed internet outages and subsequent restoration in Bloomington-Normal.",
+      "limitation": "Do not infer reliability rankings, network redundancy or permanent service quality.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "indianapolis",
+      "url": "https://readthereporter.com/metronet-debuts-symmetrical-multi-gigabit-internet-service-in-noblesville-northeast-indy/",
+      "publisher": "Hamilton County Reporter",
+      "type": "2023 multi-gig announcement",
+      "fact": "Northeast Indianapolis and Noblesville were identified as early Indiana markets for Metronet multi-gig service.",
+      "limitation": "Historic product rollout, not a present-day offer or speed guarantee.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "broken-arrow-ok",
+      "url": "https://basentinel.com/broken-arrow-tapping-into-metronet-fiber-optic-internet/",
+      "publisher": "Broken Arrow Sentinel",
+      "type": "Local network reporting",
+      "fact": "Local reporting documented Metronet's fiber expansion in Broken Arrow.",
+      "limitation": "Does not establish current address coverage.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "lake-charles-la",
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-announces-plans-to-build-new-50-million-fiber-optic-network-in-lake-charles-sulphur-and-westlake-la/",
+      "publisher": "Vexus Fiber",
+      "type": "2021 investment announcement",
+      "fact": "Vexus announced a $50 million network project across Lake Charles, Sulphur and Westlake in 2021.",
+      "limitation": "Historical Vexus project; retailer eligibility must be verified independently.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    },
+    {
+      "slug": "las-cruces-nm",
+      "url": "https://lascruces.gov/rt-update/street-work-notice-fiber-line-installations-july-22-2025/",
+      "publisher": "City of Las Cruces",
+      "type": "2025 street-work notice",
+      "fact": "A July 22, 2025 city notice described aerial and underground installation by crews working for Metronet and Vexus.",
+      "limitation": "Construction is not proof of live service at a specific address.",
+      "reviewed": "2026-12-03",
+      "status": "source_search_excerpt_verified",
+      "retailEligibility": "unverified"
+    }
+  ]
+}
