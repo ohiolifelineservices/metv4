@@ -7,14 +7,16 @@ import ts from "typescript";
 const BASE = "d6da037abdb40f89ed69747ab0fe25a253a67532";
 const original = (path) => execFileSync("git", ["show", BASE + ":" + path], {encoding:"utf8"});
 const current = (path) => fs.readFileSync(path,"utf8");
-function load(source, imports = {}) {
+function load(source, imports = {}, env = {}) {
   const module = {exports:{}};
   const js = ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
-  vm.runInNewContext(js,{module,exports:module.exports,require:(name)=>{assert.ok(name in imports, name);return imports[name];}});
+  vm.runInNewContext(js,{module,exports:module.exports,process:{env},require:(name)=>{assert.ok(name in imports, name);return imports[name];}});
   return module.exports;
 }
 const old = load(original("lib/city-data.ts"));
-const data = load(current("lib/city-data.ts"));
+const inventory = JSON.parse(current("data/expansion-candidates.json"));
+const cityImports = {"../data/expansion-candidates.json":inventory};
+const data = load(current("lib/city-data.ts"),cityImports);
 const map = load(current("lib/canonical-map.ts"));
 const origMap = load(original("lib/canonical-map.ts"));
 const marketMap = (d,m) => Object.fromEntries(d.getAllCitiesWithStates().map(({city,state})=>[city+":"+state,m.getCanonicalCityPath(d.cityToSlug(city,state))]));
@@ -24,7 +26,7 @@ assert.deepEqual(marketMap(data,map),expected);
 assert.equal(new Set(Object.values(expected)).size,234);
 assert.equal(Object.values(expected).filter(p=>p.startsWith("/metronet/")).length,42);
 assert.equal(data.getAllStateSlugs().length,14);
-const expanded = load(current("lib/city-data.ts").replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'));
+const expanded = load(current("lib/city-data.ts").replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'),cityImports);
 assert.equal(expanded.getAllCitySlugs().length,237);
 for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(expanded.cityToSlug(city,state),old.cityToSlug(city,state));
 for(const city of ["Austin","Richmond","Lafayette"]) assert.equal(expanded.cityToSlug(city,"Texas"),city.toLowerCase()+"-tx");
