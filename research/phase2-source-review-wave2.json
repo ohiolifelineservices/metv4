@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-03",
+  "purpose": "Phase 2B discrepancy closure by explicit quarantine and replacement evidence; no publication approval",
+  "referenceDiscrepancies": [
+    {
+      "marketKey": "hayfield-mn",
+      "declared": 1,
+      "actual": 0,
+      "missing": 1,
+      "replacementSources": [
+        "https://www.hayfieldmn.com/new-residents"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    },
+    {
+      "marketKey": "madison-lake-mn",
+      "declared": 1,
+      "actual": 0,
+      "missing": 1,
+      "replacementSources": [
+        "https://broadbandmap.com/internet-providers/madison-lake-mn/"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    },
+    {
+      "marketKey": "oakland-mn",
+      "declared": 1,
+      "actual": 0,
+      "missing": 1,
+      "replacementSources": [
+        "https://mn.gov/dhs/people-we-serve/people-with-disabilities/services/home-community/programs-and-services/city-county.jsp"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    },
+    {
+      "marketKey": "lumber-bridge-nc",
+      "declared": 1,
+      "actual": 0,
+      "missing": 1,
+      "replacementSources": [
+        "https://www.focusbroadband.com/news-article/name/focus-broadband-completes-ncdit-great-grant-project-in-robeson-county"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    },
+    {
+      "marketKey": "richlands-nc",
+      "declared": 1,
+      "actual": 0,
+      "missing": 1,
+      "replacementSources": [
+        "https://ispreports.org/internet-service-providers-richlands-nc/"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    },
+    {
+      "marketKey": "beavercreek-township-oh",
+      "declared": 2,
+      "actual": 0,
+      "missing": 2,
+      "replacementSources": [
+        "https://www.beavercreektwpohio.gov/364/Zoning-Map",
+        "https://www.beavercreekfire.org/153/Community-Development-and-Risk"
+      ],
+      "disposition": "original references unavailable in repository; exclude all unsupported original claims; replacement evidence separately reviewed"
+    }
+  ],
+  "replacementEvidence": [
+    {
+      "marketKey": "hayfield-mn",
+      "url": "https://www.hayfieldmn.com/new-residents",
+      "publisher": "City of Hayfield",
+      "fact": "Municipal new-resident resource lists Metronet, Frontier and Mediacom as communication contacts.",
+      "limitation": "Directory is not a technology, rate or address-level guarantee.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "madison-lake-mn",
+      "url": "https://broadbandmap.com/internet-providers/madison-lake-mn/",
+      "publisher": "Broadband Map",
+      "fact": "Indexed excerpt identifies Metronet and Fidium as reported fiber competitors.",
+      "limitation": "Full page retrieval failed; use only as secondary research lead, not a coverage claim.",
+      "retrieval": "search-excerpt-only",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "oakland-mn",
+      "url": "https://mn.gov/dhs/people-we-serve/people-with-disabilities/services/home-community/programs-and-services/city-county.jsp",
+      "publisher": "Minnesota DHS",
+      "fact": "State directory excerpt lists Oakland in Freeborn County with ZIP 56007.",
+      "limitation": "Full page retrieval failed; geographic context only; not broadband evidence.",
+      "retrieval": "search-excerpt-only",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "lumber-bridge-nc",
+      "url": "https://www.focusbroadband.com/news-article/name/focus-broadband-completes-ncdit-great-grant-project-in-robeson-county",
+      "publisher": "FOCUS Broadband",
+      "fact": "Provider reports completing a grant-funded project intended to reach more than 1,800 addresses near Parkton, Rex and Lumber Bridge combined.",
+      "limitation": "Combined project area; do not attribute 1,800 addresses solely to Lumber Bridge or Metronet.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "richlands-nc",
+      "url": "https://ispreports.org/internet-service-providers-richlands-nc/",
+      "publisher": "ISPReports",
+      "fact": "Third-party comparison reports limited Metronet fiber and a much wider Spectrum cable footprint.",
+      "limitation": "Independent secondary estimate, not authoritative retailer eligibility or citywide percentages; do not publish figures without matching geography and vintage.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "beavercreek-township-oh",
+      "url": "https://www.beavercreektwpohio.gov/364/Zoning-Map",
+      "publisher": "Beavercreek Township",
+      "fact": "Township maintains an official zoning-map page.",
+      "limitation": "Geographic authority only; no broadband conclusion.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "beavercreek-township-oh",
+      "url": "https://www.beavercreekfire.org/153/Community-Development-and-Risk",
+      "publisher": "Beavercreek Township community development department",
+      "fact": "Township guidance notes expanding fiber utility work and lists MetroNet among contacts.",
+      "limitation": "Construction/utility context; not current address availability.",
+      "retrieval": "search-excerpt-plus-page",
+      "reviewed": "2026-12-03",
+      "status": "replacement-not-original",
+      "retailEligibility": "unverified"
+    }
+  ],
+  "additionalEvidence": [
+    {
+      "marketKey": "glendale-az",
+      "url": "https://glendaleaz.new.swagit.com/videos/376268",
+      "publisher": "City of Glendale",
+      "fact": "February 2026 agenda includes a proposed contract for conduit and fiber work at public facilities.",
+      "limitation": "Municipal facilities, not retail fiber.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "glendale-az",
+      "url": "https://glendaleaz.new.swagit.com/videos/403890",
+      "publisher": "City of Glendale",
+      "fact": "October 2026 agenda includes a Phoenix-Glendale infrastructure-sharing agreement at two intersections.",
+      "limitation": "Transportation infrastructure, not residential availability.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "arvada-co",
+      "url": "https://www.arvadaco.gov/429/Internet-and-Cable",
+      "publisher": "City of Arvada",
+      "fact": "Municipal cable-service page identifies Comcast and TDS as cable companies.",
+      "limitation": "No proof of Metronet coverage or current offers.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "westminster-co",
+      "url": "https://our.westminsterco.gov/fiberinstallation",
+      "publisher": "City of Westminster",
+      "fact": "Municipality describes three private fiber projects and a permit-linked project map.",
+      "limitation": "Permits do not establish service at an address.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "ankeny-ia",
+      "url": "https://www.ankenyiowa.gov/282/MetroNet",
+      "publisher": "City of Ankeny",
+      "fact": "City describes a Metronet partnership with planned construction starting in 2021.",
+      "limitation": "Historical plans are not proof of completion.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "coralville-ia",
+      "url": "https://www.coralville.org/946/Fiber-to-Home-Internet",
+      "publisher": "City of Coralville",
+      "fact": "Municipality says ImOn and MetroNet began fiber construction in 2022.",
+      "limitation": "Do not extend this claim to Iowa City or claim current completion.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "moline-il",
+      "url": "https://www.moline.il.us/m/newsflash/home/detail/2772",
+      "publisher": "City of Moline",
+      "fact": "City announced completion of Metronet fiber network project in 2024.",
+      "limitation": "Project completion is not universal address availability.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "urbandale-ia",
+      "url": "https://urbandale.org/939/Press-Release---2020",
+      "publisher": "City of Urbandale",
+      "fact": "City approved Metronet construction agreement in August 2020.",
+      "limitation": "Historical planned build, no current service guarantee.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "johnston-ia",
+      "url": "https://cityofjohnston.com/CivicAlerts.aspx?AID=954&ARC=2834",
+      "publisher": "City of Johnston",
+      "fact": "December 2020 archived notice announced impending Metronet fiber construction.",
+      "limitation": "Not proof of completion.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "huber-heights-oh",
+      "url": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction",
+      "publisher": "City of Huber Heights",
+      "fact": "Municipal project page describes Metronet fiber construction.",
+      "limitation": "Historical construction context.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "troy-oh",
+      "url": "https://gis.troyohio.gov/arcgis/rest/services/FiberNetwork/MetronetFiberNetwork/MapServer",
+      "publisher": "City of Troy GIS",
+      "fact": "GIS map service lists a Troy Market layer for Metronet.",
+      "limitation": "Map layer is not a current retail qualification result.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "ormond-beach-fl",
+      "url": "https://stories.opengov.com/ormondbeachfl/published/DyH6WV8Uv",
+      "publisher": "City of Ormond Beach",
+      "fact": "City FAQ describes Metronet fiber installation.",
+      "limitation": "Historical construction context.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "palm-coast-fl",
+      "url": "https://www.palmcoast.gov/Newsroom/Home/Details/metro-net-to-make-palm-coast-certified-gigabit-city",
+      "publisher": "City of Palm Coast",
+      "fact": "December 2021 municipal announcement describes planned Metronet network.",
+      "limitation": "Announcement not proof of completion.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "port-orange-fl",
+      "url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2023-10-9-metronet-launches-ultra-fast-speeds-in-port-orange-residents-now-eligible-for-service",
+      "publisher": "Metronet via Business Wire",
+      "fact": "October 2023 announcement describes service in initial construction areas.",
+      "limitation": "Historical activation, not universal service.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "mission-tx",
+      "url": "https://www.vexusfiber.com/press-releases/vexus-offers-fiber-internet-in-mission/",
+      "publisher": "Vexus Fiber",
+      "fact": "July 2024 announcement describes launch in first Mission neighborhoods.",
+      "limitation": "Vexus activation is not verified current reseller eligibility.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "hope-mills-nc",
+      "url": "https://www.faypwc.com/metronet/",
+      "publisher": "Fayetteville PWC",
+      "fact": "Public utility describes Metronet construction in Fayetteville, Hope Mills and Cumberland County.",
+      "limitation": "Regional construction not individual availability.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "las-cruces-nm",
+      "url": "https://lascruces.gov/rt-update/fiber-line-installations-january-30-2026/",
+      "publisher": "City of Las Cruces",
+      "fact": "January 2026 street notice describes ongoing Metronet/Vexus fiber installation.",
+      "limitation": "Construction does not establish current retail service.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "east-lansing-mi",
+      "url": "https://broadbandmap.com/internet-providers/east-lansing-mi/",
+      "publisher": "Broadband Map",
+      "fact": "Secondary data identifies Metronet and AT&T fiber.",
+      "limitation": "No imported coverage rates or current prices.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "jenison-mi",
+      "url": "https://broadbandmap.com/internet-providers/jenison-mi/",
+      "publisher": "Broadband Map",
+      "fact": "Secondary data identifies Metronet and AT&T fiber.",
+      "limitation": "No imported coverage rates or current prices.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "tipp-city-oh",
+      "url": "https://broadbandmap.com/internet-providers/tipp-city-oh/",
+      "publisher": "Broadband Map",
+      "fact": "Secondary data identifies Metronet and Spectrum fiber.",
+      "limitation": "No imported coverage rates or current prices.",
+      "retrieval": "search-excerpt",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "fishers-in",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/fisher",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider page is headed Fisher, Indiana, singular.",
+      "limitation": "Probable alias only; not exact named directory match.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "davenport-ia",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider markets fiber in the Iowa Quad Cities region.",
+      "limitation": "Regional marketing not individual city/address proof.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "bettendorf-ia",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider markets fiber in the Iowa Quad Cities region.",
+      "limitation": "Regional marketing not individual city/address proof.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "moline-il",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider markets fiber in the Illinois Quad Cities region.",
+      "limitation": "Regional marketing not individual city/address proof.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "rock-island-il",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider markets fiber in the Illinois Quad Cities region.",
+      "limitation": "Regional marketing not individual city/address proof.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    },
+    {
+      "marketKey": "east-moline-il",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+      "publisher": "T-Mobile Fiber",
+      "fact": "Provider markets fiber in the Illinois Quad Cities region.",
+      "limitation": "Regional marketing not individual city/address proof.",
+      "retrieval": "full-page",
+      "reviewed": "2026-12-03",
+      "retailEligibility": "unverified"
+    }
+  ],
+  "regionalGeography": {
+    "url": "https://www.weather.gov/dvn/aboutus",
+    "fact": "NWS identifies Davenport, Bettendorf, Rock Island, Moline and East Moline as five larger cities in the Quad Cities metro area."
+  },
+  "unverifiedPriorSupplemental": [
+    "Wyoming MI",
+    "Kentwood MI"
+  ],
+  "failedRetrievals": [
+    "https://www.carlisleiowa.org/1199/Utility-StartEnd-Service",
+    "https://broadbandmap.com/internet-providers/madison-lake-mn/",
+    "https://mn.gov/dhs/people-we-serve/people-with-disabilities/services/home-community/programs-and-services/city-county.jsp"
+  ],
+  "sourceQueueReview": {
+    "total": 293,
+    "disclaimer": "Only the enumerated facts were reviewed, not every archived claim."
+  }
+}
