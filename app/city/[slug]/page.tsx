@@ -90,7 +90,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
           </p>
           <PromoBadge className="mb-6" />
           <h1 className="text-4xl sm:text-5xl lg:text-[3.35rem] font-display font-extrabold text-white max-w-3xl leading-[1.04]" data-testid="city-heading">
-            {guide ? "Internet plans and fiber coverage in" : "Metronet Fiber Internet in"} <span className="text-gradient-purple">{city}, {abbr}</span>
+            Metronet Fiber Internet in <span className="text-gradient-purple">{city}, {abbr}</span>
           </h1>
           <p className="text-white/65 text-base sm:text-lg max-w-2xl mt-6 leading-relaxed">
             Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline} {candidate && "Subject to address and offer eligibility."}
