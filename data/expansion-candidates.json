@@ -1,0 +1,3893 @@
+{
+  "source": "GoMetroFiber archived FCC/ZCTA research (2025 reported data, October 2026 archive); reconciled to Met V4 baseline. ZIP sums may overlap and are not municipal coverage counts or current order eligibility.",
+  "asOf": "2026-12-03",
+  "records": [
+    {
+      "state": "AZ",
+      "stateName": "Arizona",
+      "city": "Glendale",
+      "slug": "glendale-az",
+      "zips": [
+        "85306",
+        "85308"
+      ],
+      "reportedZipLocationSum": 3357,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "AZ",
+      "stateName": "Arizona",
+      "city": "Phoenix",
+      "slug": "phoenix-az",
+      "zips": [
+        "85032",
+        "85053",
+        "85254"
+      ],
+      "reportedZipLocationSum": 32,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "AZ",
+      "stateName": "Arizona",
+      "city": "Prescott",
+      "slug": "prescott-az",
+      "zips": [
+        "86301",
+        "86303"
+      ],
+      "reportedZipLocationSum": 123,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "AZ",
+      "stateName": "Arizona",
+      "city": "Williamson",
+      "slug": "williamson-az",
+      "zips": [
+        "86305"
+      ],
+      "reportedZipLocationSum": 23,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "CO",
+      "stateName": "Colorado",
+      "city": "Arvada",
+      "slug": "arvada-co",
+      "zips": [
+        "80005"
+      ],
+      "reportedZipLocationSum": 599,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "CO",
+      "stateName": "Colorado",
+      "city": "Black Forest",
+      "slug": "black-forest-co",
+      "zips": [
+        "80908"
+      ],
+      "reportedZipLocationSum": 72,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "CO",
+      "stateName": "Colorado",
+      "city": "Cimarron Hills",
+      "slug": "cimarron-hills-co",
+      "zips": [
+        "80915"
+      ],
+      "reportedZipLocationSum": 3770,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "CO",
+      "stateName": "Colorado",
+      "city": "Westminster",
+      "slug": "westminster-co",
+      "zips": [
+        "80021"
+      ],
+      "reportedZipLocationSum": 3971,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "CT",
+      "stateName": "Connecticut",
+      "city": "Shelton",
+      "slug": "shelton-ct",
+      "zips": [
+        "06484"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Alafaya",
+      "slug": "alafaya-fl",
+      "zips": [
+        "32825"
+      ],
+      "reportedZipLocationSum": 27,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Black Hammock",
+      "slug": "black-hammock-fl",
+      "zips": [
+        "32765"
+      ],
+      "reportedZipLocationSum": 420,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Bunnell",
+      "slug": "bunnell-fl",
+      "zips": [
+        "32110"
+      ],
+      "reportedZipLocationSum": 674,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Casselberry",
+      "slug": "casselberry-fl",
+      "zips": [
+        "32707"
+      ],
+      "reportedZipLocationSum": 3335,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Fern Park",
+      "slug": "fern-park-fl",
+      "zips": [
+        "32730"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Goldenrod",
+      "slug": "goldenrod-fl",
+      "zips": [
+        "32792"
+      ],
+      "reportedZipLocationSum": 2697,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Horizon West",
+      "slug": "horizon-west-fl",
+      "zips": [
+        "34787"
+      ],
+      "reportedZipLocationSum": 3757,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Liberty Triangle",
+      "slug": "liberty-triangle-fl",
+      "zips": [
+        "34476"
+      ],
+      "reportedZipLocationSum": 4020,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Marion Oaks",
+      "slug": "marion-oaks-fl",
+      "zips": [
+        "34473"
+      ],
+      "reportedZipLocationSum": 4867,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "New Smyrna Beach",
+      "slug": "new-smyrna-beach-fl",
+      "zips": [
+        "32168"
+      ],
+      "reportedZipLocationSum": 159,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Ocala",
+      "slug": "ocala-fl",
+      "zips": [
+        "34470",
+        "34471",
+        "34480"
+      ],
+      "reportedZipLocationSum": 5502,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Ocoee",
+      "slug": "ocoee-fl",
+      "zips": [
+        "34761"
+      ],
+      "reportedZipLocationSum": 307,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "On Top of the World",
+      "slug": "on-top-of-the-world-fl",
+      "zips": [
+        "34481"
+      ],
+      "reportedZipLocationSum": 194,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Pine Hills",
+      "slug": "pine-hills-fl",
+      "zips": [
+        "32818"
+      ],
+      "reportedZipLocationSum": 2194,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Silver Springs",
+      "slug": "silver-springs-fl",
+      "zips": [
+        "34488"
+      ],
+      "reportedZipLocationSum": 324,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Silver Springs Shores",
+      "slug": "silver-springs-shores-fl",
+      "zips": [
+        "34472"
+      ],
+      "reportedZipLocationSum": 407,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "University",
+      "slug": "university-fl",
+      "zips": [
+        "32817"
+      ],
+      "reportedZipLocationSum": 2248,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Wekiwa Springs",
+      "slug": "wekiwa-springs-fl",
+      "zips": [
+        "32779"
+      ],
+      "reportedZipLocationSum": 5362,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "city": "Winter Springs",
+      "slug": "winter-springs-fl",
+      "zips": [
+        "32708"
+      ],
+      "reportedZipLocationSum": 1126,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Bondurant",
+      "slug": "bondurant-ia",
+      "zips": [
+        "50035"
+      ],
+      "reportedZipLocationSum": 50,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Carlisle",
+      "slug": "carlisle-ia",
+      "zips": [
+        "50047"
+      ],
+      "reportedZipLocationSum": 1614,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Cedar Falls",
+      "slug": "cedar-falls-ia",
+      "zips": [
+        "50613"
+      ],
+      "reportedZipLocationSum": 210,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Council Bluffs",
+      "slug": "council-bluffs-ia",
+      "zips": [
+        "51501",
+        "51503"
+      ],
+      "reportedZipLocationSum": 4375,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Eldridge",
+      "slug": "eldridge-ia",
+      "zips": [
+        "52748"
+      ],
+      "reportedZipLocationSum": 25,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Elkhart",
+      "slug": "elkhart-ia",
+      "zips": [
+        "50073"
+      ],
+      "reportedZipLocationSum": 13,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Evansdale",
+      "slug": "evansdale-ia",
+      "zips": [
+        "50707"
+      ],
+      "reportedZipLocationSum": 3097,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Jewell Junction",
+      "slug": "jewell-junction-ia",
+      "zips": [
+        "50130"
+      ],
+      "reportedZipLocationSum": 565,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Marshalltown",
+      "slug": "marshalltown-ia",
+      "zips": [
+        "50158"
+      ],
+      "reportedZipLocationSum": 8967,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Mitchellville",
+      "slug": "mitchellville-ia",
+      "zips": [
+        "50169"
+      ],
+      "reportedZipLocationSum": 647,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "North Liberty",
+      "slug": "north-liberty-ia",
+      "zips": [
+        "52317"
+      ],
+      "reportedZipLocationSum": 15,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Raymond",
+      "slug": "raymond-ia",
+      "zips": [
+        "50667"
+      ],
+      "reportedZipLocationSum": 332,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Riceville",
+      "slug": "riceville-ia",
+      "zips": [
+        "50466"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Runnells",
+      "slug": "runnells-ia",
+      "zips": [
+        "50237"
+      ],
+      "reportedZipLocationSum": 19,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Sergeant Bluff",
+      "slug": "sergeant-bluff-ia",
+      "zips": [
+        "51054"
+      ],
+      "reportedZipLocationSum": 9,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Waukee",
+      "slug": "waukee-ia",
+      "zips": [
+        "50263"
+      ],
+      "reportedZipLocationSum": 287,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "city": "Windsor Heights",
+      "slug": "windsor-heights-ia",
+      "zips": [
+        "50324"
+      ],
+      "reportedZipLocationSum": 1797,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Aurora",
+      "slug": "aurora-il",
+      "zips": [
+        "60502",
+        "60503",
+        "60505",
+        "60506"
+      ],
+      "reportedZipLocationSum": 4749,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Bartlett",
+      "slug": "bartlett-il",
+      "zips": [
+        "60103"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Bolingbrook",
+      "slug": "bolingbrook-il",
+      "zips": [
+        "60440",
+        "60490"
+      ],
+      "reportedZipLocationSum": 659,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Burr Ridge",
+      "slug": "burr-ridge-il",
+      "zips": [
+        "60527"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Campton Hills",
+      "slug": "campton-hills-il",
+      "zips": [
+        "60175"
+      ],
+      "reportedZipLocationSum": 2375,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Carpentersville",
+      "slug": "carpentersville-il",
+      "zips": [
+        "60110"
+      ],
+      "reportedZipLocationSum": 908,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Darien",
+      "slug": "darien-il",
+      "zips": [
+        "60561"
+      ],
+      "reportedZipLocationSum": 815,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Downers Grove",
+      "slug": "downers-grove-il",
+      "zips": [
+        "60516"
+      ],
+      "reportedZipLocationSum": 554,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Downs",
+      "slug": "downs-il",
+      "zips": [
+        "61736"
+      ],
+      "reportedZipLocationSum": 46,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Geneseo",
+      "slug": "geneseo-il",
+      "zips": [
+        "61254"
+      ],
+      "reportedZipLocationSum": 18,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Grayslake",
+      "slug": "grayslake-il",
+      "zips": [
+        "60030"
+      ],
+      "reportedZipLocationSum": 353,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Hanover Park",
+      "slug": "hanover-park-il",
+      "zips": [
+        "60133"
+      ],
+      "reportedZipLocationSum": 14,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Joliet",
+      "slug": "joliet-il",
+      "zips": [
+        "60586"
+      ],
+      "reportedZipLocationSum": 3076,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Kingston",
+      "slug": "kingston-il",
+      "zips": [
+        "60145"
+      ],
+      "reportedZipLocationSum": 93,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Lake Villa",
+      "slug": "lake-villa-il",
+      "zips": [
+        "60046"
+      ],
+      "reportedZipLocationSum": 102,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Lawrenceville",
+      "slug": "lawrenceville-il",
+      "zips": [
+        "62439"
+      ],
+      "reportedZipLocationSum": 7,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Long Lake",
+      "slug": "long-lake-il",
+      "zips": [
+        "60041"
+      ],
+      "reportedZipLocationSum": 312,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Loves Park",
+      "slug": "loves-park-il",
+      "zips": [
+        "61011",
+        "61111"
+      ],
+      "reportedZipLocationSum": 6777,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Machesney Park",
+      "slug": "machesney-park-il",
+      "zips": [
+        "61115"
+      ],
+      "reportedZipLocationSum": 8538,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Maple Park",
+      "slug": "maple-park-il",
+      "zips": [
+        "60151"
+      ],
+      "reportedZipLocationSum": 252,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Port Byron",
+      "slug": "port-byron-il",
+      "zips": [
+        "61275"
+      ],
+      "reportedZipLocationSum": 4,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Rockford",
+      "slug": "rockford-il",
+      "zips": [
+        "61103",
+        "61114"
+      ],
+      "reportedZipLocationSum": 352,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Rockton",
+      "slug": "rockton-il",
+      "zips": [
+        "61072"
+      ],
+      "reportedZipLocationSum": 3337,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Roscoe",
+      "slug": "roscoe-il",
+      "zips": [
+        "61073"
+      ],
+      "reportedZipLocationSum": 2591,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Round Lake",
+      "slug": "round-lake-il",
+      "zips": [
+        "60073"
+      ],
+      "reportedZipLocationSum": 8531,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Shorewood",
+      "slug": "shorewood-il",
+      "zips": [
+        "60404"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Silvis",
+      "slug": "silvis-il",
+      "zips": [
+        "61282"
+      ],
+      "reportedZipLocationSum": 2683,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Somonauk",
+      "slug": "somonauk-il",
+      "zips": [
+        "60552"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "South Beloit",
+      "slug": "south-beloit-il",
+      "zips": [
+        "61080"
+      ],
+      "reportedZipLocationSum": 396,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "South Elgin",
+      "slug": "south-elgin-il",
+      "zips": [
+        "60177"
+      ],
+      "reportedZipLocationSum": 6544,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Streamwood",
+      "slug": "streamwood-il",
+      "zips": [
+        "60107"
+      ],
+      "reportedZipLocationSum": 6,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Towanda",
+      "slug": "towanda-il",
+      "zips": [
+        "61776"
+      ],
+      "reportedZipLocationSum": 554,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Wayne",
+      "slug": "wayne-il",
+      "zips": [
+        "60184"
+      ],
+      "reportedZipLocationSum": 12,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "West Chicago",
+      "slug": "west-chicago-il",
+      "zips": [
+        "60185"
+      ],
+      "reportedZipLocationSum": 441,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "West Dundee",
+      "slug": "west-dundee-il",
+      "zips": [
+        "60118"
+      ],
+      "reportedZipLocationSum": 2610,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "city": "Woodridge",
+      "slug": "woodridge-il",
+      "zips": [
+        "60517"
+      ],
+      "reportedZipLocationSum": 118,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Battle Ground",
+      "slug": "battle-ground-in",
+      "zips": [
+        "47920"
+      ],
+      "reportedZipLocationSum": 10,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Brownstown",
+      "slug": "brownstown-in",
+      "zips": [
+        "47220"
+      ],
+      "reportedZipLocationSum": 179,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Cicero",
+      "slug": "cicero-in",
+      "zips": [
+        "46034"
+      ],
+      "reportedZipLocationSum": 135,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Cloverdale",
+      "slug": "cloverdale-in",
+      "zips": [
+        "46120"
+      ],
+      "reportedZipLocationSum": 89,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Elkhart",
+      "slug": "elkhart-in",
+      "zips": [
+        "46514",
+        "46516"
+      ],
+      "reportedZipLocationSum": 83,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Elwood",
+      "slug": "elwood-in",
+      "zips": [
+        "46036"
+      ],
+      "reportedZipLocationSum": 4256,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Fillmore",
+      "slug": "fillmore-in",
+      "zips": [
+        "46128"
+      ],
+      "reportedZipLocationSum": 56,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Kokomo",
+      "slug": "kokomo-in",
+      "zips": [
+        "46901",
+        "46902",
+        "46965"
+      ],
+      "reportedZipLocationSum": 13140,
+      "qualifyingZipCount": 2,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Lawrence",
+      "slug": "lawrence-in",
+      "zips": [
+        "46216",
+        "46236"
+      ],
+      "reportedZipLocationSum": 8890,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Logansport",
+      "slug": "logansport-in",
+      "zips": [
+        "46947"
+      ],
+      "reportedZipLocationSum": 1160,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "McCordsville",
+      "slug": "mccordsville-in",
+      "zips": [
+        "46055"
+      ],
+      "reportedZipLocationSum": 716,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Milton",
+      "slug": "milton-in",
+      "zips": [
+        "47357"
+      ],
+      "reportedZipLocationSum": 18,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Mishawaka",
+      "slug": "mishawaka-in",
+      "zips": [
+        "46544",
+        "46545"
+      ],
+      "reportedZipLocationSum": 592,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Monticello",
+      "slug": "monticello-in",
+      "zips": [
+        "47960"
+      ],
+      "reportedZipLocationSum": 335,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Notre Dame",
+      "slug": "notre-dame-in",
+      "zips": [
+        "46556"
+      ],
+      "reportedZipLocationSum": 16,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Peru",
+      "slug": "peru-in",
+      "zips": [
+        "46970"
+      ],
+      "reportedZipLocationSum": 464,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Pierceton",
+      "slug": "pierceton-in",
+      "zips": [
+        "46562"
+      ],
+      "reportedZipLocationSum": 5,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Shadeland",
+      "slug": "shadeland-in",
+      "zips": [
+        "47909"
+      ],
+      "reportedZipLocationSum": 12384,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Sheridan",
+      "slug": "sheridan-in",
+      "zips": [
+        "46069"
+      ],
+      "reportedZipLocationSum": 870,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Somerset",
+      "slug": "somerset-in",
+      "zips": [
+        "46940"
+      ],
+      "reportedZipLocationSum": 374,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Whiteland",
+      "slug": "whiteland-in",
+      "zips": [
+        "46184"
+      ],
+      "reportedZipLocationSum": 4241,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "city": "Winona Lake",
+      "slug": "winona-lake-in",
+      "zips": [
+        "46590"
+      ],
+      "reportedZipLocationSum": 46,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "KY",
+      "stateName": "Kentucky",
+      "city": "Milton",
+      "slug": "milton-ky",
+      "zips": [
+        "40045"
+      ],
+      "reportedZipLocationSum": 20,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Abita Springs",
+      "slug": "abita-springs-la",
+      "zips": [
+        "70420"
+      ],
+      "reportedZipLocationSum": 6,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Alexandria",
+      "slug": "alexandria-la",
+      "zips": [
+        "71301",
+        "71302",
+        "71303",
+        "71409"
+      ],
+      "reportedZipLocationSum": 5513,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Amite City",
+      "slug": "amite-city-la",
+      "zips": [
+        "70422"
+      ],
+      "reportedZipLocationSum": 72,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Baton Rouge",
+      "slug": "baton-rouge-la",
+      "zips": [
+        "70814",
+        "70815",
+        "70816",
+        "70819"
+      ],
+      "reportedZipLocationSum": 6854,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Brownfields",
+      "slug": "brownfields-la",
+      "zips": [
+        "70811"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Carlyss",
+      "slug": "carlyss-la",
+      "zips": [
+        "70665"
+      ],
+      "reportedZipLocationSum": 12,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Covington",
+      "slug": "covington-la",
+      "zips": [
+        "70433",
+        "70435"
+      ],
+      "reportedZipLocationSum": 51,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Hammond",
+      "slug": "hammond-la",
+      "zips": [
+        "70401",
+        "70403"
+      ],
+      "reportedZipLocationSum": 127,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Independence",
+      "slug": "independence-la",
+      "zips": [
+        "70443"
+      ],
+      "reportedZipLocationSum": 78,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Lake Charles",
+      "slug": "lake-charles-la",
+      "zips": [
+        "70601",
+        "70605",
+        "70607",
+        "70615"
+      ],
+      "reportedZipLocationSum": 11606,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Mandeville",
+      "slug": "mandeville-la",
+      "zips": [
+        "70448",
+        "70471"
+      ],
+      "reportedZipLocationSum": 65,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Pineville",
+      "slug": "pineville-la",
+      "zips": [
+        "71359",
+        "71360"
+      ],
+      "reportedZipLocationSum": 3767,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Ponchatoula",
+      "slug": "ponchatoula-la",
+      "zips": [
+        "70454"
+      ],
+      "reportedZipLocationSum": 315,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Slidell",
+      "slug": "slidell-la",
+      "zips": [
+        "70458",
+        "70460",
+        "70461"
+      ],
+      "reportedZipLocationSum": 1153,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "St. George",
+      "slug": "st-george-la",
+      "zips": [
+        "70809"
+      ],
+      "reportedZipLocationSum": 4,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Sulphur",
+      "slug": "sulphur-la",
+      "zips": [
+        "70663"
+      ],
+      "reportedZipLocationSum": 2905,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "city": "Westlake",
+      "slug": "westlake-la",
+      "zips": [
+        "70669"
+      ],
+      "reportedZipLocationSum": 50,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Augusta",
+      "slug": "augusta-mi",
+      "zips": [
+        "49012"
+      ],
+      "reportedZipLocationSum": 14,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Battle Creek",
+      "slug": "battle-creek-mi",
+      "zips": [
+        "49014",
+        "49015",
+        "49017",
+        "49034",
+        "49037"
+      ],
+      "reportedZipLocationSum": 7654,
+      "qualifyingZipCount": 2,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Berkley",
+      "slug": "berkley-mi",
+      "zips": [
+        "48072"
+      ],
+      "reportedZipLocationSum": 335,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Birmingham",
+      "slug": "birmingham-mi",
+      "zips": [
+        "48009"
+      ],
+      "reportedZipLocationSum": 11,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Bloomfield Hills",
+      "slug": "bloomfield-hills-mi",
+      "zips": [
+        "48304"
+      ],
+      "reportedZipLocationSum": 155,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Byron Center",
+      "slug": "byron-center-mi",
+      "zips": [
+        "49315"
+      ],
+      "reportedZipLocationSum": 494,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Caledonia",
+      "slug": "caledonia-mi",
+      "zips": [
+        "49316"
+      ],
+      "reportedZipLocationSum": 179,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Comstock Northwest",
+      "slug": "comstock-northwest-mi",
+      "zips": [
+        "49048"
+      ],
+      "reportedZipLocationSum": 316,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "DeWitt",
+      "slug": "dewitt-mi",
+      "zips": [
+        "48820"
+      ],
+      "reportedZipLocationSum": 24,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Edwardsburg",
+      "slug": "edwardsburg-mi",
+      "zips": [
+        "49112"
+      ],
+      "reportedZipLocationSum": 21,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Flint",
+      "slug": "flint-mi",
+      "zips": [
+        "48507",
+        "48532"
+      ],
+      "reportedZipLocationSum": 1524,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Forest Hills",
+      "slug": "forest-hills-mi",
+      "zips": [
+        "49546"
+      ],
+      "reportedZipLocationSum": 2227,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Grandville",
+      "slug": "grandville-mi",
+      "zips": [
+        "49418"
+      ],
+      "reportedZipLocationSum": 3764,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Hickory Corners",
+      "slug": "hickory-corners-mi",
+      "zips": [
+        "49060"
+      ],
+      "reportedZipLocationSum": 2,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Jackson",
+      "slug": "jackson-mi",
+      "zips": [
+        "49202"
+      ],
+      "reportedZipLocationSum": 9,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Kentwood",
+      "slug": "kentwood-mi",
+      "zips": [
+        "49508",
+        "49512"
+      ],
+      "reportedZipLocationSum": 10428,
+      "qualifyingZipCount": 2,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Marshall",
+      "slug": "marshall-mi",
+      "zips": [
+        "49068"
+      ],
+      "reportedZipLocationSum": 7,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Mason",
+      "slug": "mason-mi",
+      "zips": [
+        "48854"
+      ],
+      "reportedZipLocationSum": 27,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Mendon",
+      "slug": "mendon-mi",
+      "zips": [
+        "49072"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Niles",
+      "slug": "niles-mi",
+      "zips": [
+        "49120"
+      ],
+      "reportedZipLocationSum": 203,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Northview",
+      "slug": "northview-mi",
+      "zips": [
+        "49525"
+      ],
+      "reportedZipLocationSum": 837,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Oak Park",
+      "slug": "oak-park-mi",
+      "zips": [
+        "48237"
+      ],
+      "reportedZipLocationSum": 142,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Paw Paw",
+      "slug": "paw-paw-mi",
+      "zips": [
+        "49079"
+      ],
+      "reportedZipLocationSum": 88,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Royal Oak",
+      "slug": "royal-oak-mi",
+      "zips": [
+        "48067"
+      ],
+      "reportedZipLocationSum": 435,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Saline",
+      "slug": "saline-mi",
+      "zips": [
+        "48176"
+      ],
+      "reportedZipLocationSum": 689,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Schoolcraft",
+      "slug": "schoolcraft-mi",
+      "zips": [
+        "49087"
+      ],
+      "reportedZipLocationSum": 115,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "South Gull Lake",
+      "slug": "south-gull-lake-mi",
+      "zips": [
+        "49083"
+      ],
+      "reportedZipLocationSum": 12,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Swartz Creek",
+      "slug": "swartz-creek-mi",
+      "zips": [
+        "48473"
+      ],
+      "reportedZipLocationSum": 123,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Three Rivers",
+      "slug": "three-rivers-mi",
+      "zips": [
+        "49093"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Vicksburg",
+      "slug": "vicksburg-mi",
+      "zips": [
+        "49097"
+      ],
+      "reportedZipLocationSum": 18,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Wacousta",
+      "slug": "wacousta-mi",
+      "zips": [
+        "48837"
+      ],
+      "reportedZipLocationSum": 4394,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Walker",
+      "slug": "walker-mi",
+      "zips": [
+        "49534"
+      ],
+      "reportedZipLocationSum": 1793,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Waverly",
+      "slug": "waverly-mi",
+      "zips": [
+        "48917"
+      ],
+      "reportedZipLocationSum": 9792,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "city": "Williamston",
+      "slug": "williamston-mi",
+      "zips": [
+        "48895"
+      ],
+      "reportedZipLocationSum": 33,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Albert Lea",
+      "slug": "albert-lea-mn",
+      "zips": [
+        "56007"
+      ],
+      "reportedZipLocationSum": 5629,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Apple Valley",
+      "slug": "apple-valley-mn",
+      "zips": [
+        "55124"
+      ],
+      "reportedZipLocationSum": 5699,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Bloomington",
+      "slug": "bloomington-mn",
+      "zips": [
+        "55431",
+        "55437",
+        "55438"
+      ],
+      "reportedZipLocationSum": 21,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Burnsville",
+      "slug": "burnsville-mn",
+      "zips": [
+        "55306",
+        "55337"
+      ],
+      "reportedZipLocationSum": 1834,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Chaska",
+      "slug": "chaska-mn",
+      "zips": [
+        "55318"
+      ],
+      "reportedZipLocationSum": 3871,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Claremont",
+      "slug": "claremont-mn",
+      "zips": [
+        "55924"
+      ],
+      "reportedZipLocationSum": 388,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Credit River",
+      "slug": "credit-river-mn",
+      "zips": [
+        "55372"
+      ],
+      "reportedZipLocationSum": 2735,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Dennison",
+      "slug": "dennison-mn",
+      "zips": [
+        "55018"
+      ],
+      "reportedZipLocationSum": 105,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Dodge Center",
+      "slug": "dodge-center-mn",
+      "zips": [
+        "55927"
+      ],
+      "reportedZipLocationSum": 183,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Eagan",
+      "slug": "eagan-mn",
+      "zips": [
+        "55122"
+      ],
+      "reportedZipLocationSum": 177,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Eden Prairie",
+      "slug": "eden-prairie-mn",
+      "zips": [
+        "55344",
+        "55346",
+        "55347"
+      ],
+      "reportedZipLocationSum": 27,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Edina",
+      "slug": "edina-mn",
+      "zips": [
+        "55439"
+      ],
+      "reportedZipLocationSum": 35,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Elkton",
+      "slug": "elkton-mn",
+      "zips": [
+        "55933"
+      ],
+      "reportedZipLocationSum": 71,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Empire",
+      "slug": "empire-mn",
+      "zips": [
+        "55024"
+      ],
+      "reportedZipLocationSum": 602,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Grand Meadow",
+      "slug": "grand-meadow-mn",
+      "zips": [
+        "55936"
+      ],
+      "reportedZipLocationSum": 50,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Green Isle",
+      "slug": "green-isle-mn",
+      "zips": [
+        "55338"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Independence",
+      "slug": "independence-mn",
+      "zips": [
+        "55359"
+      ],
+      "reportedZipLocationSum": 20,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Janesville",
+      "slug": "janesville-mn",
+      "zips": [
+        "56048"
+      ],
+      "reportedZipLocationSum": 94,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Kasson",
+      "slug": "kasson-mn",
+      "zips": [
+        "55944"
+      ],
+      "reportedZipLocationSum": 43,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Lansing",
+      "slug": "lansing-mn",
+      "zips": [
+        "55950"
+      ],
+      "reportedZipLocationSum": 72,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Lester Prairie",
+      "slug": "lester-prairie-mn",
+      "zips": [
+        "55354"
+      ],
+      "reportedZipLocationSum": 688,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Lonsdale",
+      "slug": "lonsdale-mn",
+      "zips": [
+        "55046"
+      ],
+      "reportedZipLocationSum": 9,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Mantorville",
+      "slug": "mantorville-mn",
+      "zips": [
+        "55955"
+      ],
+      "reportedZipLocationSum": 2,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Medford",
+      "slug": "medford-mn",
+      "zips": [
+        "55049"
+      ],
+      "reportedZipLocationSum": 910,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Minneapolis",
+      "slug": "minneapolis-mn",
+      "zips": [
+        "55402",
+        "55450"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Minnetonka",
+      "slug": "minnetonka-mn",
+      "zips": [
+        "55345"
+      ],
+      "reportedZipLocationSum": 146,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Minnetrista",
+      "slug": "minnetrista-mn",
+      "zips": [
+        "55375"
+      ],
+      "reportedZipLocationSum": 899,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Montgomery",
+      "slug": "montgomery-mn",
+      "zips": [
+        "56069"
+      ],
+      "reportedZipLocationSum": 593,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Montrose",
+      "slug": "montrose-mn",
+      "zips": [
+        "55363"
+      ],
+      "reportedZipLocationSum": 4,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Morristown",
+      "slug": "morristown-mn",
+      "zips": [
+        "55052"
+      ],
+      "reportedZipLocationSum": 111,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "New Prague",
+      "slug": "new-prague-mn",
+      "zips": [
+        "56071"
+      ],
+      "reportedZipLocationSum": 763,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "North Mankato",
+      "slug": "north-mankato-mn",
+      "zips": [
+        "56003"
+      ],
+      "reportedZipLocationSum": 37,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Oronoco",
+      "slug": "oronoco-mn",
+      "zips": [
+        "55960"
+      ],
+      "reportedZipLocationSum": 432,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Ostrander",
+      "slug": "ostrander-mn",
+      "zips": [
+        "55961"
+      ],
+      "reportedZipLocationSum": 2,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Plato",
+      "slug": "plato-mn",
+      "zips": [
+        "55370"
+      ],
+      "reportedZipLocationSum": 5,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Plymouth",
+      "slug": "plymouth-mn",
+      "zips": [
+        "55441",
+        "55446",
+        "55447"
+      ],
+      "reportedZipLocationSum": 1065,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Racine",
+      "slug": "racine-mn",
+      "zips": [
+        "55967"
+      ],
+      "reportedZipLocationSum": 2,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Randolph",
+      "slug": "randolph-mn",
+      "zips": [
+        "55065"
+      ],
+      "reportedZipLocationSum": 250,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Richfield",
+      "slug": "richfield-mn",
+      "zips": [
+        "55423"
+      ],
+      "reportedZipLocationSum": 4,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Rose Creek",
+      "slug": "rose-creek-mn",
+      "zips": [
+        "55970"
+      ],
+      "reportedZipLocationSum": 408,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Sargeant",
+      "slug": "sargeant-mn",
+      "zips": [
+        "55973"
+      ],
+      "reportedZipLocationSum": 55,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Savage",
+      "slug": "savage-mn",
+      "zips": [
+        "55378"
+      ],
+      "reportedZipLocationSum": 114,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Shorewood",
+      "slug": "shorewood-mn",
+      "zips": [
+        "55331"
+      ],
+      "reportedZipLocationSum": 1754,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Taopi",
+      "slug": "taopi-mn",
+      "zips": [
+        "55977"
+      ],
+      "reportedZipLocationSum": 52,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Waltham",
+      "slug": "waltham-mn",
+      "zips": [
+        "55982"
+      ],
+      "reportedZipLocationSum": 129,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "Waverly",
+      "slug": "waverly-mn",
+      "zips": [
+        "55390"
+      ],
+      "reportedZipLocationSum": 5,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "city": "West Concord",
+      "slug": "west-concord-mn",
+      "zips": [
+        "55985"
+      ],
+      "reportedZipLocationSum": 386,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MO",
+      "stateName": "Missouri",
+      "city": "St. Joseph",
+      "slug": "st-joseph-mo",
+      "zips": [
+        "64501",
+        "64503",
+        "64504",
+        "64505",
+        "64506",
+        "64507"
+      ],
+      "reportedZipLocationSum": 17931,
+      "qualifyingZipCount": 5,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "MS",
+      "stateName": "Mississippi",
+      "city": "Picayune",
+      "slug": "picayune-ms",
+      "zips": [
+        "39466"
+      ],
+      "reportedZipLocationSum": 2,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Anderson Creek",
+      "slug": "anderson-creek-nc",
+      "zips": [
+        "28390"
+      ],
+      "reportedZipLocationSum": 36,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Conover",
+      "slug": "conover-nc",
+      "zips": [
+        "28613"
+      ],
+      "reportedZipLocationSum": 109,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Eastover",
+      "slug": "eastover-nc",
+      "zips": [
+        "28312"
+      ],
+      "reportedZipLocationSum": 4023,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Five Points",
+      "slug": "five-points-nc",
+      "zips": [
+        "28376"
+      ],
+      "reportedZipLocationSum": 12553,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Lumber Bridge",
+      "slug": "lumber-bridge-nc",
+      "zips": [
+        "28357"
+      ],
+      "reportedZipLocationSum": 27,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Newton",
+      "slug": "newton-nc",
+      "zips": [
+        "28658"
+      ],
+      "reportedZipLocationSum": 74,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Piney Green",
+      "slug": "piney-green-nc",
+      "zips": [
+        "28544"
+      ],
+      "reportedZipLocationSum": 677,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Pollocksville",
+      "slug": "pollocksville-nc",
+      "zips": [
+        "28573"
+      ],
+      "reportedZipLocationSum": 53,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Red Oak",
+      "slug": "red-oak-nc",
+      "zips": [
+        "27809"
+      ],
+      "reportedZipLocationSum": 13,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Richlands",
+      "slug": "richlands-nc",
+      "zips": [
+        "28574"
+      ],
+      "reportedZipLocationSum": 5,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Simpson",
+      "slug": "simpson-nc",
+      "zips": [
+        "27879"
+      ],
+      "reportedZipLocationSum": 297,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Wade",
+      "slug": "wade-nc",
+      "zips": [
+        "28395"
+      ],
+      "reportedZipLocationSum": 33,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Wilmington",
+      "slug": "wilmington-nc",
+      "zips": [
+        "28403",
+        "28409",
+        "28412"
+      ],
+      "reportedZipLocationSum": 10000,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "city": "Wrightsville Beach",
+      "slug": "wrightsville-beach-nc",
+      "zips": [
+        "28480"
+      ],
+      "reportedZipLocationSum": 8,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NE",
+      "stateName": "Nebraska",
+      "city": "Gretna",
+      "slug": "gretna-ne",
+      "zips": [
+        "68136"
+      ],
+      "reportedZipLocationSum": 9,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NE",
+      "stateName": "Nebraska",
+      "city": "South Sioux City",
+      "slug": "south-sioux-city-ne",
+      "zips": [
+        "68776"
+      ],
+      "reportedZipLocationSum": 12,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NE",
+      "stateName": "Nebraska",
+      "city": "Waterloo",
+      "slug": "waterloo-ne",
+      "zips": [
+        "68069"
+      ],
+      "reportedZipLocationSum": 76,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NM",
+      "stateName": "New Mexico",
+      "city": "Albuquerque",
+      "slug": "albuquerque-nm",
+      "zips": [
+        "87102",
+        "87104",
+        "87107",
+        "87109",
+        "87111",
+        "87113"
+      ],
+      "reportedZipLocationSum": 10147,
+      "qualifyingZipCount": 2,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NM",
+      "stateName": "New Mexico",
+      "city": "Las Cruces",
+      "slug": "las-cruces-nm",
+      "zips": [
+        "88001",
+        "88005",
+        "88007",
+        "88011"
+      ],
+      "reportedZipLocationSum": 11121,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NM",
+      "stateName": "New Mexico",
+      "city": "Sandia Heights",
+      "slug": "sandia-heights-nm",
+      "zips": [
+        "87122"
+      ],
+      "reportedZipLocationSum": 41,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "NM",
+      "stateName": "New Mexico",
+      "city": "University Park",
+      "slug": "university-park-nm",
+      "zips": [
+        "88003"
+      ],
+      "reportedZipLocationSum": 8,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Centerville",
+      "slug": "centerville-oh",
+      "zips": [
+        "45458",
+        "45459"
+      ],
+      "reportedZipLocationSum": 266,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Crystal Lakes",
+      "slug": "crystal-lakes-oh",
+      "zips": [
+        "45341"
+      ],
+      "reportedZipLocationSum": 930,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Donnelsville",
+      "slug": "donnelsville-oh",
+      "zips": [
+        "45319"
+      ],
+      "reportedZipLocationSum": 91,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Huber Heights",
+      "slug": "huber-heights-oh",
+      "zips": [
+        "45424"
+      ],
+      "reportedZipLocationSum": 16154,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Kent",
+      "slug": "kent-oh",
+      "zips": [
+        "44240"
+      ],
+      "reportedZipLocationSum": 899,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Kettering",
+      "slug": "kettering-oh",
+      "zips": [
+        "45420",
+        "45440"
+      ],
+      "reportedZipLocationSum": 2589,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Phillipsburg",
+      "slug": "phillipsburg-oh",
+      "zips": [
+        "45354"
+      ],
+      "reportedZipLocationSum": 254,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Spring Valley",
+      "slug": "spring-valley-oh",
+      "zips": [
+        "45370"
+      ],
+      "reportedZipLocationSum": 24,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Springfield",
+      "slug": "springfield-oh",
+      "zips": [
+        "45504"
+      ],
+      "reportedZipLocationSum": 33,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Stow",
+      "slug": "stow-oh",
+      "zips": [
+        "44224"
+      ],
+      "reportedZipLocationSum": 2123,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Trotwood",
+      "slug": "trotwood-oh",
+      "zips": [
+        "45426"
+      ],
+      "reportedZipLocationSum": 697,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "city": "Xenia",
+      "slug": "xenia-oh",
+      "zips": [
+        "45385"
+      ],
+      "reportedZipLocationSum": 1921,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OK",
+      "stateName": "Oklahoma",
+      "city": "Broken Arrow",
+      "slug": "broken-arrow-ok",
+      "zips": [
+        "74011",
+        "74012",
+        "74014"
+      ],
+      "reportedZipLocationSum": 14499,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "OK",
+      "stateName": "Oklahoma",
+      "city": "Tulsa",
+      "slug": "tulsa-ok",
+      "zips": [
+        "74015",
+        "74134"
+      ],
+      "reportedZipLocationSum": 799,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "SD",
+      "stateName": "South Dakota",
+      "city": "North Sioux City",
+      "slug": "north-sioux-city-sd",
+      "zips": [
+        "57049"
+      ],
+      "reportedZipLocationSum": 159,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Abernathy",
+      "slug": "abernathy-tx",
+      "zips": [
+        "79311"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Abilene",
+      "slug": "abilene-tx",
+      "zips": [
+        "79601",
+        "79602",
+        "79603",
+        "79605",
+        "79606"
+      ],
+      "reportedZipLocationSum": 1080,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Alamo",
+      "slug": "alamo-tx",
+      "zips": [
+        "78516"
+      ],
+      "reportedZipLocationSum": 2241,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Alton",
+      "slug": "alton-tx",
+      "zips": [
+        "78573"
+      ],
+      "reportedZipLocationSum": 4458,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Amarillo",
+      "slug": "amarillo-tx",
+      "zips": [
+        "79101",
+        "79102",
+        "79103",
+        "79104",
+        "79106",
+        "79107",
+        "79108",
+        "79109",
+        "79110",
+        "79118",
+        "79119",
+        "79121",
+        "79124"
+      ],
+      "reportedZipLocationSum": 911,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Borger",
+      "slug": "borger-tx",
+      "zips": [
+        "79007"
+      ],
+      "reportedZipLocationSum": 5931,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Burkburnett",
+      "slug": "burkburnett-tx",
+      "zips": [
+        "76354"
+      ],
+      "reportedZipLocationSum": 31,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Canyon",
+      "slug": "canyon-tx",
+      "zips": [
+        "79015"
+      ],
+      "reportedZipLocationSum": 30,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "College Station",
+      "slug": "college-station-tx",
+      "zips": [
+        "77840",
+        "77845"
+      ],
+      "reportedZipLocationSum": 318,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Copperas Cove",
+      "slug": "copperas-cove-tx",
+      "zips": [
+        "76522"
+      ],
+      "reportedZipLocationSum": 11050,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Denison",
+      "slug": "denison-tx",
+      "zips": [
+        "75020",
+        "75021"
+      ],
+      "reportedZipLocationSum": 4915,
+      "qualifyingZipCount": 2,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Donna",
+      "slug": "donna-tx",
+      "zips": [
+        "78537"
+      ],
+      "reportedZipLocationSum": 159,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Edinburg",
+      "slug": "edinburg-tx",
+      "zips": [
+        "78539",
+        "78541"
+      ],
+      "reportedZipLocationSum": 2473,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Grape Creek",
+      "slug": "grape-creek-tx",
+      "zips": [
+        "76901"
+      ],
+      "reportedZipLocationSum": 11,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Harlingen",
+      "slug": "harlingen-tx",
+      "zips": [
+        "78550",
+        "78552"
+      ],
+      "reportedZipLocationSum": 1390,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Huntsville",
+      "slug": "huntsville-tx",
+      "zips": [
+        "77320",
+        "77340"
+      ],
+      "reportedZipLocationSum": 1434,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Iowa Park",
+      "slug": "iowa-park-tx",
+      "zips": [
+        "76367"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Kempner",
+      "slug": "kempner-tx",
+      "zips": [
+        "76539"
+      ],
+      "reportedZipLocationSum": 159,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Killeen",
+      "slug": "killeen-tx",
+      "zips": [
+        "76541",
+        "76542",
+        "76549"
+      ],
+      "reportedZipLocationSum": 5372,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "La Feria",
+      "slug": "la-feria-tx",
+      "zips": [
+        "78559"
+      ],
+      "reportedZipLocationSum": 10,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "La Homa",
+      "slug": "la-homa-tx",
+      "zips": [
+        "78574"
+      ],
+      "reportedZipLocationSum": 5420,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Lake Colorado City",
+      "slug": "lake-colorado-city-tx",
+      "zips": [
+        "79512"
+      ],
+      "reportedZipLocationSum": 55,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Laredo",
+      "slug": "laredo-tx",
+      "zips": [
+        "78040",
+        "78041",
+        "78043",
+        "78045",
+        "78046"
+      ],
+      "reportedZipLocationSum": 15914,
+      "qualifyingZipCount": 3,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Lindale",
+      "slug": "lindale-tx",
+      "zips": [
+        "75706"
+      ],
+      "reportedZipLocationSum": 400,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Linn",
+      "slug": "linn-tx",
+      "zips": [
+        "78542"
+      ],
+      "reportedZipLocationSum": 3546,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Littlefield",
+      "slug": "littlefield-tx",
+      "zips": [
+        "79339"
+      ],
+      "reportedZipLocationSum": 6,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Lubbock",
+      "slug": "lubbock-tx",
+      "zips": [
+        "79401",
+        "79403",
+        "79404",
+        "79406",
+        "79407",
+        "79410",
+        "79411",
+        "79412",
+        "79413",
+        "79414",
+        "79415",
+        "79416",
+        "79423",
+        "79424"
+      ],
+      "reportedZipLocationSum": 8724,
+      "qualifyingZipCount": 3,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "McAllen",
+      "slug": "mcallen-tx",
+      "zips": [
+        "78501",
+        "78504"
+      ],
+      "reportedZipLocationSum": 2163,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Mission",
+      "slug": "mission-tx",
+      "zips": [
+        "78572"
+      ],
+      "reportedZipLocationSum": 7441,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Nacogdoches",
+      "slug": "nacogdoches-tx",
+      "zips": [
+        "75961",
+        "75964",
+        "75965"
+      ],
+      "reportedZipLocationSum": 3170,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Olton",
+      "slug": "olton-tx",
+      "zips": [
+        "79064"
+      ],
+      "reportedZipLocationSum": 35,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Pampa",
+      "slug": "pampa-tx",
+      "zips": [
+        "79065"
+      ],
+      "reportedZipLocationSum": 327,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Pharr",
+      "slug": "pharr-tx",
+      "zips": [
+        "78577"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Plainview",
+      "slug": "plainview-tx",
+      "zips": [
+        "79072"
+      ],
+      "reportedZipLocationSum": 1,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "San Angelo",
+      "slug": "san-angelo-tx",
+      "zips": [
+        "76903",
+        "76904",
+        "76905",
+        "76908"
+      ],
+      "reportedZipLocationSum": 4017,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "San Juan",
+      "slug": "san-juan-tx",
+      "zips": [
+        "78589"
+      ],
+      "reportedZipLocationSum": 1435,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Shallowater",
+      "slug": "shallowater-tx",
+      "zips": [
+        "79363"
+      ],
+      "reportedZipLocationSum": 11,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Slaton",
+      "slug": "slaton-tx",
+      "zips": [
+        "79364"
+      ],
+      "reportedZipLocationSum": 5,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Tyler",
+      "slug": "tyler-tx",
+      "zips": [
+        "75701",
+        "75702",
+        "75703",
+        "75704",
+        "75705",
+        "75707",
+        "75708",
+        "75709"
+      ],
+      "reportedZipLocationSum": 17304,
+      "qualifyingZipCount": 4,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Weslaco",
+      "slug": "weslaco-tx",
+      "zips": [
+        "78596"
+      ],
+      "reportedZipLocationSum": 10,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Whitehouse",
+      "slug": "whitehouse-tx",
+      "zips": [
+        "75791"
+      ],
+      "reportedZipLocationSum": 1741,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Wichita Falls",
+      "slug": "wichita-falls-tx",
+      "zips": [
+        "76301",
+        "76302",
+        "76305",
+        "76306",
+        "76308",
+        "76309",
+        "76310",
+        "76311"
+      ],
+      "reportedZipLocationSum": 11723,
+      "qualifyingZipCount": 3,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "city": "Wolfforth",
+      "slug": "wolfforth-tx",
+      "zips": [
+        "79382"
+      ],
+      "reportedZipLocationSum": 68,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "VA",
+      "stateName": "Virginia",
+      "city": "Chesapeake",
+      "slug": "chesapeake-va",
+      "zips": [
+        "23324"
+      ],
+      "reportedZipLocationSum": 3,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "VA",
+      "stateName": "Virginia",
+      "city": "Virginia Beach",
+      "slug": "virginia-beach-va",
+      "zips": [
+        "23459",
+        "23462",
+        "23464"
+      ],
+      "reportedZipLocationSum": 139,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "WI",
+      "stateName": "Wisconsin",
+      "city": "Beloit",
+      "slug": "beloit-wi",
+      "zips": [
+        "53511"
+      ],
+      "reportedZipLocationSum": 148,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "WI",
+      "stateName": "Wisconsin",
+      "city": "Mount Pleasant",
+      "slug": "mount-pleasant-wi",
+      "zips": [
+        "53177",
+        "53406"
+      ],
+      "reportedZipLocationSum": 3492,
+      "qualifyingZipCount": 1,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "WI",
+      "stateName": "Wisconsin",
+      "city": "Racine",
+      "slug": "racine-wi",
+      "zips": [
+        "53405"
+      ],
+      "reportedZipLocationSum": 13,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "state": "WI",
+      "stateName": "Wisconsin",
+      "city": "Raymond",
+      "slug": "raymond-wi",
+      "zips": [
+        "53126"
+      ],
+      "reportedZipLocationSum": 17,
+      "qualifyingZipCount": 0,
+      "retailEligibility": "unverified",
+      "publication": "hold"
+    }
+  ]
+}
