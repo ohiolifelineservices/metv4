@@ -3,7 +3,7 @@
 
 import * as expansionInventory from "../data/expansion-candidates.json"
 
-export const EXPANSION_PREVIEW = process.env.METROCONET_EXPANSION_PREVIEW === "1"
+export const EXPANSION_PREVIEW = process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1"
 const LEGACY_STATES = {
   Colorado: ["Colorado Springs"],
   Florida: [
