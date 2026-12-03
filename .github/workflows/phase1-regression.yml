@@ -48,3 +48,30 @@ jobs:
           name: metv4-phase1-browser-evidence
           path: phase1-evidence/
           if-no-files-found: warn
+  full-footprint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE: '1'
+      NEXT_PUBLIC_METROCONET_GUIDE_RELEASE: '1'
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - name: Full release runtime smoke test
+        run: |
+          pnpm exec next start -H 127.0.0.1 -p 3000 > /tmp/metv4-release.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; cat /tmp/metv4-release.log' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:3000/ > /dev/null; then break; fi
+            sleep 2
+          done
+          node scripts/verify-full-release.mjs

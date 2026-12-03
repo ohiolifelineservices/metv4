@@ -82,3 +82,11 @@ export const websiteSchema = {
   publisher: METROCONET_ORGANIZATION,
   description: "Independent authorized retailer for new Metronet service.",
 }
+
+// Informational market and directory pages describe the guide, not confirmed service.
+export function marketWebPageSchema(city: string, state: string, canonicalPath: string, title: string, description: string) {
+  return {"@context":"https://schema.org","@type":"WebPage","@id":"https://metroconet.com"+canonicalPath+"#webpage",url:"https://metroconet.com"+canonicalPath,name:title,description,about:{"@type":"Place",name:city+", "+state},publisher:METROCONET_ORGANIZATION,isPartOf:{"@type":"WebSite",name:"Order Metronet",url:"https://metroconet.com"}}
+}
+export function stateDirectorySchema(state: string, canonicalPath: string, markets: {name:string;path:string}[]) {
+  return {"@context":"https://schema.org","@type":"CollectionPage","@id":"https://metroconet.com"+canonicalPath+"#webpage",url:"https://metroconet.com"+canonicalPath,name:`Internet market guides in ${state}`,publisher:METROCONET_ORGANIZATION,mainEntity:{"@type":"ItemList",itemListElement:markets.map((m,i)=>({"@type":"ListItem",position:i+1,name:m.name,url:"https://metroconet.com"+m.path}))}}
+}

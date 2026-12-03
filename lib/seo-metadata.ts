@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { PRIORITY_MARKET_SLUGS, isGuideReleaseMarket } from "@/lib/city-data"
+import { PRIORITY_MARKET_SLUGS, isGuideReleaseMarket, getExpansionEvidence } from "@/lib/city-data"
+import { getMarketSeoContext } from "@/lib/market-seo-context"
 
 const SITE_URL = "https://metroconet.com"
 const OG_IMAGE = "/og-image.png"
@@ -68,7 +69,11 @@ export function cityMetadata(slug: string, city: string, abbr: string, canonical
   const title = guide ? `Internet in ${city}, ${abbr} | Metronet Plans & Coverage` : `Metronet ${city}, ${abbr} | Plans from $60 | FREE Month`
   const explicit = TOP_CITY_DESCRIPTIONS[slug]
   const priorityIndex = PRIORITY_MARKET_SLUGS.indexOf(slug)
-  const description = guide ? `Compare internet options in ${city}, ${abbr}, including historical fiber coverage, local networks and published Metronet plans. Check address eligibility.` : explicit
+  const context = getMarketSeoContext(slug)
+  const localZip = context?.primaryZips[0]
+  const guideDescription = localZip ? `Compare internet in ${city}, ${abbr}. Explore historical ZIP ${localZip} fiber reports, local networks and published Metronet plans. Check your address.` : `Compare internet options in ${city}, ${abbr}, including local network information and published Metronet plans. Check service-address eligibility.`
+  const directoryDescription = `Compare Metronet fiber plans for ${city}, ${abbr} from $60/mo with AutoPay. First month FREE for eligible new customers. Check address availability.`
+  const description = guide ? guideDescription : getExpansionEvidence(slug) ? directoryDescription : explicit
     ? explicit(city, abbr)
     : priorityIndex >= 0
       ? PRIORITY_CITY_VARIANTS[priorityIndex % PRIORITY_CITY_VARIANTS.length](city, abbr)

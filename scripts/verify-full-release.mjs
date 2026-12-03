@@ -1,0 +1,24 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+const base="http://127.0.0.1:3000";
+const records=JSON.parse(fs.readFileSync("data/market-seo-context.json","utf8")).records;
+assert.equal(records.length,523);
+const sitemap=await fetch(base+"/sitemap.xml").then(r=>{assert.equal(r.status,200);return r.text()});
+assert.equal((sitemap.match(/<loc>/g)||[]).length,556);
+let passed=0;
+for(let i=0;i<records.length;i+=12) await Promise.all(records.slice(i,i+12).map(async m=>{
+ const response=await fetch(base+m.canonicalPath,{redirect:"manual",signal:AbortSignal.timeout(30000)});
+ assert.equal(response.status,200,m.canonicalPath);
+ const html=await response.text();
+ for(const marker of ['data-testid="city-hero"','data-testid="city-plans-section"','data-testid="city-research-section"','data-testid="city-faq-section"','"@type":"WebPage"']) assert.ok(html.includes(marker),m.slug+" "+marker);
+ assert.ok(html.includes("https://metroconet.com"+m.canonicalPath),m.slug+" canonical");
+ assert.ok(!html.includes('data-testid="expansion-qa-notice"')&&!html.includes('data-testid="market-editorial-draft"'),m.slug+" QA content leaked");
+ assert.ok(sitemap.includes("<loc>https://metroconet.com"+m.canonicalPath+"</loc>"),m.slug+" sitemap");
+ const alternate=m.canonicalPath.startsWith("/city/")?"/metronet/"+m.slug:"/city/"+m.slug;
+ const red=await fetch(base+alternate,{redirect:"manual",signal:AbortSignal.timeout(30000)});
+ assert.equal(red.status,301,alternate);
+ assert.equal(new URL(red.headers.get("location"),base).pathname,m.canonicalPath);
+ await red.arrayBuffer();
+ passed++;
+}));
+console.log("PASS: "+passed+" canonical markets and alternate redirects, 556 sitemap entries");

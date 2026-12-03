@@ -3,6 +3,7 @@ import archive from "@/data/market-research-preview.json"
 import editorial from "@/data/market-editorial-content.json"
 import highlights from "@/data/local-market-highlights.json"
 import { EXPANSION_PREVIEW, getStateForSlug } from "@/lib/city-data"
+import { resolveCollisionSlug } from "@/lib/canonical-map"
 
 const bySlug = new Map(archive.records.map(record => [record.slug, record]))
 const editorialBySlug = new Map(editorial.records.map(record => [record.slug, record]))
@@ -23,7 +24,7 @@ export function MarketResearchSection({ slug }: { slug: string }) {
   const cable = [...new Set(rows.map(z=>z.cableProvider).filter(Boolean))]
   const fiber = [...new Set(rows.map(z=>z.fiberProvider).filter(p=>p && !/metronet/i.test(p)))]
   const nearby = profile.nearby.filter(p=>p.name!==market.city)
-  const linkedNearby = nearby.filter(p=>p.path && getStateForSlug(p.path.split("/").pop() || ""))
+  const linkedNearby = nearby.filter(p=>p.path && getStateForSlug(resolveCollisionSlug(p.path.split("/").pop() || "")))
   // Keep the existing pages useful even where the archive has no ZIP observation.
   // External research notes are intentionally only visible in the noindex preview.
   return (

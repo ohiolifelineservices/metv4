@@ -14,7 +14,8 @@ import {
 } from "@/lib/city-data"
 import { cityIntro, cityAngle, cityAvailabilityNote, cityFaqs, citySecondaryContent } from "@/lib/city-content"
 import { getPriorityCityContent } from "@/lib/priority-city-content"
-import { breadcrumbSchema, faqSchema, localServiceSchema } from "@/lib/schema-data"
+import { breadcrumbSchema, faqSchema, localServiceSchema, marketWebPageSchema } from "@/lib/schema-data"
+import { getGeographicMarketLinks, localMarketFaqs } from "@/lib/market-seo-context"
 import { getCanonicalCityPath, resolveCollisionSlug } from "@/lib/canonical-map"
 import { PLANS, CURRENT_PROMOTION } from "@/lib/commercial-data"
 import { cityMetadata } from "@/lib/seo-metadata"
@@ -50,6 +51,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
     .filter((v, i, a) => a.indexOf(v) === i)
     .slice(0, 12)
 
+  const geographicLinks = getGeographicMarketLinks(slug)
   const priorityContent = getPriorityCityContent(slug)
   const intro = priorityContent?.intro ?? cityIntro(city, state, abbr)
   const angle = priorityContent?.angle ?? cityAngle(city)
@@ -57,10 +59,15 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
   const availabilityNote = priorityContent?.availability ?? cityAvailabilityNote(city)
   const candidate = Boolean(getExpansionEvidence(slug))
   const guide = isGuideReleaseMarket(slug)
-  const faqs = cityFaqs(city, state, abbr).map(faq => !candidate ? faq : { ...faq, answer: faq.answer.replace(`Metroconet offers Metronet's current lineup in ${city}:`, `The published plan catalog for eligible addresses includes`).replace(`Pricing in ${city} matches Metronet's standard residential pricing:`, `Published residential plan pricing, subject to address eligibility:`).replace(`Enter your zip code in the availability checker to confirm your area`, `Use the availability checker as a starting point`).replace(`for new Metronet service in ${city} and across ${state}`, `for eligible new Metronet service`) })
+  const baseFaqs = cityFaqs(city, state, abbr).map(faq => !candidate ? faq : { ...faq, answer: faq.answer.replace(`Metroconet offers Metronet's current lineup in ${city}:`, `The published plan catalog for eligible addresses includes`).replace(`Pricing in ${city} matches Metronet's standard residential pricing:`, `Published residential plan pricing, subject to address eligibility:`).replace(`Enter your zip code in the availability checker to confirm your area`, `Use the availability checker as a starting point`).replace(`for new Metronet service in ${city} and across ${state}`, `for eligible new Metronet service`) })
+
+  const faqs = [...baseFaqs, ...localMarketFaqs(slug)]
+  const canonicalPath = getCanonicalCityPath(slug)
+  const meta = cityMetadata(slug, city, abbr, canonicalPath)
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(marketWebPageSchema(city, abbr, canonicalPath, typeof meta.title === "string" ? meta.title : `Internet in ${city}, ${abbr}`, meta.description || "")) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
         { name: "Home", url: "https://metroconet.com" },
         { name: state, url: `https://metroconet.com/metronet-state/${stateToSlug(state)}` },
@@ -184,6 +191,8 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
       </section>
 
       <MarketResearchSection slug={slug} />
+
+      {geographicLinks.length > 0 && <section className="py-8 border-t border-white/5" data-testid="geographic-market-links"><div className="container"><h2 className="text-xl font-display font-bold text-white mb-4">Internet guides near {city}</h2><div className="flex flex-wrap gap-3">{geographicLinks.map(n=><Link key={n.path} href={n.path!} className="px-5 py-2.5 rounded-full border border-white/10 text-white/70 text-sm hover:border-mc-purple hover:text-white">{n.name}</Link>)}</div></div></section>}
 
       {nearby.length > 0 && (
         <section className="py-14 border-t border-white/5" data-testid="city-nearby-markets">

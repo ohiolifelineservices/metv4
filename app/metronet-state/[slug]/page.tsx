@@ -12,7 +12,7 @@ import {
   getStateAbbreviation, getStateContent, PRIORITY_MARKET_SLUGS,
 } from "@/lib/city-data"
 import { stateIntroLong } from "@/lib/city-content"
-import { breadcrumbSchema, localServiceSchema, faqSchema } from "@/lib/schema-data"
+import { breadcrumbSchema, localServiceSchema, faqSchema, stateDirectorySchema } from "@/lib/schema-data"
 import { getCanonicalCityPath } from "@/lib/canonical-map"
 import { PLANS, CURRENT_PROMOTION } from "@/lib/commercial-data"
 import { stateMetadata } from "@/lib/seo-metadata"
@@ -60,6 +60,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
         { name: "Service Areas", url: "https://metroconet.com/metronet-state" },
         { name: state, url: `https://metroconet.com/metronet-state/${slug}` },
       ])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(stateDirectorySchema(state, `/metronet-state/${slug}`, priorityFirst.map(c=>({name:c,path:getCanonicalCityPath(cityToSlug(c,state))})))) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localServiceSchema(state, "State")) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
 

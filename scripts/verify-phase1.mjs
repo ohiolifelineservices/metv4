@@ -77,6 +77,14 @@ for(const slug of guides.slugs) assert.ok(bothReleased.getStateForSlug(slug),slu
 for(const r of inventory.records.filter(r=>![...release.slugs,...guides.slugs].includes(r.slug))) assert.equal(bothReleased.getStateForSlug(r.slug),undefined,r.slug);
 const guideSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":bothReleased,"@/lib/canonical-map":map}).default();
 for(const slug of guides.slugs) assert.ok(guideSitemap.some(x=>x.url==="https://metroconet.com"+map.getCanonicalCityPath(slug)),slug);
+assert.equal(guideSitemap.length,556);
+assert.equal(new Set(guideSitemap.map(x=>x.url)).size,556);
+const seoContext=JSON.parse(current("data/market-seo-context.json")).records;
+assert.equal(seoContext.length,523);
+assert.equal(new Set(seoContext.map(x=>x.slug)).size,523);
+const allMarketPaths=new Set(bothReleased.getAllCitySlugs().map(s=>map.getCanonicalCityPath(s)));
+for(const row of seoContext){assert.ok(allMarketPaths.has(row.canonicalPath),row.slug);for(const near of row.nearby) assert.ok(allMarketPaths.has(near.path),near.path);}
+assert.ok(page.includes("...localMarketFaqs(slug)") && page.includes("marketWebPageSchema("));
 const localHighlights=JSON.parse(current("data/local-market-highlights.json")).records;
 for(const slug of guides.slugs) assert.ok(localHighlights.some(x=>x.slug===slug&&x.text&&x.url),slug);
 const combinedPreview=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
