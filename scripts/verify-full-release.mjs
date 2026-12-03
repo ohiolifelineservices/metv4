@@ -12,6 +12,9 @@ for(let i=0;i<records.length;i+=12) await Promise.all(records.slice(i,i+12).map(
  const response=await fetch(base+m.canonicalPath,{redirect:"manual",signal:AbortSignal.timeout(30000)});
  assert.equal(response.status,200,m.canonicalPath);
  const html=await response.text();
+ const title=html.match(/<title>(.*?)<\/title>/s)?.[1] || "";
+ assert.ok(title.includes("Metronet "+m.city+", "+m.state) && title.includes("Order Today") && title.includes("First Month FREE"),m.slug+" promotional title: "+title);
+ assert.ok(!/\$60|T-Mobile|Go Metro/i.test(title),m.slug+" unexpected title branding or price");
  for(const marker of ['data-testid="city-hero"','data-testid="city-plans-section"','data-testid="city-research-section"','data-testid="city-faq-section"','data-testid="city-direct-order-button"','data-testid="local-research-commercial-links"','"@type":"WebPage"']) assert.ok(html.includes(marker),m.slug+" "+marker);
  assert.ok(html.includes("https://metroconet.com"+m.canonicalPath),m.slug+" canonical");
  assert.ok(!html.includes('data-testid="expansion-qa-notice"')&&!html.includes('data-testid="market-editorial-draft"'),m.slug+" QA content leaked");

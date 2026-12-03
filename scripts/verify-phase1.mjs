@@ -80,6 +80,11 @@ for(const slug of guides.slugs) assert.ok(guideSitemap.some(x=>x.url==="https://
 assert.equal(guideSitemap.length,556);
 assert.equal(new Set(guideSitemap.map(x=>x.url)).size,556);
 const seoContext=JSON.parse(current("data/market-seo-context.json")).records;
+const metadata=load(current("lib/seo-metadata.ts"),{"@/lib/city-data":bothReleased});
+const titleSet=new Set();
+for(const row of seoContext){const m=metadata.cityMetadata(row.slug,row.city,row.state,row.canonicalPath);assert.equal(m.title,`Metronet ${row.city}, ${row.state} | Order Today – First Month FREE`);assert.ok(/first month FREE/i.test(m.description),row.slug);assert.ok(!/\$60|T-Mobile|Go Metro/i.test(m.title+" "+m.description),row.slug);assert.equal(m.alternates.canonical,"https://metroconet.com"+row.canonicalPath);assert.equal(m.openGraph.title,m.title);assert.equal(m.twitter.title,m.title);titleSet.add(m.title);}
+assert.equal(titleSet.size,523);
+for(const slug of bothReleased.getAllStateSlugs()){const state=bothReleased.slugToState(slug);const m=metadata.stateMetadata(slug,state);assert.equal(m.title,`Metronet ${state} | Order Today – First Month FREE`);assert.ok(!/\$60|T-Mobile|Go Metro/i.test(m.title+" "+m.description));}
 assert.equal(seoContext.length,523);
 assert.equal(new Set(seoContext.map(x=>x.slug)).size,523);
 const allMarketPaths=new Set(bothReleased.getAllCitySlugs().map(s=>map.getCanonicalCityPath(s)));

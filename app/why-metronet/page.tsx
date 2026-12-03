@@ -4,8 +4,8 @@ import WhyMetronetClient from "./why-metronet-client"
 import { breadcrumbSchema } from "@/lib/schema-data"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Why Metronet? | Fiber Plans from $60",
-  "See why households choose Metronet fiber, compare speeds up to 2 Gig and view plans starting at $60/mo. First month FREE for eligible new customers.",
+  "Why Metronet Fiber? | Order Today – First Month FREE",
+  "Explore Metronet fiber internet with symmetrical speeds up to 2 Gig, unlimited data and no annual contract. First month FREE for eligible new customers.",
   "/why-metronet",
 )
 

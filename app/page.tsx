@@ -18,8 +18,8 @@ import { faqSchema } from "@/lib/schema-data"
 import { HOME_FAQS } from "@/lib/home-faqs"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Metronet Internet | Plans from $60 | First Month FREE",
-  "Shop Metronet internet plans from $60/mo with speeds up to 2 Gig. Get your first month FREE and a WiFi router included. Order new service online today.",
+  "Metronet Internet | Order Today – First Month FREE",
+  "Order Metronet fiber internet online. Choose speeds up to 2 Gig, unlimited data and no annual contract. Get your first month FREE on eligible new service.",
   "/",
 )
 

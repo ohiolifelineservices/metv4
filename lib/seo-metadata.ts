@@ -1,61 +1,60 @@
 import type { Metadata } from "next"
 import { PRIORITY_MARKET_SLUGS, isGuideReleaseMarket, getExpansionEvidence } from "@/lib/city-data"
-import { getMarketSeoContext } from "@/lib/market-seo-context"
 
 const SITE_URL = "https://metroconet.com"
 const OG_IMAGE = "/og-image.png"
 
 const TOP_CITY_DESCRIPTIONS: Record<string, (city: string, abbr: string) => string> = {
   bloomington: (city, abbr) =>
-    `Shopping for Metronet in ${city}, ${abbr}? Plans start at $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
+    `Shopping for Metronet in ${city}, ${abbr}? Choose speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
   lexington: (city, abbr) =>
-    `Compare Metronet internet plans in ${city}, ${abbr} from $60/mo. Choose 500 Mbps, 1 Gig or 2 Gig and get your first month FREE on eligible new service.`,
+    `Compare Metronet internet plans in ${city}, ${abbr}. Choose 500 Mbps, 1 Gig or 2 Gig and get your first month FREE on eligible new service.`,
   ames: (city, abbr) =>
-    `Get Metronet internet in ${city}, ${abbr} from $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order new service online today.`,
+    `Get Metronet internet in ${city}, ${abbr} with speeds up to 2 Gig. First month FREE for eligible new customers. Order new service online today.`,
   davenport: (city, abbr) =>
-    `Shop Metronet plans in ${city}, ${abbr} from $60/mo. Compare 500 Mbps, 1 Gig and 2 Gig. First month FREE for eligible new customers. Order online.`,
+    `Shop Metronet plans in ${city}, ${abbr}. Compare 500 Mbps, 1 Gig and 2 Gig. First month FREE for eligible new customers. Order online.`,
   fayetteville: (city, abbr) =>
-    `Looking for Metronet in ${city}, ${abbr}? Plans start at $60/mo with speeds up to 2 Gig. Get your first month FREE on eligible new service.`,
+    `Looking for Metronet in ${city}, ${abbr}? Choose speeds up to 2 Gig. Get your first month FREE on eligible new service.`,
   lafayette: (city, abbr) =>
-    `Compare Metronet fiber plans in ${city}, ${abbr} from $60/mo. Get speeds up to 2 Gig plus your first month FREE on eligible new service.`,
+    `Compare Metronet fiber plans in ${city}, ${abbr}. Get speeds up to 2 Gig plus your first month FREE on eligible new service.`,
   hickory: (city, abbr) =>
-    `Metronet plans in ${city}, ${abbr} start at $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order new service online.`,
+    `Metronet plans in ${city}, ${abbr} offer speeds up to 2 Gig. First month FREE for eligible new customers. Order new service online.`,
   bryan: (city, abbr) =>
-    `Ready for Metronet in ${city}, ${abbr}? Compare plans from $60/mo, speeds up to 2 Gig and the current first month FREE offer for new service.`,
+    `Ready for Metronet in ${city}, ${abbr}? Compare plans with speeds up to 2 Gig and the current first month FREE offer for new service.`,
   indianapolis: (city, abbr) =>
-    `Shop Metronet internet in ${city}, ${abbr}. Plans start at $60/mo with speeds up to 2 Gig, plus first month FREE for eligible new customers.`,
+    `Shop Metronet internet in ${city}, ${abbr}. Plans offer speeds up to 2 Gig, plus first month FREE for eligible new customers.`,
   waterloo: (city, abbr) =>
-    `See Metronet plans in ${city}, ${abbr} from $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
+    `See Metronet plans in ${city}, ${abbr} with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
   tallahassee: (city, abbr) =>
-    `Looking for Metronet in ${city}, ${abbr}? See plans from $60/mo, speeds up to 2 Gig and the current first month FREE offer for eligible new customers.`,
+    `Looking for Metronet in ${city}, ${abbr}? See plans with speeds up to 2 Gig and the current first month FREE offer for eligible new customers.`,
   lansing: (city, abbr) =>
-    `Compare Metronet internet in ${city}, ${abbr} from $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
+    `Compare Metronet internet in ${city}, ${abbr} with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
 }
 
 const PRIORITY_CITY_VARIANTS = [
   (city: string, abbr: string) =>
-    `Metronet plans in ${city}, ${abbr} start at $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
+    `Metronet plans in ${city}, ${abbr} offer speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
   (city: string, abbr: string) =>
-    `Get your first month FREE on eligible new Metronet service in ${city}, ${abbr}. Plans start at $60/mo with speeds up to 2 Gig. Shop plans online.`,
+    `Get your first month FREE on eligible new Metronet service in ${city}, ${abbr}. Choose speeds up to 2 Gig. Shop plans online.`,
   (city: string, abbr: string) =>
-    `Shop Metronet in ${city}, ${abbr} with speeds up to 2 Gig and plans from $60/mo. First month FREE for eligible new customers. Order online today.`,
+    `Shop Metronet in ${city}, ${abbr} with speeds up to 2 Gig and plans. First month FREE for eligible new customers. Order online today.`,
   (city: string, abbr: string) =>
-    `Compare Metronet 500 Mbps, 1 Gig and 2 Gig plans in ${city}, ${abbr}, starting at $60/mo. Get your first month FREE on eligible new service.`,
+    `Compare Metronet 500 Mbps, 1 Gig and 2 Gig plans in ${city}, ${abbr}. Get your first month FREE on eligible new service.`,
   (city: string, abbr: string) =>
-    `Ready for Metronet in ${city}, ${abbr}? Plans start at $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
+    `Ready for Metronet in ${city}, ${abbr}? Choose speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
   (city: string, abbr: string) =>
-    `Metronet fiber in ${city}, ${abbr}: plans from $60/mo, speeds up to 2 Gig and a WiFi router included. First month FREE for eligible new customers.`,
+    `Metronet fiber in ${city}, ${abbr}: plans with speeds up to 2 Gig and a WiFi router included. First month FREE for eligible new customers.`,
 ]
 
 const SECONDARY_CITY_VARIANTS = [
   (city: string, abbr: string) =>
-    `See Metronet plans in ${city}, ${abbr} from $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Compare plans and order online.`,
+    `See Metronet plans in ${city}, ${abbr} with speeds up to 2 Gig. First month FREE for eligible new customers. Compare plans and order online.`,
   (city: string, abbr: string) =>
-    `Shop Metronet internet in ${city}, ${abbr}. Plans start at $60/mo, speeds reach up to 2 Gig and eligible new customers get their first month FREE.`,
+    `Shop Metronet internet in ${city}, ${abbr}. Speeds reach up to 2 Gig and eligible new customers get their first month FREE.`,
   (city: string, abbr: string) =>
-    `Compare Metronet fiber in ${city}, ${abbr}: 500 Mbps, 1 Gig and 2 Gig plans from $60/mo, plus first month FREE for eligible new service.`,
+    `Compare Metronet fiber in ${city}, ${abbr}: 500 Mbps, 1 Gig and 2 Gig plans, plus first month FREE for eligible new service.`,
   (city: string, abbr: string) =>
-    `Metronet in ${city}, ${abbr} starts at $60/mo with speeds up to 2 Gig. Get your first month FREE on eligible new service and order online today.`,
+    `Metronet in ${city}, ${abbr} offers speeds up to 2 Gig. Get your first month FREE on eligible new service and order online today.`,
 ]
 
 function stableVariantIndex(value: string, count: number): number {
@@ -66,13 +65,11 @@ function stableVariantIndex(value: string, count: number): number {
 
 export function cityMetadata(slug: string, city: string, abbr: string, canonicalPath: string): Metadata {
   const guide = isGuideReleaseMarket(slug)
-  const title = guide ? `Internet in ${city}, ${abbr} | Metronet Plans & Coverage` : `Metronet ${city}, ${abbr} | Plans from $60 | FREE Month`
+  const title = `Metronet ${city}, ${abbr} | Order Today – First Month FREE`
   const explicit = TOP_CITY_DESCRIPTIONS[slug]
   const priorityIndex = PRIORITY_MARKET_SLUGS.indexOf(slug)
-  const context = getMarketSeoContext(slug)
-  const localZip = context?.primaryZips[0]
-  const guideDescription = localZip ? `Compare internet in ${city}, ${abbr}. Explore historical ZIP ${localZip} fiber reports, local networks and published Metronet plans. Check your address.` : `Compare internet options in ${city}, ${abbr}, including local network information and published Metronet plans. Check service-address eligibility.`
-  const directoryDescription = `Compare Metronet fiber plans for ${city}, ${abbr} from $60/mo with AutoPay. First month FREE for eligible new customers. Check address availability.`
+  const guideDescription = `Explore Metronet fiber plans for ${city}, ${abbr}. Check your address and order eligible new service online. Get your first month FREE if eligible.`
+  const directoryDescription = `Order Metronet fiber internet in ${city}, ${abbr}. Compare speeds up to 2 Gig and get your first month FREE on eligible new service. Check your address.`
   const description = guide ? guideDescription : getExpansionEvidence(slug) ? directoryDescription : explicit
     ? explicit(city, abbr)
     : priorityIndex >= 0
@@ -96,17 +93,17 @@ export function cityMetadata(slug: string, city: string, abbr: string, canonical
 
 const STATE_DESCRIPTION_VARIANTS = [
   (state: string) =>
-    `Shop Metronet fiber in ${state} from $60/mo. Get your first month FREE, compare speeds up to 2 Gig, find your city and order new service online.`,
+    `Shop Metronet fiber in ${state}. Get your first month FREE, compare speeds up to 2 Gig, find your city and order new service online.`,
   (state: string) =>
-    `Looking for Metronet in ${state}? Compare plans from $60/mo with speeds up to 2 Gig and first month FREE for eligible new customers. Find your city.`,
+    `Looking for Metronet in ${state}? Compare plans with speeds up to 2 Gig and first month FREE for eligible new customers. Find your city.`,
   (state: string) =>
-    `Compare Metronet internet plans in ${state} from $60/mo. Choose speeds up to 2 Gig, get your first month FREE as an eligible new customer and order new service online.`,
+    `Compare Metronet internet plans in ${state}. Choose speeds up to 2 Gig, get your first month FREE as an eligible new customer and order new service online.`,
   (state: string) =>
-    `Metronet fiber plans in ${state} start at $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers. Find your city and shop plans.`,
+    `Metronet fiber plans in ${state} offer speeds up to 2 Gig. First month FREE for eligible new customers. Find your city and shop plans.`,
 ]
 
 export function stateMetadata(slug: string, state: string): Metadata {
-  const title = `Metronet ${state} | Fiber Plans from $60 | FREE Month`
+  const title = `Metronet ${state} | Order Today – First Month FREE`
   const description = STATE_DESCRIPTION_VARIANTS[stableVariantIndex(slug, STATE_DESCRIPTION_VARIANTS.length)](state)
   const canonical = `${SITE_URL}/metronet-state/${slug}`
 

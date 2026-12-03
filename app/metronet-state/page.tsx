@@ -10,8 +10,8 @@ import { breadcrumbSchema } from "@/lib/schema-data"
 import { ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Metronet Service Areas | Plans from $60 | FREE Month",
-  "Find Metronet service in your city and compare fiber plans from $60/mo. Speeds up to 2 Gig plus first month FREE for eligible new customers.",
+  "Metronet Service Areas | Order Today – First Month FREE",
+  "Find your city, explore Metronet fiber internet plans and check your address. Speeds up to 2 Gig and first month FREE for eligible new customers.",
   "/metronet-state",
 )
 

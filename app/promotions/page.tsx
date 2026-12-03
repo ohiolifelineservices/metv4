@@ -9,8 +9,8 @@ import { breadcrumbSchema, faqSchema } from "@/lib/schema-data"
 import { Gift, ArrowRight, Check } from "lucide-react"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Metronet Deals | First Month FREE | Plans from $60",
-  "Get your first month FREE on eligible new Metronet service. Plans start at $60/mo with speeds up to 2 Gig and a WiFi router included. Shop plans online.",
+  "Metronet Deals | Order Today – First Month FREE",
+  "Get your first month FREE on eligible new Metronet fiber internet service. Compare speeds up to 2 Gig and choose your plan. Order online today.",
   "/promotions",
 )
 

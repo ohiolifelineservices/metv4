@@ -14,10 +14,10 @@ import { organizationSchema, websiteSchema } from "@/lib/schema-data"
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://metroconet.com"),
-  title: "Metronet Internet | Plans from $60 | First Month FREE",
+  title: "Metronet Internet | Order Today – First Month FREE",
   applicationName: "Order Metronet",
   description:
-    "Shop Metronet internet plans from $60/mo with speeds up to 2 Gig. Get your first month FREE and a WiFi router included. Order new service online today.",
+    "Order Metronet fiber internet online. Choose speeds up to 2 Gig, unlimited data and no annual contract. Get your first month FREE on eligible new service.",
   robots: process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1" ? { index: false, follow: false } : { index: true, follow: true },
   openGraph: {
     type: "website",

@@ -11,8 +11,8 @@ import { PLANS } from "@/lib/commercial-data"
 import { Wifi, Gamepad2, Video, Home, Cloud, Users, ArrowRight } from "lucide-react"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Metronet Plans & Pricing | $60–$80 | FREE Month",
-  "Compare Metronet plans at $60, $70 and $80/mo. Get your first month FREE and a WiFi router included. Pick 500 Mbps, 1 Gig or 2 Gig and order online.",
+  "Metronet Plans & Pricing | Order Today – First Month FREE",
+  "Compare Metronet 500 Mbps, 1 Gig and 2 Gig fiber plans. Unlimited data, no annual contract and first month FREE on eligible new service. Order online.",
   "/plans-pricing",
 )
 

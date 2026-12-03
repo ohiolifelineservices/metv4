@@ -13,8 +13,8 @@ import { IMAGES } from "@/lib/media"
 import { ArrowRight, MapPin } from "lucide-react"
 
 export const metadata: Metadata = staticPageMetadata(
-  "Metronet Availability | Plans from $60 | FREE Month",
-  "Check Metronet service at your address, then compare plans from $60/mo with speeds up to 2 Gig. First month FREE for eligible new customers.",
+  "Metronet Availability | Check Your Address – First Month FREE",
+  "Explore Metronet fiber internet availability, compare speeds up to 2 Gig and start a service inquiry. First month FREE for eligible new customers.",
   "/check-availability",
 )
 
