@@ -1,5 +1,5 @@
 {
-  "source": "GoMetroFiber archived FCC/ZCTA research (2025 reported data, October 2026 archive); reconciled to Met V4 baseline. ZIP sums may overlap and are not municipal coverage counts or current order eligibility.",
+  "source": "GoMetroFiber archived FCC/ZCTA research (2025 reported data, October 2026 archive); reconciled to the Met V4 baseline. ZIP sums may overlap and are not municipal coverage counts or current order eligibility.",
   "asOf": "2026-12-03",
   "records": [
     {
@@ -423,7 +423,14 @@
       "reportedZipLocationSum": 4375,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/council-bluffs",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IA",
@@ -488,7 +495,14 @@
       "reportedZipLocationSum": 8967,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/marshalltown",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IA",
@@ -621,7 +635,14 @@
       "reportedZipLocationSum": 3,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/bartlett",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -674,7 +695,14 @@
       "reportedZipLocationSum": 908,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/carpentersville",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -700,7 +728,14 @@
       "reportedZipLocationSum": 554,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/downers-grove",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -739,7 +774,14 @@
       "reportedZipLocationSum": 353,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/grayslake",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -765,7 +807,14 @@
       "reportedZipLocationSum": 3076,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/joliet",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -831,7 +880,14 @@
       "reportedZipLocationSum": 6777,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/loves-park",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -844,7 +900,14 @@
       "reportedZipLocationSum": 8538,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/machesney-park",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -884,7 +947,14 @@
       "reportedZipLocationSum": 352,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/rockford",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -897,7 +967,14 @@
       "reportedZipLocationSum": 3337,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/rockton",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -910,7 +987,14 @@
       "reportedZipLocationSum": 2591,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/roscoe",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -923,7 +1007,14 @@
       "reportedZipLocationSum": 8531,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/round-lake",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -1014,7 +1105,14 @@
       "reportedZipLocationSum": 554,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/il/towanda",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IL",
@@ -1118,7 +1216,14 @@
       "reportedZipLocationSum": 89,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/cloverdale",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1145,7 +1250,14 @@
       "reportedZipLocationSum": 4256,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/elwood",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1158,7 +1270,14 @@
       "reportedZipLocationSum": 56,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/fillmore",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1173,7 +1292,14 @@
       "reportedZipLocationSum": 13140,
       "qualifyingZipCount": 2,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/kokomo",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1240,7 +1366,14 @@
       "reportedZipLocationSum": 592,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/mishawaka",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1318,7 +1451,14 @@
       "reportedZipLocationSum": 870,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/sheridan",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1344,7 +1484,14 @@
       "reportedZipLocationSum": 4241,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/in/whiteland",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "IN",
@@ -1399,7 +1546,14 @@
       "reportedZipLocationSum": 5513,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/alexandria",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1412,7 +1566,14 @@
       "reportedZipLocationSum": 72,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/amite",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1428,7 +1589,14 @@
       "reportedZipLocationSum": 6854,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/baton-rouge",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1468,7 +1636,14 @@
       "reportedZipLocationSum": 51,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/covington",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1482,7 +1657,14 @@
       "reportedZipLocationSum": 127,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/hammond",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1511,7 +1693,14 @@
       "reportedZipLocationSum": 11606,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/lake-charles",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1525,7 +1714,14 @@
       "reportedZipLocationSum": 65,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/mandeville",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1539,7 +1735,14 @@
       "reportedZipLocationSum": 3767,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/pineville",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1567,7 +1770,14 @@
       "reportedZipLocationSum": 1153,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/slidell",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1593,7 +1803,14 @@
       "reportedZipLocationSum": 2905,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/la/sulphur",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "LA",
@@ -1636,7 +1853,14 @@
       "reportedZipLocationSum": 7654,
       "qualifyingZipCount": 2,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/battle-creek",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MI",
@@ -1675,7 +1899,14 @@
       "reportedZipLocationSum": 155,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/bloomfield-hills",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MI",
@@ -1754,7 +1985,14 @@
       "reportedZipLocationSum": 1524,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/flint-saginaw-bay-city",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MI",
@@ -1806,7 +2044,14 @@
       "reportedZipLocationSum": 9,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/jackson",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MI",
@@ -2067,7 +2312,14 @@
       "reportedZipLocationSum": 5629,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/albert-lea",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2080,7 +2332,14 @@
       "reportedZipLocationSum": 5699,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/apple-valley-rosemount",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2095,7 +2354,14 @@
       "reportedZipLocationSum": 21,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/bloomington",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2109,7 +2375,14 @@
       "reportedZipLocationSum": 1834,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/burnsville-shakopee",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2122,7 +2395,14 @@
       "reportedZipLocationSum": 3871,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chaska",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2135,7 +2415,14 @@
       "reportedZipLocationSum": 388,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/claremont",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2161,7 +2448,14 @@
       "reportedZipLocationSum": 105,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/dennison",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2202,7 +2496,14 @@
       "reportedZipLocationSum": 27,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/eden-prairie",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2215,7 +2516,14 @@
       "reportedZipLocationSum": 35,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/edina",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2228,7 +2536,14 @@
       "reportedZipLocationSum": 71,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/elkton",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2332,7 +2647,14 @@
       "reportedZipLocationSum": 688,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/lester-prairie",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2371,7 +2693,14 @@
       "reportedZipLocationSum": 910,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/medford",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2398,7 +2727,14 @@
       "reportedZipLocationSum": 146,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/minnetonka",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2424,7 +2760,14 @@
       "reportedZipLocationSum": 593,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/montgomery",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2530,7 +2873,14 @@
       "reportedZipLocationSum": 1065,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/plymouth",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2556,7 +2906,14 @@
       "reportedZipLocationSum": 250,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/randolph",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2569,7 +2926,14 @@
       "reportedZipLocationSum": 4,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/richfield",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2582,7 +2946,14 @@
       "reportedZipLocationSum": 408,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/rose-creek",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2621,7 +2992,14 @@
       "reportedZipLocationSum": 1754,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chanhassen-shorewood-victoria",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2647,7 +3025,14 @@
       "reportedZipLocationSum": 129,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/waltham",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MN",
@@ -2673,7 +3058,14 @@
       "reportedZipLocationSum": 386,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/west-concord",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MO",
@@ -2691,7 +3083,14 @@
       "reportedZipLocationSum": 17931,
       "qualifyingZipCount": 5,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/mo/st-joseph",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "MS",
@@ -2875,7 +3274,14 @@
       "reportedZipLocationSum": 10000,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/wilmington",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "NC",
@@ -2945,7 +3351,14 @@
       "reportedZipLocationSum": 10147,
       "qualifyingZipCount": 2,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/nm/albuquerque",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "NM",
@@ -3160,7 +3573,14 @@
       "reportedZipLocationSum": 14499,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/ok/broken-arrow",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "OK",
@@ -3200,7 +3620,14 @@
       "reportedZipLocationSum": 3,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/abernathy",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3217,7 +3644,14 @@
       "reportedZipLocationSum": 1080,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/abilene",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3268,7 +3702,14 @@
       "reportedZipLocationSum": 911,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/amarillo",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3281,7 +3722,14 @@
       "reportedZipLocationSum": 5931,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/borger",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3294,7 +3742,14 @@
       "reportedZipLocationSum": 31,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/burkburnett",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3307,7 +3762,14 @@
       "reportedZipLocationSum": 30,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/canyon",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3334,7 +3796,14 @@
       "reportedZipLocationSum": 11050,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/killeen-copperas-cove",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3348,7 +3817,14 @@
       "reportedZipLocationSum": 4915,
       "qualifyingZipCount": 2,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/denison",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3416,7 +3892,14 @@
       "reportedZipLocationSum": 1434,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/huntsville",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3429,7 +3912,14 @@
       "reportedZipLocationSum": 1,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/iowa-park",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3457,7 +3947,14 @@
       "reportedZipLocationSum": 5372,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/killeen-copperas-cove",
+        "matchType": "regional-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3513,7 +4010,14 @@
       "reportedZipLocationSum": 15914,
       "qualifyingZipCount": 3,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/laredo",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3552,7 +4056,14 @@
       "reportedZipLocationSum": 6,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/littlefield",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3578,7 +4089,14 @@
       "reportedZipLocationSum": 8724,
       "qualifyingZipCount": 3,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/lubbock",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3620,7 +4138,14 @@
       "reportedZipLocationSum": 3170,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/nacogdoches",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3646,7 +4171,14 @@
       "reportedZipLocationSum": 327,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/pampa",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3672,7 +4204,14 @@
       "reportedZipLocationSum": 1,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/plainview",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3688,7 +4227,14 @@
       "reportedZipLocationSum": 4017,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/san-angelo",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3727,7 +4273,14 @@
       "reportedZipLocationSum": 5,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/slaton",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3747,7 +4300,14 @@
       "reportedZipLocationSum": 17304,
       "qualifyingZipCount": 4,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/tyler",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3773,7 +4333,14 @@
       "reportedZipLocationSum": 1741,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/whitehouse",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3793,7 +4360,14 @@
       "reportedZipLocationSum": 11723,
       "qualifyingZipCount": 3,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/wichita-falls",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "TX",
@@ -3806,7 +4380,14 @@
       "reportedZipLocationSum": 68,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/wolfforth",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "VA",
@@ -3819,7 +4400,14 @@
       "reportedZipLocationSum": 3,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/va/chesapeake",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "VA",
@@ -3834,7 +4422,14 @@
       "reportedZipLocationSum": 139,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/va/va-beach",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "WI",
@@ -3847,7 +4442,14 @@
       "reportedZipLocationSum": 148,
       "qualifyingZipCount": 0,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/beloit",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "WI",
@@ -3861,7 +4463,14 @@
       "reportedZipLocationSum": 3492,
       "qualifyingZipCount": 1,
       "retailEligibility": "unverified",
-      "publication": "hold"
+      "publication": "hold",
+      "providerDirectoryEvidence": {
+        "source": "T-Mobile Fiber official availability directory",
+        "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/mount-pleasant",
+        "matchType": "named-market-listing",
+        "reviewed": "2026-12-03",
+        "notProofOfRetailEligibility": true
+      }
     },
     {
       "state": "WI",
@@ -3889,5 +4498,8 @@
       "retailEligibility": "unverified",
       "publication": "hold"
     }
-  ]
+  ],
+  "providerDirectorySource": "https://www.t-mobile.com/home-internet/fiber/availability",
+  "providerDirectoryReviewDate": "2026-12-03",
+  "providerDirectoryReviewScope": "Positive matches from reviewed official directory sections only; absent match is not evidence of unavailable service."
 }
