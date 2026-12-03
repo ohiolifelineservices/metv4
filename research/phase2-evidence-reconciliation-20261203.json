@@ -20,10 +20,18 @@
   "counts": {
     "named-directory-entry": 225,
     "historical-shared-zip-only": 95,
-    "historical-primary-zip-only": 177,
+    "historical-primary-zip-only": 160,
     "explicit-combined-directory-entry": 12,
-    "prior-reviewed-local-source": 4,
-    "no-zip-evidence": 10
+    "municipal-historical-project": 4,
+    "secondary-fcc-derived-context": 5,
+    "official-regional-directory-plus-geography": 5,
+    "no-zip-evidence": 10,
+    "probable-directory-alias": 1,
+    "secondary-competitive-context": 2,
+    "utility-historical-project": 1,
+    "prior-reviewed-local-source": 1,
+    "municipal-network-map": 1,
+    "provider-historical-activation": 1
   },
   "supplemental": [
     {
@@ -981,9 +989,11 @@
       "canonicalPath": "/metronet/ormond-beach",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "municipal-historical-project",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://stories.opengov.com/ormondbeachfl/published/DyH6WV8Uv"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -1007,9 +1017,11 @@
       "canonicalPath": "/city/palm-coast",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "prior-reviewed-local-source",
+      "evidenceStatus": "secondary-fcc-derived-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://usinternetmap.com/florida/palm-coast/"
+      ],
       "priorReviewedSourceUrl": "https://www.palmcoast.gov/Newsroom/Home/Details/metro-net-to-make-palm-coast-certified-gigabit-city",
       "primaryZIPCount": 2,
       "associatedZIPCount": 2,
@@ -1059,9 +1071,11 @@
       "canonicalPath": "/city/port-orange",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-fcc-derived-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://utility-rates.com/florida/port-orange-fl/internet-providers"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 3,
       "associatedZIPCount": 3,
@@ -1346,9 +1360,13 @@
       "canonicalPath": "/city/bettendorf",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "official-regional-directory-plus-geography",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+        "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+        "https://www.weather.gov/dvn/aboutus"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -1529,9 +1547,13 @@
       "canonicalPath": "/city/davenport",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "prior-reviewed-local-source",
+      "evidenceStatus": "official-regional-directory-plus-geography",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+        "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+        "https://www.weather.gov/dvn/aboutus"
+      ],
       "priorReviewedSourceUrl": "https://www.kwqc.com/2022/12/29/fully-wired-quad-cities-embraces-fiber-optic-speeds/",
       "primaryZIPCount": 6,
       "associatedZIPCount": 6,
@@ -1837,9 +1859,11 @@
       "canonicalPath": "/city/johnston",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "municipal-historical-project",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://cityofjohnston.com/m/newsflash/Archive/Item/954?arcId=2796"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -2252,9 +2276,11 @@
       "canonicalPath": "/city/urbandale",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "municipal-historical-project",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.urbandale.org/939/Press-Release---2020"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 2,
       "associatedZIPCount": 2,
@@ -2795,9 +2821,13 @@
       "canonicalPath": "/city/east-moline",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "official-regional-directory-plus-geography",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+        "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+        "https://www.weather.gov/dvn/aboutus"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -3289,9 +3319,13 @@
       "canonicalPath": "/city/moline",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "official-regional-directory-plus-geography",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+        "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+        "https://www.weather.gov/dvn/aboutus"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -3550,9 +3584,13 @@
       "canonicalPath": "/city/rock-island",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "official-regional-directory-plus-geography",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/ia/quad-cities",
+        "https://www.t-mobile.com/home-internet/fiber/city/il/quad-cities",
+        "https://www.weather.gov/dvn/aboutus"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -4381,9 +4419,12 @@
       "canonicalPath": "/city/fishers",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "probable-directory-alias",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.t-mobile.com/home-internet/fiber/city/in/fisher",
+        "https://fishersin.gov/services-resources/resident-resources/homeowners-associations/"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 3,
       "associatedZIPCount": 3,
@@ -6560,9 +6601,11 @@
       "canonicalPath": "/city/east-lansing",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-fcc-derived-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://wherefiber.com/fiber/metronet/east-lansing-mi/"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 3,
       "associatedZIPCount": 3,
@@ -6923,9 +6966,11 @@
       "canonicalPath": "/city/jenison",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-competitive-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://broadbandmap.com/internet-providers/jenison-mi/"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -6976,9 +7021,11 @@
       "canonicalPath": "/city/kentwood-mi",
       "existing": false,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-fcc-derived-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://mytownview.com/michigan/kent/infrastructure/broadband"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 2,
       "associatedZIPCount": 2,
@@ -7602,9 +7649,11 @@
       "canonicalPath": "/city/wyoming",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-fcc-derived-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://mytownview.com/michigan/kent/infrastructure/broadband"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 3,
       "associatedZIPCount": 4,
@@ -10786,9 +10835,11 @@
       "canonicalPath": "/city/hope-mills",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "utility-historical-project",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.faypwc.com/metronet/"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -11845,9 +11896,11 @@
       "canonicalPath": "/city/huber-heights-oh",
       "existing": false,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "prior-reviewed-local-source",
+      "evidenceStatus": "municipal-historical-project",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction"
+      ],
       "priorReviewedSourceUrl": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction",
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -12101,9 +12154,11 @@
       "canonicalPath": "/city/tipp-city",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "secondary-competitive-context",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://broadbandnow.com/Ohio/Tipp-City"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -12180,9 +12235,11 @@
       "canonicalPath": "/city/troy",
       "existing": true,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "municipal-network-map",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://gis.troyohio.gov/arcgis/rest/services/FiberNetwork/MetronetFiberNetwork/MapServer"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
@@ -13119,9 +13176,11 @@
       "canonicalPath": "/city/mission-tx",
       "existing": false,
       "archiveQuality": "INDEX_CANDIDATE",
-      "evidenceStatus": "historical-primary-zip-only",
+      "evidenceStatus": "provider-historical-activation",
       "officialDirectoryUrl": null,
-      "additionalSourceUrls": [],
+      "additionalSourceUrls": [
+        "https://www.vexusfiber.com/press-releases/vexus-offers-fiber-internet-in-mission/"
+      ],
       "priorReviewedSourceUrl": null,
       "primaryZIPCount": 1,
       "associatedZIPCount": 1,
