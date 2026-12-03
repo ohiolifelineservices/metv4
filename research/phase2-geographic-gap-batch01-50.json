@@ -1,0 +1,878 @@
+{
+  "date": "2026-12-03",
+  "baseProvenanceBlob": "a8aa88e351fc1aa8e6fd4ed4fa5a0118486068c9",
+  "method": "Targeted public web searches, direct page reads and provider-table lookups for first 50 gap markets ranked by largest historical primary ZIP record. Sources identified via actual retrieval in this execution. Municipal PDF citations are indexed excerpts only, not full document review. Avoid counting secondary FCC summaries as independent network measurements.",
+  "records": [
+    {
+      "marketKey": "norwalk-ia",
+      "canonicalPath": "/city/norwalk",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50211"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/norwalk-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Retrieved indexed comparison reports Metronet and Quantum Fiber in Norwalk.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "south-daytona-fl",
+      "canonicalPath": "/city/south-daytona",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "32119"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/south-daytona-fl/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Metronet and AT&T fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "linn-tx",
+      "canonicalPath": "/city/linn-tx",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "78542"
+      ],
+      "evidenceType": "ZIP-only",
+      "sourceUrl": "https://www.inmyarea.com/internet/78542/providers",
+      "otherRetrievedSources": [
+        "https://www.ispprovidersinmyarea.com/78542-zipcode-internet-providers.html"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Comparison identifies Metronet in ZIP 78542, labeled Edinburg; separate locality-specific Linn evidence not established.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "iowa-falls-ia",
+      "canonicalPath": "/city/iowa-falls",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50126"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/iowa-falls-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison reports Metronet and Mediacom Xtream fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "university-fl",
+      "canonicalPath": "/city/university-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32817"
+      ],
+      "evidenceType": "geographic-only",
+      "sourceUrl": "https://www.census.gov/quickfacts/fact/table/universitycdporangecountyflorida/POP060210",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/32817/providers",
+        "https://www.census.gov/quickfacts/fact/table/universitycdporangecountyflorida/POP060210"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Census identifies University CDP in Orange County, distinct from similarly named Hillsborough County CDP. ZIP 32817 comparison is not CDP-specific.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "hampton-ia",
+      "canonicalPath": "/city/hampton-ia",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50441"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/hampton-ia/",
+      "otherRetrievedSources": [
+        "https://www.franklincountyiowa.com/utilities"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Metronet and Rockwell Cooperative Telephone fiber; county utility page separately lists Rockwell fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "windsor-heights-ia",
+      "canonicalPath": "/city/windsor-heights-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "50324"
+      ],
+      "evidenceType": "municipal-directory",
+      "sourceUrl": "https://www.windsorheights.org/719/Utilities",
+      "otherRetrievedSources": [
+        "https://classifieds.gannettclassifieds.com/marketplace/advert/city-of-windsor-heights-regular-business-meeting-minutes-monday-september-retail_1478265"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "City utility directory lists Metronet contact. Council minutes separately record municipal internet expense, not residential qualification.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "flint-mi",
+      "canonicalPath": "/city/flint-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48532",
+        "48507"
+      ],
+      "evidenceType": "geographic-conflict",
+      "sourceUrl": "https://mytownview.com/michigan/genesee/charter-township-of-flint/infrastructure/broadband",
+      "otherRetrievedSources": [
+        "https://pickmyinternet.com/michigan/flint/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Flint Township comparison reports Metronet FTTP; Flint city is a separate jurisdiction. A separate city comparison lists Metronet blocks but does not establish residential coverage.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "logansport-in",
+      "canonicalPath": "/city/logansport-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46947"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/logansport-in/",
+      "otherRetrievedSources": [
+        "https://web.logan-casschamber.com/Internet-Service-Providers"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Frontier and Metronet fiber; Logansport/Cass County chamber separately lists Metronet.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "winter-springs-fl",
+      "canonicalPath": "/city/winter-springs-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32708"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.inmyarea.com/internet/florida/winter-springs",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/winter-springs-fl/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet fiber; Broadband Map separately identifies WOW and AT&T fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "crystal-lakes-oh",
+      "canonicalPath": "/city/crystal-lakes-oh",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "45341"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/crystal-lakes-oh/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Metronet fiber and Spectrum cable.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "kent-oh",
+      "canonicalPath": "/city/kent-oh",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "44240"
+      ],
+      "evidenceType": "municipal-construction",
+      "sourceUrl": "https://www.kentohio.gov/media/v3up5ol5/2025-2029-cdbg-consolidated-plan.pdf#page=78",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed municipal consolidated-plan excerpt identifies Metronet and Omni Fiber as companies recently laying fiber in Kent.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "dimondale-mi",
+      "canonicalPath": "/city/dimondale",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "48821"
+      ],
+      "evidenceType": "municipal-directory",
+      "sourceUrl": "https://www.villageofdimondale.org/utilities",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/dimondale-mi/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Village utility page lists Metronet; retrieved older comparison lacked fiber while newer index identifies it. Preserve vintage conflict.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "eyota-mn",
+      "canonicalPath": "/city/eyota",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "55934"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/eyota-mn/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved page identifies Metronet and Hiawatha Broadband Communications fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "new-prague-mn",
+      "canonicalPath": "/city/new-prague-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "56071"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/new-prague-mn/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved page identifies Bevcomm and Metronet fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "mccordsville-in",
+      "canonicalPath": "/city/mccordsville-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46055"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/mccordsville-in/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved fiber table identifies NineStar Connect, Central Indiana Communications, Metronet, AT&T, Xfinity and Spectrum.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "longwood-fl",
+      "canonicalPath": "/city/longwood",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "32750"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/longwood-fl/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved fiber table identifies Quantum Fiber, Metronet, WOW, AT&T and Spectrum.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "saline-mi",
+      "canonicalPath": "/city/saline-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48176"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/saline-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved table identifies Frontier, 123.NET, Metronet, Xfinity and Midwest Energy & Communications; T-Mobile expectation is separate from primary data.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "polk-city-ia",
+      "canonicalPath": "/city/polk-city",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50226"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/polk-city-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved table lists Metronet and Mi-Fiber; introductory comparison also names CenturyLink.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "parkton-nc",
+      "canonicalPath": "/city/parkton",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "28371"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://www.focusbroadband.com/news-article/name/focus-broadband-completes-ncdit-great-grant-project-in-robeson-county",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/parkton-nc/",
+        "https://ispreports.org/internet-service-providers-parkton-nc/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "FOCUS reports completing a project serving over 1,800 addresses near Parkton, Rex and Lumber Bridge combined; secondary listings disagree on Metronet and ZIP evidence is broader.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "empire-mn",
+      "canonicalPath": "/city/empire-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55024"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/empire-mn/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved low-availability table lists Metronet fiber alongside broader Hiawatha Broadband and Frontier competition.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "sheffield-ia",
+      "canonicalPath": "/city/sheffield",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50475"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/sheffield-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Metronet and Rockwell Cooperative Telephone fiber. Direct open failed; excerpt only.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "jewell-junction-ia",
+      "canonicalPath": "/city/jewell-junction-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "50130"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/jewell-junction-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison names Stratford Communications and Metronet fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "marion-in",
+      "canonicalPath": "/city/marion",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "46952",
+        "46953"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/marion-in/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists AT&T and Metronet fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "maitland-fl",
+      "canonicalPath": "/city/maitland",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "32751"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.inmyarea.com/internet/florida/maitland",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/maitland-fl/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet fiber; Broadband Map also identifies AT&T and Quantum Fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "gilbert-ia",
+      "canonicalPath": "/city/gilbert",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "50105"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/gilbert-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Metronet and Quantum Fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "byron-center-mi",
+      "canonicalPath": "/city/byron-center-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49315"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.ctvforme.com/internet-service-providers/byron-center/mi/",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/byron-center-mi/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet Holdings; Broadband Map identifies Surf Internet and AT&T fiber. Treat as secondary lead.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "peru-in",
+      "canonicalPath": "/city/peru-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46970"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/peru-in/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies Surf Internet and Metronet fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "flagler-beach-fl",
+      "canonicalPath": "/city/flagler-beach",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "32136"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://mytownview.com/florida/flagler/flagler-beach/infrastructure/broadband",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/flagler-beach-fl/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed place profile identifies Metronet Holdings FTTP; separate comparison identifies AT&T and Spectrum fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "west-chicago-il",
+      "canonicalPath": "/city/west-chicago-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60185"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/west-chicago-il/",
+      "otherRetrievedSources": [
+        "https://members.stcharleschamber.com/list/member/metronet-west-chicago-9992"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists AT&T and Metronet fiber; chamber separately lists local Metronet business contact.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "royal-oak-mi",
+      "canonicalPath": "/city/royal-oak-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48067"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/royal-oak-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet fiber and names AT&T and 123 as competitors.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "oronoco-mn",
+      "canonicalPath": "/city/oronoco-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55960"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://www.inmyarea.com/internet/minnesota/oronoco",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/oronoco-mn/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet fiber; Broadband Map names Bevcomm as sole fiber provider. Do not reconcile by averaging.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "black-hammock-fl",
+      "canonicalPath": "/city/black-hammock-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32765"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://www.flgov.com/eog/news/press/2023/governor-ron-desantis-announces-first-awards-through-broadband-opportunity-program",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/black-hammock-fl/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "2023 state award describes combined Geneva and Black Hammock fiber project; older retrieved comparison lists AT&T fiber and Spectrum cable, not Metronet.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "silver-springs-shores-fl",
+      "canonicalPath": "/city/silver-springs-shores-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "34472"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/silver-springs-shores-fl/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved comparison names Quantum Fiber and CenturyLink; newer indexed version names Quantum Fiber and Xfinity cable. Metronet not corroborated.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "lindale-tx",
+      "canonicalPath": "/city/lindale-tx",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "75706"
+      ],
+      "evidenceType": "municipal-construction",
+      "sourceUrl": "https://www.lindaletx.gov/AgendaCenter/ViewFile/Minutes/_09162025-698#page=2",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/lindale-tx/",
+        "https://lindalechamber.org/list/member/t-fiber-metronet-5558"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed September 2025 minutes discuss utility easement for Vexus Metronet fiber distribution hub. Residential comparison does not list Metronet; construction is not activation.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "south-beloit-il",
+      "canonicalPath": "/city/south-beloit-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "61080"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/south-beloit-il/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved comparison identifies Spectrum and Metronet fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "somerset-in",
+      "canonicalPath": "/city/somerset-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46940"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://highspeedfinder.com/internet-providers/indiana/somerset",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/somerset-in/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison includes T-Fiber, but Broadband Map names Comteck and Sweetser as the two fiber providers. Direct Broadband Map retrieval failed.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "linden-nc",
+      "canonicalPath": "/city/linden",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "28356"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://www.inmyarea.com/internet/north-carolina/linden",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/linden-nc/",
+        "https://www.allconnect.com/local/nc/linden"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison lists Metronet fiber; retrieved Broadband Map has no Metronet text and Allconnect reports no fast fiber. Geography/vintage requires investigation.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "elgin-il",
+      "canonicalPath": "/city/elgin",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "60124",
+        "60123",
+        "60120"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/elgin-il/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved low-availability table identifies Metronet and Xfinity fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "monticello-in",
+      "canonicalPath": "/city/monticello-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "47960"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/monticello-in/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved table identifies Metronet, Brightspeed and Pulaski White Rural Telephone Cooperative fiber, plus Xfinity cable.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "berkley-mi",
+      "canonicalPath": "/city/berkley-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48072"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/berkley-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison identifies AT&T and Metronet fiber; direct open failed.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "silver-springs-fl",
+      "canonicalPath": "/city/silver-springs-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "34488"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/silver-springs-fl/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved table identifies Wire 3, Quantum Fiber, Metronet and Zito Media fiber; separate CDP from Silver Springs Shores.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "comstock-northwest-mi",
+      "canonicalPath": "/city/comstock-northwest-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49048"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/comstock-northwest-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved comparison identifies Metronet and AT&T fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "ponchatoula-la",
+      "canonicalPath": "/city/ponchatoula-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70454"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/ponchatoula-la/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved fiber table lists Metronet, AT&T, Vexus, Spectrum and REV. Legacy Vexus and Metronet rows must not be added as independent networks without reconciliation.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "long-lake-il",
+      "canonicalPath": "/city/long-lake-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60041"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/long-lake-il/",
+      "otherRetrievedSources": [
+        "https://broadbandtrail.com/internet/illinois/long-lake/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Older retrieved page lists Xfinity cable without fiber; newer indexed page identifies Metronet fiber. Separate Broadband Trail report lists a small footprint; no live conclusion.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "ocoee-fl",
+      "canonicalPath": "/city/ocoee-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "34761"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/ocoee-fl/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved table identifies Summit, Metronet, AT&T, Hotwire, Quantum Fiber and Spectrum fiber.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "galesburg-mi",
+      "canonicalPath": "/city/galesburg",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "49053"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/galesburg-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved comparison identifies Metronet fiber and Xfinity cable.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "waukee-ia",
+      "canonicalPath": "/city/waukee-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "50263"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/waukee-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "page-text",
+      "fact": "Retrieved fiber table lists Quantum Fiber, Metronet, Mediacom Xtream, Mi-Fiber, ICS, Vero and Fidium.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "college-station-tx",
+      "canonicalPath": "/city/college-station-tx",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "77845",
+        "77840"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/college-station-tx/",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/business-internet/college-station-tx/",
+        "https://www.inmyarea.com/internet/texas/college-station"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Retrieved residential page names Frontier and Optimum, no Metronet text; business comparison lists Metronet and other secondary residential sources indicate limited footprint. Business not residential evidence.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "maple-park-il",
+      "canonicalPath": "/city/maple-park-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60151"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandtrail.com/internet/illinois/maple-park/",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/maple-park-il/",
+        "https://ispreports.org/internet-service-providers-maple-park-il/"
+      ],
+      "retrieval": "indexed-excerpt-or-mixed",
+      "fact": "Indexed comparison says no reported fiber in Maple Park; other comparison reports fiber generally; retrieved Broadband Map does not name Metronet. Historical ZIP evidence not sufficient.",
+      "limitation": "No current reseller eligibility or address availability established. Secondary estimates may derive from the same FCC filings as archived data. No promotional claims, prices, percentages or maximum speeds approved; geographic and vintage conflicts remain explicit.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    }
+  ],
+  "integrity": {
+    "batch": 50,
+    "fullPagePrimarySources": 17,
+    "evidenceTypes": {
+      "secondary-network": 34,
+      "ZIP-only": 1,
+      "geographic-only": 1,
+      "municipal-directory": 2,
+      "geographic-conflict": 1,
+      "municipal-construction": 2,
+      "competitor-and-conflict": 2,
+      "conflicting-secondary": 6,
+      "competitor-only": 1
+    },
+    "remainingUnattemptedOf165": 115,
+    "marketsWithNetworkListingOrMunicipalEvidence": 38,
+    "phase2Complete": false
+  }
+}
