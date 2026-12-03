@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-03",
+  "baseline": "d6da037abdb40f89ed69747ab0fe25a253a67532",
+  "previous": "3053be34e3ac1e6e637c2704d97abe1dd9822525",
+  "previousCI": "47197220732",
+  "scope": "Targeted editorial additions only; not a rendered word-count comparison or new source verification.",
+  "before": {
+    "publicHighlights": 214,
+    "originalMarketsWithoutZipOrCustomHighlight": 15,
+    "marketsWithSavedNotesWithoutPublicHighlight": 215
+  },
+  "added": [
+    {
+      "slug": "jewell",
+      "text": "A Jewell, Iowa broadband comparison identifies Metronet among reported networks. Local listings may also use the name Jewell Junction; use the full service address instead of treating similarly named listings as separate coverage areas.",
+      "url": "https://broadbandnow.com/Iowa/Jewell"
+    },
+    {
+      "slug": "bristol",
+      "text": "An internet comparison for postal ZIP 60512 reports Metronet fiber. This describes the postal area, not a municipal coverage estimate for Bristol; homes near Yorkville and Plano should be checked separately.",
+      "url": "https://www.inmyarea.com/internet/60512/providers"
+    },
+    {
+      "slug": "new-whiteland",
+      "text": "An October 2, 2014 Metronet announcement named New Whiteland among 19 Indiana markets where residential gigabit fiber had launched. New Whiteland and Whiteland are separately named communities; check the precise installation address for today's plans.",
+      "url": "https://news.cision.com/metronet-inc-/r/metronet-launches-1-gigabit-internet-service-in-19-cities-and-rural-communities-across-indiana%2Cc9653371"
+    },
+    {
+      "slug": "climax",
+      "text": "A local FCC-derived broadband table identifies Metronet Holdings as a fiber-to-the-premises reporting entity in Climax. Confirm the current retail provider and plan for the home rather than assuming the historical reporting name establishes installation eligibility.",
+      "url": "https://mytownview.com/michigan/kalamazoo/climax/infrastructure/broadband"
+    },
+    {
+      "slug": "grand-ledge",
+      "text": "A Grand Ledge broadband comparison identifies Frontier and Metronet fiber among reported options. Compare residential offers at your address, especially if moving between Grand Ledge and surrounding communities.",
+      "url": "https://broadbandmap.com/internet-providers/grand-ledge-mi/"
+    },
+    {
+      "slug": "oakland",
+      "text": "The archived Minnesota state directory identifies Oakland in Freeborn County with postal ZIP 56007. This geographic reference distinguishes the locality from other places named Oakland; it does not identify which broadband network serves the property.",
+      "url": "https://mn.gov/dhs/people-we-serve/people-with-disabilities/services/home-community/programs-and-services/city-county.jsp"
+    },
+    {
+      "slug": "midway-park",
+      "text": "A Midway Park provider comparison identifies reported Metronet service. For military or managed housing, confirm the property's internet arrangements and whether an independent residential connection can be installed before selecting a plan.",
+      "url": "https://www.inmyarea.com/internet/north-carolina/midway-park"
+    },
+    {
+      "slug": "raeford",
+      "text": "Metronet's July 17, 2024 Wilmington expansion announcement included Raeford among its previously served North Carolina markets. This is historical network presence; current installation and promotion eligibility depend on the address.",
+      "url": "https://newswire.telecomramblings.com/2024/07/construction-begins-in-wilmington-on-metronets-30m-fiber-optic-network/"
+    },
+    {
+      "slug": "elkhorn",
+      "text": "An Elkhorn, Nebraska provider comparison identifies Metronet and Quantum Fiber alongside Cox cable. Confirm the connection type and offer at the specific property rather than applying estimates for the wider Omaha area.",
+      "url": "https://www.inmyarea.com/internet/nebraska/elkhorn"
+    },
+    {
+      "slug": "beavercreek-township",
+      "text": "Beavercreek Township community-development guidance discusses expanding fiber utility work and identifies MetroNet among utility contacts. Township and city service areas are distinct; construction activity is not an installation confirmation.",
+      "url": "https://www.beavercreekfire.org/153/Community-Development-and-Risk"
+    },
+    {
+      "slug": "medway",
+      "text": "A Medway, Ohio internet comparison identifies reported Metronet fiber. The archived research does not contain a matched ZIP observation for Medway; use the full address rather than transferring results from nearby Crystal Lakes or Park Layne.",
+      "url": "https://www.inmyarea.com/internet/ohio/medway"
+    }
+  ],
+  "after": {
+    "publicHighlights": 225,
+    "remainingOriginalMarketsWithoutZipOrCustomHighlight": [
+      {
+        "slug": "la-fontaine",
+        "directoryURL": "https://www.t-mobile.com/home-internet/fiber/city/in/la-fontaine"
+      },
+      {
+        "slug": "paint-lick",
+        "directoryURL": "https://www.t-mobile.com/home-internet/fiber/city/ky/paint-lick"
+      },
+      {
+        "slug": "excelsior",
+        "directoryURL": "https://www.t-mobile.com/home-internet/fiber/city/mn/excelsior"
+      },
+      {
+        "slug": "saint-paul",
+        "directoryURL": "https://www.t-mobile.com/home-internet/fiber/city/mn/minneapolis-st-paul"
+      }
+    ],
+    "marketsWithSavedNotesWithoutPublicHighlight": 204
+  },
+  "preservation": "No original page, shopping component, metadata, routing, or existing highlight changed."
+}
