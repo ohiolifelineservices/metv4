@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-03",
+  "baseProvenanceBlob": "a8aa88e351fc1aa8e6fd4ed4fa5a0118486068c9",
+  "priorBatchBlob": "8a78a5c2bb763ff817e0ac177cb54eff50cf4573",
+  "method": "Final 15 initial geographic-gap searches, selected by exclusion of 150 already attempted markets. Actual web excerpts and four primary HTML page-body reads; no PDF evidence used. Research completion means every gap was attempted, not that eligibility is verified.",
+  "records": [
+    {
+      "marketKey": "streamwood-il",
+      "canonicalPath": "/city/streamwood-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60107"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/streamwood-il/",
+      "otherRetrievedSources": [
+        "https://www.reviews.org/internet-near-me/il/streamwood/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived table names AT&T, Ezee and Metronet fiber; Reviews.org reports substantially larger T-Mobile Fiber reach. Reconcile dates, geography and provider identity.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "taopi-mn",
+      "canonicalPath": "/city/taopi-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55977"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://mytownview.com/minnesota/mower/taopi/infrastructure/broadband",
+      "otherRetrievedSources": [
+        "https://highspeedfinder.com/internet-providers/minnesota/taopi"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived table names Metronet Holdings FTTP; another comparison names T-Fiber, GigFire and Arvig.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "three-rivers-mi",
+      "canonicalPath": "/city/three-rivers-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49093"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/three-rivers-mi/",
+      "otherRetrievedSources": [
+        "https://highspeedfinder.com/internet-providers/michigan/three-rivers"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies Frontier, Surf and Metronet fiber; another comparison lists Frontier, Midwest Energy & Communications and Surf but omits T-Fiber.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "toledo-oh",
+      "canonicalPath": "/metronet/toledo",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "43604",
+        "43605"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://www.att.com/local/fiber/ohio/toledo",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/toledo-oh/",
+        "https://usinternetmap.com/ohio/toledo/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.att.com/local/fiber/ohio/toledo"
+      ],
+      "fact": "AT&T confirms fiber in parts of Toledo; secondary sources name Buckeye and small T-Mobile Fiber footprint, while another June 2026 summary reports zero rounded Metronet residential share. Preserve existing page, withhold unsupported Metronet claims.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "university-park-nm",
+      "canonicalPath": "/city/university-park-nm",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "88003"
+      ],
+      "evidenceType": "business-only-warning",
+      "sourceUrl": "https://localfactbook.com/states/new-mexico/places/university-park",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived summary reports zero residential Metronet share and nonzero business share. Do not use business records to imply residential or campus housing eligibility.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "vicksburg-mi",
+      "canonicalPath": "/city/vicksburg-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49097"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/vicksburg-mi/",
+      "otherRetrievedSources": [
+        "https://mytownview.com/michigan/kalamazoo/vicksburg/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing identifies Surf, Midwest Energy & Communications and Metronet; another FCC-derived table shows materially smaller Metronet reach.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "wade-nc",
+      "canonicalPath": "/city/wade-nc",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "28395"
+      ],
+      "evidenceType": "historical-network",
+      "sourceUrl": "https://fcedc.com/metronet-and-fayetteville-n-c-announce-partnership-to-build-100-fiber-optic-network/",
+      "otherRetrievedSources": [
+        "https://bestneighborhood.org/fiber-tv-and-internet-wade-nc/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Indexed January 12, 2021 development corporation announcement explicitly includes Wade in planned regional network; original body blocked by challenge page. Secondary comparison reports limited Metronet fiber; plan is not proof of completion.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "waterloo-ne",
+      "canonicalPath": "/city/waterloo-ne",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "68069"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandnow.com/Nebraska/Waterloo",
+      "otherRetrievedSources": [
+        "https://mytownview.com/nebraska/douglas/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison identifies Quantum Fiber; county table names Cox as leading speed reporter in Waterloo. Do not confuse with Waterloo Iowa.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "waverly-mn",
+      "canonicalPath": "/city/waverly-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55390"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://nuvera.net/waverly-fiber-expansion-2026/",
+      "otherRetrievedSources": [
+        "https://broadbandtrail.com/internet/minnesota/waverly/",
+        "https://broadbandnow.com/Minnesota/Waverly"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://nuvera.net/waverly-fiber-expansion-2026/"
+      ],
+      "fact": "May 20, 2026 Nuvera announcement plans construction east of Carrigan Lake and south of Highway 12 near Emerson Avenue SW. Secondary sources disagree on Metronet and fiber availability; planned construction is not completion.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "wayne-il",
+      "canonicalPath": "/city/wayne-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60184"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/wayne-il/",
+      "otherRetrievedSources": [
+        "https://localfactbook.com/states/illinois/places/wayne"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "December 2025 FCC-derived listing names AT&T and Metronet fiber; newer secondary table reports zero residential Metronet share and nonzero business share. Resolve vintage and residential classification.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "westlake-la",
+      "canonicalPath": "/city/westlake-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70669"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://www.att.com/local/fiber/louisiana/westlake",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/westlake-la/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.att.com/local/fiber/louisiana/westlake"
+      ],
+      "fact": "AT&T states fiber is available in parts of Westlake; FCC-derived comparison also identifies Fastwyre. No Metronet residential claim established.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "williamson-az",
+      "canonicalPath": "/city/williamson-az",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "86305"
+      ],
+      "evidenceType": "geographic-conflict",
+      "sourceUrl": "https://milehighnetworks.net/internet-williamson-valley-az/",
+      "otherRetrievedSources": [
+        "https://utilityfinder.com/utilities/williamson-az/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://milehighnetworks.net/internet-williamson-valley-az/"
+      ],
+      "fact": "Mile High Networks markets line-of-sight wireless in Williamson Valley, not wired FTTH. Secondary utility comparison lists Metronet in Williamson; reconcile Williamson CDP, valley corridor and ZIP geography.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "williamston-mi",
+      "canonicalPath": "/city/williamston-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48895"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/williamston-mi/",
+      "otherRetrievedSources": [
+        "https://utilitiesformyhome.com/utilities/michigan/williamston/",
+        "https://mytownview.com/michigan/ingham/williamstown-township/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies Surf and Frontier; secondary utility comparison also lists Metronet, while township data is a separate geography. No current city-level Metronet claim approved.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "winona-lake-in",
+      "canonicalPath": "/city/winona-lake-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46590"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/winona-lake-in/",
+      "otherRetrievedSources": [
+        "https://localfactbook.com/states/indiana/places/winona-lake"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names Kosciusko Connect and Metronet fiber; another FCC-derived summary reports zero residential Metronet and nonzero business share. Reconcile before residential marketing.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "wrightsville-beach-nc",
+      "canonicalPath": "/city/wrightsville-beach-nc",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "28480"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/wrightsville-beach-nc/",
+      "otherRetrievedSources": [
+        "https://mytownview.com/north-carolina/new-hanover/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing names Spectrum and AT&T fiber. County comparison distinguishes Wrightsville Beach from Wilmington, where Metronet is named. Do not transfer coverage across municipalities.",
+      "limitation": "Research only; indexed excerpts are not full-page reviews. No current reseller eligibility, address availability, coverage share, prices, or speed approved. Original market inventory retained.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    }
+  ],
+  "integrity": {
+    "batch": 15,
+    "cumulativeGapMarketsAttempted": 165,
+    "remainingUnattemptedOf165": 0,
+    "evidenceTypes": {
+      "conflicting-secondary": 5,
+      "secondary-network": 1,
+      "competitor-and-conflict": 3,
+      "business-only-warning": 1,
+      "historical-network": 1,
+      "competitor-only": 3,
+      "geographic-conflict": 1
+    },
+    "marketsWithFullPagePrimarySources": 4,
+    "duplicateMarketsWithinBatch": 0,
+    "overlapWithPreviousBatches": 0,
+    "initialGapResearchComplete": true,
+    "phase2Complete": false
+  }
+}
