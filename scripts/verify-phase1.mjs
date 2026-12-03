@@ -26,6 +26,13 @@ assert.deepEqual(marketMap(data,map),expected);
 assert.equal(new Set(Object.values(expected)).size,234);
 assert.equal(Object.values(expected).filter(p=>p.startsWith("/metronet/")).length,42);
 assert.equal(data.getAllStateSlugs().length,14);
+const preview = load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
+assert.equal(preview.getAllCitySlugs().length,523);
+assert.equal(preview.getAllStateSlugs().length,22);
+assert.deepEqual(new Set(preview.getIndexableCitySlugs()),new Set(data.getAllCitySlugs()));
+assert.deepEqual(new Set(preview.getIndexableStateSlugs()),new Set(data.getAllStateSlugs()));
+for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(preview.cityToSlug(city,state),old.cityToSlug(city,state));
+for(const r of inventory.records) assert.equal(preview.cityToSlug(r.city,r.stateName),r.slug);
 const expanded = load(current("lib/city-data.ts").replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'),cityImports);
 assert.equal(expanded.getAllCitySlugs().length,237);
 for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(expanded.cityToSlug(city,state),old.cityToSlug(city,state));
@@ -51,13 +58,15 @@ assert.equal(data.getStateForSlug("lexington-ky"),undefined);
 for(const slug of aliases) assert.ok(data.getStateForSlug(map.resolveCollisionSlug(slug)));
 const origPage=original("app/city/[slug]/page.tsx"), page=current("app/city/[slug]/page.tsx");
 const render=(s)=>s.slice(s.indexOf("  const abbr",s.indexOf("export default")));
-assert.equal(render(page),render(origPage),"commercial rendering changed");
+assert.equal(render(page).replace("      <MarketResearchSection slug={slug} />\n\n",""),render(origPage),"commercial rendering changed outside the isolated research insertion");
 assert.deepEqual(Array.from(map.METRONET_CANONICAL_SLUGS),Array.from(origMap.METRONET_CANONICAL_SLUGS));
 assert.equal(JSON.stringify(map.COLLISION_REDIRECTS),JSON.stringify(origMap.COLLISION_REDIRECTS));
 for(const slug of ["constructor","toString","__proto__","hasOwnProperty"]) {assert.equal(map.resolveCollisionSlug(slug),slug);assert.equal(data.getStateForSlug(slug),undefined);assert.equal(map.getCanonicalCityPath(slug),"/city/"+slug);}
-assert.equal(current("app/sitemap.ts"),original("app/sitemap.ts"));
+assert.equal(current("app/sitemap.ts").replaceAll("getIndexableCitySlugs","getAllCitySlugs").replaceAll("getIndexableStateSlugs","getAllStateSlugs"),original("app/sitemap.ts"));
 const sitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":data,"@/lib/canonical-map":map}).default();
 assert.equal(sitemap.length,259);
+const previewSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":preview,"@/lib/canonical-map":map}).default();
+assert.deepEqual(JSON.stringify(previewSitemap),JSON.stringify(sitemap));
 assert.equal(new Set(sitemap.map(x=>x.url)).size,259);
 const paths=sitemap.map(x=>new URL(x.url).pathname);
 for(const target of Object.values(expected)) assert.ok(paths.includes(target),target);
@@ -72,6 +81,8 @@ if(process.argv.includes("--http")){
     else {
       const html=await res.text();
       assert.ok(html.includes('rel="canonical"') && html.includes('https://metroconet.com'+r.target),r.path+" canonical");
+      assert.ok(!html.includes('data-testid="city-research-section"'),r.path+" preview content leaked");
+      assert.ok(!html.includes('data-testid="expansion-qa-notice"'),r.path+" preview notice leaked");
       assert.ok(html.includes('data-testid="city-hero"') && html.includes('data-testid="city-plans-section"'),r.path+" conversion sections");
       assert.ok(html.indexOf('data-testid="city-hero"')<html.indexOf('data-testid="city-plans-section"'),r.path+" hierarchy");
     }
