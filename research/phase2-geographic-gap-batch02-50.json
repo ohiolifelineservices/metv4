@@ -1,0 +1,948 @@
+{
+  "date": "2026-12-03",
+  "baseProvenanceBlob": "a8aa88e351fc1aa8e6fd4ed4fa5a0118486068c9",
+  "priorBatchBlob": "8f69375e0f94cfb2f5caa9dc89c30fe0a4102798",
+  "method": "Next 50 not-matched markets without documented facts, ranked by historical largest primary ZIP observation, then market key. Actual public search excerpts and selected primary page-body reads. Evidence remains narrowly scoped and not editorially approved.",
+  "records": [
+    {
+      "marketKey": "centerville-oh",
+      "canonicalPath": "/city/centerville-oh",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "45459",
+        "45458"
+      ],
+      "evidenceType": "municipal-directory",
+      "sourceUrl": "https://www.centervilleohio.gov/268/Utilities",
+      "otherRetrievedSources": [],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.centervilleohio.gov/268/Utilities"
+      ],
+      "fact": "City utility directory lists Metronet under fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "scotts-mi",
+      "canonicalPath": "/city/scotts",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "49088"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.inmyarea.com/internet/49088/providers",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "ZIP 49088 comparison lists Metronet fiber; postal geography is not village geography.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "niles-mi",
+      "canonicalPath": "/city/niles-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49120"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://surfinternet.com/michigan/berrien/niles/",
+      "otherRetrievedSources": [
+        "https://www.berriencountymi.gov/1912/BEAD-Grant-Funding"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://surfinternet.com/michigan/berrien/niles/"
+      ],
+      "fact": "Surf maintains a Niles fiber page; Berrien County also identifies a Niles Surf grant support letter.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "on-top-of-the-world-fl",
+      "canonicalPath": "/city/on-top-of-the-world-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "34481"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://ontopoftheworldinfo.com/facilities/",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/on-top-of-the-world-fl/",
+        "https://localfactbook.com/states/florida/places/on-top-of-the-world"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://ontopoftheworldinfo.com/facilities/"
+      ],
+      "fact": "Community directory identifies Bridgenet as an internet and telephone provider. Secondary sources disagree on residential Metronet presence.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "dodge-center-mn",
+      "canonicalPath": "/city/dodge-center-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55927"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/dodge-center-mn/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "June 2026 FCC-derived listing identifies KMTelecom and Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "brownstown-in",
+      "canonicalPath": "/city/brownstown-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "47220"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/brownstown-in/",
+      "otherRetrievedSources": [
+        "https://jcidc.com/utilities/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [
+        "https://jcidc.com/utilities/"
+      ],
+      "fact": "FCC-derived listing identifies Metronet and Jackson County REMC; local development corporation independently lists REMC fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "caledonia-mi",
+      "canonicalPath": "/city/caledonia-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49316"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandnow.com/Michigan/Caledonia",
+      "otherRetrievedSources": [
+        "https://mytownview.com/michigan/kent/charter-township-of-caledonia/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison lists Metronet and 123NET; township and village coverage must not be conflated.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "kempner-tx",
+      "canonicalPath": "/city/kempner-tx",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "76539"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://highspeedfinder.com/internet-providers/texas/kempner",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison identifies T-Fiber, BEC Communications and Spectrum as local network options; no address-level confirmation.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "new-smyrna-beach-fl",
+      "canonicalPath": "/city/new-smyrna-beach-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32168"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://wire3.com/new-smyrna-beach-fl/",
+      "otherRetrievedSources": [
+        "https://www.observerlocalnews.com/news/2025/oct/29/wire-3-completes-construction-in-volusia-county/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://wire3.com/new-smyrna-beach-fl/"
+      ],
+      "fact": "Wire 3 describes its fiber build in New Smyrna Beach and surrounding area; October 2025 reporting identifies completion of initial Volusia service areas.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "north-sioux-city-sd",
+      "canonicalPath": "/city/north-sioux-city-sd",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "57049"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/north-sioux-city-sd/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "December 2025 FCC-derived listing identifies Metronet and ImOn; nearby Dakota Dunes and South Sioux City must be distinguished.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "oak-park-mi",
+      "canonicalPath": "/city/oak-park-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48237"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://www.att.com/local/fiber/michigan/oak-park",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/oak-park-mi/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.att.com/local/fiber/michigan/oak-park"
+      ],
+      "fact": "AT&T markets fiber in Oak Park subject to availability; secondary listing identifies AT&T and 123.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "cicero-in",
+      "canonicalPath": "/city/cicero-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46034"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/cicero-in/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies Metronet, BerryComm and Frontier fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "swartz-creek-mi",
+      "canonicalPath": "/city/swartz-creek-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48473"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/swartz-creek-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Provider table reports Metronet fiber alongside Frontier; summary emphasizes Frontier.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "woodridge-il",
+      "canonicalPath": "/city/woodridge-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60517"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/woodridge-il/",
+      "otherRetrievedSources": [
+        "https://civiciq.com/public-contract/woodridge-village-pt-il-ezee-fiber-texas-llc-license-2026-12-01"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies AT&T and Metronet fiber; a December 2026 secondary municipal agenda report describes proposed Ezee right-of-way licensing, not approval.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "schoolcraft-mi",
+      "canonicalPath": "/city/schoolcraft-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49087"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/schoolcraft-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies Metronet and Mercury Fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "morristown-mn",
+      "canonicalPath": "/city/morristown-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55052"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/morristown-mn/",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/minnesota/morristown"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "June 2026 listing names Bevcomm as fiber provider, while another comparison lists Metronet; no current Metronet claim approved.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "conover-nc",
+      "canonicalPath": "/city/conover-nc",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "28613"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/conover-nc/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Provider table reports Metronet; comparison identifies Spectrum and AT&T fiber competition.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "lake-villa-il",
+      "canonicalPath": "/city/lake-villa-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60046"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/lake-villa-il/",
+      "otherRetrievedSources": [
+        "https://highspeedfinder.com/internet-providers/illinois/lake-villa"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "One FCC-derived source names AT&T and Metronet fiber, while another comparison says fiber has not reached Lake Villa; reconcile data geography and vintage.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "mattawan-mi",
+      "canonicalPath": "/city/mattawan",
+      "existingMarket": true,
+      "associatedZIPs": [
+        "49071"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/mattawan-mi/",
+      "otherRetrievedSources": [
+        "https://www.teammidwest.com/news/internet/mec-to-bring-fiber-internet-to-roughly-7000-addresses-in-rural-southern-michigan"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing reports Metronet, Midwest Energy & Communications and Frontier fiber; MEC separately announced planned rural builds near Mattawan in 2025.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "abita-springs-la",
+      "canonicalPath": "/city/abita-springs-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70420"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://www.att.com/local/fiber/louisiana/abita-springs",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/abita-springs-la/",
+        "https://ispreports.org/internet-service-providers-abita-springs-la/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.att.com/local/fiber/louisiana/abita-springs"
+      ],
+      "fact": "AT&T explicitly markets fiber in parts of Abita Springs. A secondary source names AT&T and Vexus, another references Metronet; do not assume brand or network equivalence.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "alafaya-fl",
+      "canonicalPath": "/city/alafaya-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32825"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://www.att.com/local/fiber/florida/alafaya",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/alafaya-fl/",
+        "https://bestneighborhood.org/tv-and-internet-alafaya-fl/?filter=fiber"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.att.com/local/fiber/florida/alafaya"
+      ],
+      "fact": "AT&T has an Alafaya fiber page. Secondary listings identify AT&T and Spectrum and separately a small Metronet footprint; exact area unresolved.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "amite-city-la",
+      "canonicalPath": "/city/amite-city-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70422"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.louisianafiber.com/communities/amite-city-la",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/amite-city-la/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Local comparison names Metronet Holdings and AT&T; another identifies Vexus and Metronet, requiring brand and vintage reconciliation.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "anderson-creek-nc",
+      "canonicalPath": "/city/anderson-creek-nc",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "28390"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/anderson-creek-nc/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Secondary listing identifies Brightspeed fiber and Spectrum cable; no Metronet city evidence established.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "augusta-mi",
+      "canonicalPath": "/city/augusta-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49012"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/augusta-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "December 2025 FCC-derived listing names Metronet fiber and Xfinity cable.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "battle-ground-in",
+      "canonicalPath": "/city/battle-ground-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "47920"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/battle-ground-in/",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/indiana/battle-ground"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "One listing names Tipmont REMC fiber and Xfinity cable; another reports limited Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "birmingham-mi",
+      "canonicalPath": "/city/birmingham-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48009"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/birmingham-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names AT&T and Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "black-forest-co",
+      "canonicalPath": "/city/black-forest-co",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "80908"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/black-forest-co/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing names Conexon Connect and Force fiber; no local Metronet claim established.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "bondurant-ia",
+      "canonicalPath": "/city/bondurant-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "50035"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/bondurant-ia/",
+      "otherRetrievedSources": [
+        "https://www.cityofbondurant.com/1472/Setup-Other-Utilities"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [
+        "https://www.cityofbondurant.com/1472/Setup-Other-Utilities"
+      ],
+      "fact": "Listing includes Metronet, Mi-Fiber and Quantum Fiber; city utility page independently describes Mi-Fiber's fiber network.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "bristol-il",
+      "canonicalPath": "/city/bristol",
+      "existingMarket": true,
+      "associatedZIPs": [],
+      "evidenceType": "ZIP-only",
+      "sourceUrl": "https://www.inmyarea.com/internet/60512/providers",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Postal-area comparison reports Metronet fiber for 60512. Archived market has no associated ZIP; do not silently assign the postal area or infer municipal boundaries.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "brownfields-la",
+      "canonicalPath": "/city/brownfields-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70811"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/brownfields-la/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "June 2026 listing identifies AT&T fiber and Cox cable.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "burr-ridge-il",
+      "canonicalPath": "/city/burr-ridge-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60527"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/burr-ridge-il/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "December 2025 FCC-derived listing identifies AT&T fiber and Xfinity cable, not a confirmed Metronet footprint.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "carlyss-la",
+      "canonicalPath": "/city/carlyss-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70665"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/carlyss-la/",
+      "otherRetrievedSources": [
+        "https://fastwyre.com/availability/la/carlyss/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [
+        "https://fastwyre.com/availability/la/carlyss/"
+      ],
+      "fact": "Listing names Fastwyre and Metronet fiber. Fastwyre's Carlyss page announces sale of Louisiana operations to Swyft Fiber; current brand requires care.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "climax-mi",
+      "canonicalPath": "/city/climax",
+      "existingMarket": true,
+      "associatedZIPs": [],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://mytownview.com/michigan/kalamazoo/climax/infrastructure/broadband",
+      "otherRetrievedSources": [
+        "https://www.michigan.gov/mpsc/regulatory/telecommunications/providers/ilec-clec-list"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [
+        "https://www.michigan.gov/mpsc/regulatory/telecommunications/providers/ilec-clec-list"
+      ],
+      "fact": "Local FCC-derived table lists Metronet Holdings FTTP. Michigan regulator lists Climax Telephone LLC trading as CTS Telecom and MetroNet, which is not proof of address eligibility.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "dewitt-mi",
+      "canonicalPath": "/city/dewitt-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "48820"
+      ],
+      "evidenceType": "competitor-and-conflict",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/dewitt-mi/",
+      "otherRetrievedSources": [
+        "https://mytownview.com/michigan/clinton/dewitt-charter-township/infrastructure/broadband"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "City listing names Frontier and Westphalia; township listing reports Metronet. Different geographies require separate treatment.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "downs-il",
+      "canonicalPath": "/city/downs-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "61736"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/downs-il/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names Pavlov Media and Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "edwardsburg-mi",
+      "canonicalPath": "/city/edwardsburg-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49112"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/edwardsburg-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing identifies Midwest Energy & Communications fiber and Xfinity cable.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "eldridge-ia",
+      "canonicalPath": "/city/eldridge-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "52748"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/eldridge-ia/",
+      "otherRetrievedSources": [
+        "https://localfactbook.com/states/iowa/places/eldridge"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Secondary table reports Metronet fiber, while another FCC-derived source reports zero residential share; no coverage share approved.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "elkhart-ia",
+      "canonicalPath": "/city/elkhart-ia",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "50073"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/elkhart-ia/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "December 2025 listing identifies Huxley Communications Cooperative and Kinetic fiber. Distinct from Elkhart, Indiana.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "elkhart-in",
+      "canonicalPath": "/city/elkhart-in",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "46514",
+        "46516"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://findbetterinternet.com/indiana/elkhart/",
+      "otherRetrievedSources": [
+        "https://broadbandmap.com/internet-providers/elkhart-in/"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived comparison lists Metronet Holdings fiber; another identifies Frontier and Surf Internet competitors.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "elkhorn-ne",
+      "canonicalPath": "/city/elkhorn",
+      "existingMarket": true,
+      "associatedZIPs": [],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://www.inmyarea.com/internet/nebraska/elkhorn",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison reports Metronet and Quantum Fiber, with Cox cable. No archived associated ZIP; Elkhorn market boundaries require reconciliation.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "fern-park-fl",
+      "canonicalPath": "/city/fern-park-fl",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "32730"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/fern-park-fl/",
+      "otherRetrievedSources": [
+        "https://localfactbook.com/states/florida/places/fern-park"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison lists Metronet, Quantum Fiber and WOW; another FCC-derived source reports zero residential Metronet share.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "geneseo-il",
+      "canonicalPath": "/city/geneseo-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "61254"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/geneseo-il/",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/illinois/geneseo"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names Geneseo Telephone and Mediacom fiber; another comparison reports limited Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "grand-ledge-mi",
+      "canonicalPath": "/city/grand-ledge",
+      "existingMarket": true,
+      "associatedZIPs": [],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/grand-ledge-mi/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names Metronet and Frontier fiber; no associated ZIP in archived market, so preserve geographic gap.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "grand-meadow-mn",
+      "canonicalPath": "/city/grand-meadow-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55936"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/grand-meadow-mn/",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/minnesota/grand-meadow"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "June 2026 listing identifies GigFire and ARVIG; another comparison reports limited Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "grape-creek-tx",
+      "canonicalPath": "/city/grape-creek-tx",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "76901"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/grape-creek-tx/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing names Frontier fiber and Optimum cable.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "green-isle-mn",
+      "canonicalPath": "/city/green-isle-mn",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "55338"
+      ],
+      "evidenceType": "competitor-only",
+      "sourceUrl": "https://broadbandnow.com/Minnesota/Green-Isle",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Comparison identifies RS Fiber as local fiber option; no current Metronet presence established.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "gretna-ne",
+      "canonicalPath": "/city/gretna-ne",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "68136"
+      ],
+      "evidenceType": "municipal-directory",
+      "sourceUrl": "https://www.gretnane.org/141/New-Residents-Guide",
+      "otherRetrievedSources": [
+        "https://www.allocommunications.com/locations/gretna/"
+      ],
+      "retrieval": "page-body",
+      "fullPagePrimarySources": [
+        "https://www.gretnane.org/141/New-Residents-Guide"
+      ],
+      "fact": "City resident guide identifies ALLO Fiber and Cox; city guide lists municipal mailing ZIP 68028, not the archived 68136, which requires geographic reconciliation.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "hanover-park-il",
+      "canonicalPath": "/city/hanover-park-il",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "60133"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/hanover-park-il/",
+      "otherRetrievedSources": [],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "FCC-derived listing names AT&T and Metronet fiber.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "hickory-corners-mi",
+      "canonicalPath": "/city/hickory-corners-mi",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "49060"
+      ],
+      "evidenceType": "conflicting-secondary",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/hickory-corners-mi/",
+      "otherRetrievedSources": [
+        "https://www.inmyarea.com/internet/michigan/hickory-corners"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "One listing names TDS fiber and Xfinity cable; another reports very limited Metronet presence.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    },
+    {
+      "marketKey": "independence-la",
+      "canonicalPath": "/city/independence-la",
+      "existingMarket": false,
+      "associatedZIPs": [
+        "70443"
+      ],
+      "evidenceType": "secondary-network",
+      "sourceUrl": "https://broadbandmap.com/internet-providers/independence-la/",
+      "otherRetrievedSources": [
+        "https://www.louisianafiber.com/communities/independence-la"
+      ],
+      "retrieval": "indexed-excerpt",
+      "fullPagePrimarySources": [],
+      "fact": "Listing names Metronet and Vexus fiber; local FCC-derived comparison also names Metronet Holdings.",
+      "limitation": "Research evidence only. Secondary coverage summaries may derive from the same FCC filings; directory listings and historical construction do not confirm current reseller or address eligibility. No prices, maximum speeds, coverage percentages or promotional claims approved.",
+      "publicationApproved": false,
+      "retainOriginal": true
+    }
+  ],
+  "integrity": {
+    "batch": 50,
+    "cumulativeGapMarketsAttempted": 100,
+    "remainingUnattemptedOf165": 65,
+    "evidenceTypes": {
+      "municipal-directory": 2,
+      "secondary-network": 24,
+      "competitor-only": 11,
+      "competitor-and-conflict": 4,
+      "conflicting-secondary": 8,
+      "ZIP-only": 1
+    },
+    "marketsWithFullPagePrimarySources": 12,
+    "duplicateMarketsWithinBatch": 0,
+    "overlapWithPreviousBatch": 0,
+    "phase2Complete": false
+  }
+}
