@@ -1,0 +1,62 @@
+{
+  "scope": "Editorial incorporation of saved local research; no new independent source retrieval or claim of live serviceability.",
+  "originalHighlights": 225,
+  "addedHighlights": 197,
+  "totalHighlights": 422,
+  "remainingResearchMarkets": [
+    {
+      "slug": "glendale-az",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 2
+    },
+    {
+      "slug": "mason-city",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 1
+    },
+    {
+      "slug": "bloomington",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 3
+    },
+    {
+      "slug": "berea",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 1
+    },
+    {
+      "slug": "richmond",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 1
+    },
+    {
+      "slug": "grand-rapids",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 1
+    },
+    {
+      "slug": "onalaska",
+      "reason": "Saved note is peripheral, outage-related, institutional, or not sufficiently useful for new residential service; retain in archive.",
+      "sourceCount": 1
+    }
+  ],
+  "metadataUnchanged": true,
+  "commercialIntent": "Existing hero, plan cards, promotions and order form are unchanged; an extra plan and promotion link pair follows local research.",
+  "sitemap": {
+    "canonical": "https://metroconet.com/sitemap.xml",
+    "robots": "https://metroconet.com/robots.txt",
+    "fullRelease": {
+      "city": 523,
+      "state": 22,
+      "static": 11,
+      "total": 556,
+      "env": {
+        "NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE": "1",
+        "NEXT_PUBLIC_METROCONET_GUIDE_RELEASE": "1",
+        "NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW": "0"
+      }
+    },
+    "priorSuccessfulRun": 47201277287,
+    "productionNotDeployedOrSubmitted": true
+  }
+}
