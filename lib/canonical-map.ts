@@ -62,11 +62,11 @@ const CANONICAL_PATH_OVERRIDES: Record<string, string> = {
 
 /** Return the one canonical/indexable path for a generated city slug. */
 export function getCanonicalCityPath(slug: string): string {
-  if (CANONICAL_PATH_OVERRIDES[slug]) return CANONICAL_PATH_OVERRIDES[slug]
+  if (Object.prototype.hasOwnProperty.call(CANONICAL_PATH_OVERRIDES, slug)) return CANONICAL_PATH_OVERRIDES[slug]
   return METRONET_CANONICAL_SLUGS.has(slug) ? `/metronet/${slug}` : `/city/${slug}`
 }
 
 /** Resolve an old ambiguous base slug to the generated state-qualified slug. */
 export function resolveCollisionSlug(slug: string): string {
-  return COLLISION_REDIRECTS[slug] || slug
+  return Object.prototype.hasOwnProperty.call(COLLISION_REDIRECTS, slug) ? COLLISION_REDIRECTS[slug] : slug
 }
