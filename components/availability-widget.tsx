@@ -115,9 +115,9 @@ export function AvailabilityWidget({ compact = false, variant = "default" }: { c
             <>
               <CheckCircle2 className="text-mc-green mb-3" size={40} />
               <h3 className="text-2xl font-display font-bold mb-2 text-white" data-testid="availability-result-title">
-                Fiber is available!
+                Check plans for your address
               </h3>
-              <p className="mb-6 text-white/70">Great news — Metronet fiber service is available in your zip code.</p>
+              <p className="mb-6 text-white/70">You can compare published Metronet plans for ZIP {zipCode}. This ZIP entry is not a live coverage check; exact service availability is confirmed separately.</p>
               <Link href="/plans-pricing">
                 <Button
                   onClick={() => setShowPopup(false)}

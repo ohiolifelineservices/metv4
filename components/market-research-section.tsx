@@ -1,17 +1,20 @@
 import Link from "next/link"
 import archive from "@/data/market-research-preview.json"
 import editorial from "@/data/market-editorial-content.json"
-import { EXPANSION_PREVIEW } from "@/lib/city-data"
+import highlights from "@/data/local-market-highlights.json"
+import { EXPANSION_PREVIEW, getStateForSlug } from "@/lib/city-data"
 
 const bySlug = new Map(archive.records.map(record => [record.slug, record]))
 const editorialBySlug = new Map(editorial.records.map(record => [record.slug, record]))
+const notesBySlug = new Map(highlights.records.map(record => [record.slug, record]))
 const percent = (n: number) => n.toFixed(1) + "%"
 const number = (n: number) => n.toLocaleString("en-US")
 
 export function MarketResearchSection({ slug }: { slug: string }) {
   const market = bySlug.get(slug)
   const profile = editorialBySlug.get(slug)
-  if (!market || !profile || (!market.existingMarket && !EXPANSION_PREVIEW)) return null
+  if (!market || !profile || !getStateForSlug(slug)) return null
+  const localNote = notesBySlug.get(slug)
   const rows = [...market.zipEvidence].sort((a,b) => b.locations-a.locations)
   const primary = rows.filter(z => z.primaryAssociation)
   const ranked = [...(primary.length ? primary : rows)].sort((a,b) => b.coveragePercent-a.coveragePercent)
@@ -20,7 +23,7 @@ export function MarketResearchSection({ slug }: { slug: string }) {
   const cable = [...new Set(rows.map(z=>z.cableProvider).filter(Boolean))]
   const fiber = [...new Set(rows.map(z=>z.fiberProvider).filter(p=>p && !/metronet/i.test(p)))]
   const nearby = profile.nearby.filter(p=>p.name!==market.city)
-  const linkedNearby = nearby.filter(p=>p.path && (p.existingMarket || EXPANSION_PREVIEW))
+  const linkedNearby = nearby.filter(p=>p.path && getStateForSlug(p.path.split("/").pop() || ""))
   // Keep the existing pages useful even where the archive has no ZIP observation.
   // External research notes are intentionally only visible in the noindex preview.
   return (
@@ -34,6 +37,7 @@ export function MarketResearchSection({ slug }: { slug: string }) {
             {high.zip!==low.zip && <p>The difference between {high.zip} and {low.zip} is a useful reminder that availability can change between neighborhoods. Compare the plans actually offered at your property before canceling existing service.</p>}
           </> : <p>If you are moving to {market.city} or switching providers, check your exact service address first. We do not have a matching historical ZIP coverage observation for this community, so a nearby city's network listing is not enough to establish availability here.</p>}
         </div>
+        {(localNote || profile.directoryURL) && <div className="max-w-3xl prose-mc" data-testid="local-network-highlights"><h3>Local network information for {market.city}</h3>{localNote && <p>{localNote.text} <a href={localNote.url} target="_blank" rel="noopener noreferrer">Source</a>.</p>}{profile.directoryURL && <p>T-Mobile Fiber includes this market in its <a href={profile.directoryURL} target="_blank" rel="noopener noreferrer">provider directory</a>. Individual address availability and plan eligibility still need confirmation.</p>}</div>}
         {(cable.length>0 || fiber.length>0) && <div className="glass-card rounded-2xl p-6 sm:p-8 max-w-4xl">
           <h3 className="text-xl font-display font-bold text-white mb-4">Compare internet providers around {market.city}</h3>
           <div className="grid sm:grid-cols-2 gap-5 text-sm text-white/70 leading-relaxed">

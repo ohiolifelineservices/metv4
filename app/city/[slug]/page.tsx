@@ -84,7 +84,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
             Metronet Fiber Internet in <span className="text-gradient-purple">{city}, {abbr}</span>
           </h1>
           <p className="text-white/65 text-base sm:text-lg max-w-2xl mt-6 leading-relaxed">
-            Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline}
+            Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline} {candidate && "Subject to address and offer eligibility."}
           </p>
           <HeroConversionCtas plansHref="#plans" />
         </div>
@@ -188,9 +188,9 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
         <section className="py-14 border-t border-white/5" data-testid="city-nearby-markets">
           <div className="container">
             <ScrollReveal className="mb-8">
-              <h2 className="text-xl sm:text-2xl font-display font-extrabold text-white">Other Metronet markets in {state}</h2>
+              <h2 className="text-xl sm:text-2xl font-display font-extrabold text-white">Other internet market guides in {state}</h2>
               <p className="text-white/50 text-sm mt-2">
-                Browse nearby service areas or see the full{" "}
+                Browse other market guides or see the full{" "}
                 <Link href={`/metronet-state/${stateToSlug(state)}`} className="text-mc-purple hover:text-white underline underline-offset-4">{state} market list</Link>.
               </p>
             </ScrollReveal>

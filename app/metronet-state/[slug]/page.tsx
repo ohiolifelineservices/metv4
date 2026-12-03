@@ -46,7 +46,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
   const topMarkets = priorityFirst.slice(0, 8)
 
   const faqs = [
-    { question: `Where is Metronet fiber available in ${state}?`, answer: `Metronet fiber is live in ${cities.length} ${state} ${cities.length === 1 ? "market" : "markets"}, including ${content.majorMarkets.slice(0, 4).join(", ")}. Coverage is built street by street, so confirm your exact address before ordering.` },
+    { question: `Where is Metronet fiber available in ${state}?`, answer: `Our guides cover ${cities.length} ${state} ${cities.length === 1 ? "market" : "markets"}, including ${content.majorMarkets.slice(0, 4).join(", ")}. Coverage is built street by street, so confirm your exact address before ordering.` },
     { question: `How much does Metronet internet cost in ${state}?`, answer: `Pricing is consistent across ${state}: $60/mo for 500 Mbps, $70/mo for 1 Gig, and $80/mo for 2 Gig, all with AutoPay. First Month Free is available for eligible new customers.` },
     { question: `Are Metronet speeds the same everywhere in ${state}?`, answer: `Metronet offers 500 Mbps, 1 Gig, and 2 Gig fiber plans across ${state} markets. Plans include unlimited data and no annual contract. Availability and specific plan options may vary by address.` },
     { question: `Is there a data cap or contract in ${state}?`, answer: `No. All current Metronet residential plans include unlimited data with no overage charges, and no annual contract is required.` },
@@ -79,7 +79,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
             Metronet Fiber Internet in <span className="text-gradient-purple">{state}</span>
           </h1>
           <p className="text-white/65 text-base sm:text-lg max-w-2xl mt-6 leading-relaxed">
-            Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline} Available in {cities.length} {cities.length === 1 ? "city" : "cities"} across {state}.
+            Plans from {PLANS[0].priceLabel}/mo with AutoPay and speeds up to {PLANS[PLANS.length - 1].speed}. {CURRENT_PROMOTION.headline} Explore {cities.length} local market {cities.length === 1 ? "guide" : "guides"} across {state}.
           </p>
           <HeroConversionCtas plansHref="#plans" findCityHref="#markets" />
         </div>
@@ -91,7 +91,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
             eyebrow={`${state} pricing`}
             accent="green"
             className="mb-12"
-            title={`Metronet plans available across ${state}`}
+            title={`Compare Metronet plans in ${state}`}
             copy="Standard residential plans and pricing across Metronet's service areas."
           />
           <PlanCards />

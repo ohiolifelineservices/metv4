@@ -15,7 +15,8 @@ function load(source, imports = {}, env = {}) {
 }
 const old = load(original("lib/city-data.ts"));
 const inventory = JSON.parse(current("data/expansion-candidates.json"));
-const cityImports = {"../data/expansion-candidates.json":inventory};
+const release = JSON.parse(current("data/directory-release.json"));
+const cityImports = {"../data/expansion-candidates.json":inventory,"../data/directory-release.json":{default:release}};
 const data = load(current("lib/city-data.ts"),cityImports);
 const map = load(current("lib/canonical-map.ts"));
 const origMap = load(original("lib/canonical-map.ts"));
@@ -56,9 +57,19 @@ const unknown=["/city/not-a-real-market","/metronet/not-a-real-market","/city/le
 for(const path of unknown) assert.equal(invoke(path).status,200,"unknown must reach route-level 404");
 assert.equal(data.getStateForSlug("lexington-ky"),undefined);
 for(const slug of aliases) assert.ok(data.getStateForSlug(map.resolveCollisionSlug(slug)));
-const origPage=original("app/city/[slug]/page.tsx"), page=current("app/city/[slug]/page.tsx");
-const render=(s)=>s.slice(s.indexOf("  const abbr",s.indexOf("export default")));
-assert.equal(render(page).replace("      <MarketResearchSection slug={slug} />\n\n",""),render(origPage),"commercial rendering changed outside the isolated research insertion");
+const page=current("app/city/[slug]/page.tsx");
+for(const marker of ["<PlanCards />","<HeroConversionCtas","<MarketResearchSection slug={slug} />", "city-faq-section","city-bottom-cta","city-sidebar-cta"]) assert.ok(page.includes(marker),marker);
+for(const file of ["components/order-form.tsx","components/order-form-context.tsx","components/plan-cards.tsx","lib/commercial-data.ts"]) assert.equal(current(file),original(file),file+" commercial regression");
+const released=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1"});
+assert.equal(release.slugs.length,89);
+assert.equal(released.getAllCitySlugs().length,323);
+assert.equal(released.getIndexableCitySlugs().length,323);
+for(const [identity,path] of Object.entries(expected)) assert.equal(marketMap(released,map)[identity],path,identity);
+for(const slug of release.slugs) assert.ok(released.getStateForSlug(slug),slug);
+for(const r of inventory.records.filter(r=>!release.slugs.includes(r.slug))) assert.equal(released.getStateForSlug(r.slug),undefined,r.slug);
+const combinedPreview=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
+assert.equal(combinedPreview.getAllCitySlugs().length,523);
+assert.equal(combinedPreview.getIndexableCitySlugs().length,234);
 assert.deepEqual(Array.from(map.METRONET_CANONICAL_SLUGS),Array.from(origMap.METRONET_CANONICAL_SLUGS));
 assert.equal(JSON.stringify(map.COLLISION_REDIRECTS),JSON.stringify(origMap.COLLISION_REDIRECTS));
 for(const slug of ["constructor","toString","__proto__","hasOwnProperty"]) {assert.equal(map.resolveCollisionSlug(slug),slug);assert.equal(data.getStateForSlug(slug),undefined);assert.equal(map.getCanonicalCityPath(slug),"/city/"+slug);}
@@ -71,7 +82,10 @@ assert.equal(new Set(sitemap.map(x=>x.url)).size,259);
 const paths=sitemap.map(x=>new URL(x.url).pathname);
 for(const target of Object.values(expected)) assert.ok(paths.includes(target),target);
 for(const r of routes.filter(r=>r.status===301)) assert.ok(!paths.includes(r.path),r.path);
-console.log("PASS: 234 stable markets; 3 expansion collision tests; 474 middleware routes; 259 canonical sitemap entries; unchanged commercial rendering");
+const releaseSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":released,"@/lib/canonical-map":map}).default();
+assert.equal(releaseSitemap.length,11+released.getIndexableStateSlugs().length+323);
+for(const slug of release.slugs) assert.ok(releaseSitemap.some(x=>x.url==="https://metroconet.com"+map.getCanonicalCityPath(slug)),slug);
+console.log("PASS: 234 stable routes, 89 opt-in expansion routes, 523 preview markets, sitemap and commercial components");
 if(process.argv.includes("--http")){
   const base="http://127.0.0.1:3000";
   const check=async(r)=>{
@@ -81,7 +95,8 @@ if(process.argv.includes("--http")){
     else {
       const html=await res.text();
       assert.ok(html.includes('rel="canonical"') && html.includes('https://metroconet.com'+r.target),r.path+" canonical");
-      assert.ok(!html.includes('data-testid="city-research-section"'),r.path+" preview content leaked");
+      assert.ok(html.includes('data-testid="city-research-section"'),r.path+" local research missing");
+      assert.ok(!html.includes('data-testid="market-editorial-draft"'),r.path+" preview notes leaked");
       assert.ok(!html.includes('data-testid="expansion-qa-notice"'),r.path+" preview notice leaked");
       assert.ok(html.includes('data-testid="city-hero"') && html.includes('data-testid="city-plans-section"'),r.path+" conversion sections");
       assert.ok(html.indexOf('data-testid="city-hero"')<html.indexOf('data-testid="city-plans-section"'),r.path+" hierarchy");

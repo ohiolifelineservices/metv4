@@ -47,7 +47,7 @@ export default function CheckAvailabilityPage() {
                 Check <span className="text-gradient-purple">Metronet</span> Availability
               </h1>
               <p className="text-white/65 text-base sm:text-lg mt-6 mb-10 leading-relaxed">
-                Enter your zip code to check coverage in your area. If fiber is available, you can move straight into plans
+                Enter your ZIP code to start your service inquiry and move straight into plans
                 and ordering — and if it isn&apos;t live yet, you can join the waitlist.
               </p>
               <div className="bg-black/30 backdrop-blur-sm p-6 rounded-2xl border border-mc-purple/20 shadow-xl">
@@ -101,7 +101,7 @@ export default function CheckAvailabilityPage() {
             accent="teal"
             className="mb-12"
             title={`Metronet service areas across ${stateEntries.length} states`}
-            copy={`Metronet fiber is live in ${cities.length}+ markets. Open your state to find your city and check local plans.`}
+            copy={`Explore ${cities.length} local market guides. Open your state to find your city and check local plans.`}
           />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {stateEntries.map(([state], i) => (

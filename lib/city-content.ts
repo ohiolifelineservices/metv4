@@ -29,7 +29,7 @@ export function cityFaqs(city: string, state: string, abbr: string) {
   return [
     {
       question: `Is Metronet fiber available throughout ${city}?`,
-      answer: `Coverage can vary by street and address within ${city}. Enter your zip code in the availability checker to confirm your area, and your exact street address is verified during the ordering process.`,
+      answer: `Coverage can vary by street and address within ${city}. Enter your ZIP code to start your inquiry, and your exact street address is verified during the ordering process.`,
     },
     {
       question: `What Metronet plans are available in ${city}, ${abbr}?`,
@@ -64,7 +64,7 @@ export function cityFaqs(city: string, state: string, abbr: string) {
 
 export function stateIntroLong(state: string, marketCount: number, majorMarkets: string[]): string {
   const marketList = majorMarkets.slice(0, 5).join(", ")
-  return `Metronet operates a fiber-optic network across ${marketCount} ${
+  return `Explore Metronet internet guides for ${marketCount} ${
     marketCount === 1 ? "market" : "markets"
   } in ${state}, including ${marketList}. Residential plans are available at 500 Mbps, 1 Gig, or 2 Gig with unlimited data and no annual contract requirement. Metroconet is an independent authorized retailer for new Metronet service, which means you can compare those plans and place a new ${state} service order online.`
 }

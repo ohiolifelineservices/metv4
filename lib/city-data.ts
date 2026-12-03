@@ -2,6 +2,7 @@
 // This list drives /city/[slug] and /metronet/[slug] routes.
 
 import * as expansionInventory from "../data/expansion-candidates.json"
+import directoryRelease from "../data/directory-release.json"
 
 export const EXPANSION_PREVIEW = process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1"
 const LEGACY_STATES = {
@@ -73,13 +74,17 @@ const LEGACY_STATES = {
 
 // Candidate markets are included only in the isolated QA build. The production
 // default remains the existing service-area inventory until explicit approval.
+export const DIRECTORY_RELEASE = process.env.NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE === "1"
+const directoryReleaseSlugs = new Set(directoryRelease.slugs)
+export function isDirectoryReleaseMarket(slug: string) { return DIRECTORY_RELEASE && directoryReleaseSlugs.has(slug) }
 const previewRecords = new Map(expansionInventory.records.map(record => [record.slug, record]))
 const candidateSlugByIdentity = new Map(expansionInventory.records.map(record => [`${record.city}:${record.stateName}`, record.slug]))
 const combinedStates: Record<string, string[]> = Object.fromEntries(
   Object.entries(LEGACY_STATES).map(([state, list]) => [state, [...list]])
 )
-if (EXPANSION_PREVIEW) {
+if (EXPANSION_PREVIEW || DIRECTORY_RELEASE) {
   for (const record of expansionInventory.records) {
+    if (!EXPANSION_PREVIEW && !directoryReleaseSlugs.has(record.slug)) continue
     const list = combinedStates[record.stateName] ?? (combinedStates[record.stateName] = [])
     if (!list.includes(record.city)) list.push(record.city)
   }
@@ -87,13 +92,13 @@ if (EXPANSION_PREVIEW) {
 export const states = combinedStates
 export const cities = Object.values(states).flat()
 export function getExpansionEvidence(slug: string) {
-  return EXPANSION_PREVIEW ? previewRecords.get(slug) : undefined
+  return EXPANSION_PREVIEW || isDirectoryReleaseMarket(slug) ? previewRecords.get(slug) : undefined
 }
 export function getIndexableStateSlugs(): string[] {
-  return Object.keys(LEGACY_STATES).map(stateToSlug)
+  return [...new Set([...Object.keys(LEGACY_STATES), ...(!EXPANSION_PREVIEW && DIRECTORY_RELEASE ? expansionInventory.records.filter(record => directoryReleaseSlugs.has(record.slug)).map(record => record.stateName) : [])])].map(stateToSlug)
 }
 export function getIndexableCitySlugs(): string[] {
-  return Object.values(LEGACY_CITY_SLUGS)
+  return [...Object.values(LEGACY_CITY_SLUGS), ...(!EXPANSION_PREVIEW && DIRECTORY_RELEASE ? directoryRelease.slugs : [])]
 }
 
 // Top-performing historical markets identified from Search Console evidence

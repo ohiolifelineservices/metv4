@@ -31,7 +31,7 @@ export default function ServiceAreasIndexPage() {
               Metronet <span className="text-gradient-purple">service areas</span>
             </h1>
             <p className="text-white/65 text-base sm:text-lg mt-6 leading-relaxed">
-              Metronet fiber internet is live in {cities.length}+ markets across {entries.length} states. Choose your
+              Explore Metronet internet guides for {cities.length} markets across {entries.length} states. Choose your
               state to see every market, then open your city for local plans, pricing, and availability.
             </p>
           </ScrollReveal>

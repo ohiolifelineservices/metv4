@@ -1,0 +1,185 @@
+{
+  "source": "Selected, conservatively edited statements from saved source records; historical events are dated, no address-level availability inferred.",
+  "records": [
+    {
+      "slug": "arvada-co",
+      "text": "Arvada’s municipal internet and cable information identifies Comcast and TDS as cable companies.",
+      "url": "https://www.arvadaco.gov/429/Internet-and-Cable"
+    },
+    {
+      "slug": "westminster-co",
+      "text": "Westminster’s fiber installation information describes three private fiber projects and provides a project map.",
+      "url": "https://our.westminsterco.gov/fiberinstallation"
+    },
+    {
+      "slug": "colorado-springs",
+      "text": "Colorado Springs Utilities describes a separate utility fiber network, with gFiber expected to take over as retail partner and customer connections anticipated in early 2027.",
+      "url": "https://www.csu.org/current-projects/fiber-network"
+    },
+    {
+      "slug": "cimarron-hills-co",
+      "text": "Cimarron Hills is a distinct community surrounded by Colorado Springs, according to August 2025 reporting; a Colorado Springs service result should not be assumed to apply to every Cimarron Hills address.",
+      "url": "https://gazette.com/2025/08/10/annexations-across-northeast-colorado-springs-expand-the-city-into-enclaves/"
+    },
+    {
+      "slug": "altamonte-springs",
+      "text": "Seminole County’s broadband assessment discusses Spectrum and gaps in higher-speed coverage in parts of Altamonte Springs.",
+      "url": "https://beta.seminolecountyfl.gov/departments-services/county-managers-office/broadband"
+    },
+    {
+      "slug": "casselberry-fl",
+      "text": "Seminole County’s broadband assessment identifies gaps in higher-speed coverage in parts of Casselberry.",
+      "url": "https://beta.seminolecountyfl.gov/departments-services/county-managers-office/broadband"
+    },
+    {
+      "slug": "daytona-beach",
+      "text": "October 2025 local reporting described completion of Wire 3’s initial Volusia County fiber builds, including Daytona Beach.",
+      "url": "https://www.observerlocalnews.com/news/2025/oct/29/wire-3-completes-construction-in-volusia-county/"
+    },
+    {
+      "slug": "ormond-beach",
+      "text": "October 2025 local reporting identified Ormond Beach among Wire 3’s initial Volusia County fiber builds.",
+      "url": "https://www.observerlocalnews.com/news/2025/oct/29/wire-3-completes-construction-in-volusia-county/"
+    },
+    {
+      "slug": "tallahassee",
+      "text": "In 2019, local reporting described Metronet’s network plans following a city utility-pole agreement, including South City, Frenchtown and Bond.",
+      "url": "https://tallahasseereports.com/2019/10/23/metronet-to-develop-fiber-optic-network-in-tallahassee/"
+    },
+    {
+      "slug": "ankeny",
+      "text": "Ankeny’s municipal fiber project information describes a Metronet partnership and construction planned to start in 2021.",
+      "url": "https://www.ankenyiowa.gov/282/MetroNet"
+    },
+    {
+      "slug": "cedar-falls-ia",
+      "text": "Cedar Falls Utilities reported a rural broadband expansion covering 96 square miles in 2025, illustrating the presence of a separate local network.",
+      "url": "https://www.cfu.net/community/newsletter/may-2025-cfu-completes-96-square-mile-broadband-expansion-to-bring-high-speed-internet-to-rural-residents"
+    },
+    {
+      "slug": "coralville",
+      "text": "Coralville’s municipal information says ImOn and Metronet began fiber-to-the-home construction in 2022.",
+      "url": "https://www.coralville.org/946/Fiber-to-Home-Internet"
+    },
+    {
+      "slug": "des-moines",
+      "text": "Business Record reported completion of Metronet’s Des Moines network build with smaller expansions continuing.",
+      "url": "https://www.businessrecord.com/metronet-completes-fiber-optic-build-in-des-moines/"
+    },
+    {
+      "slug": "clive",
+      "text": "Local reporting in 2023 described Metronet expansion in Clive alongside network upgrades from Mediacom and Lumen.",
+      "url": "https://www.axios.com/local/des-moines/2023/10/11/clive-internet-island-access-mediacom-metronet-tmobile"
+    },
+    {
+      "slug": "evansdale-ia",
+      "text": "The Evansdale public library’s local resource directory lists CenturyLink, Mediacom and Metronet as internet options.",
+      "url": "https://www.evansdale.lib.ia.us/online-resources/local-info"
+    },
+    {
+      "slug": "marshall-mi",
+      "text": "Marshall operates its own FiberNet network within city limits, including the Brooks Industrial Park and MAJOR campus.",
+      "url": "https://cityofmarshall.com/347/FiberNet"
+    },
+    {
+      "slug": "pharr-tx",
+      "text": "Pharr operates a municipal fiber network called Pharr Connect.",
+      "url": "https://pharr-tx.gov/government/departments/innovation-and-technology/pharr-connect/"
+    },
+    {
+      "slug": "shelton-ct",
+      "text": "GoNetspeed announced a fiber expansion in Shelton and Derby in April 2026.",
+      "url": "https://www.gonetspeed.com/resources/news/gonetspeed-to-power-up-two-more-connecticut-communities-derby-shelton/"
+    },
+    {
+      "slug": "shorewood-il",
+      "text": "A Village of Shorewood newsletter described planned T-Mobile Fiber installation by Metronet and mailed construction notices.",
+      "url": "https://myemail.constantcontact.com/Updates---Reminders-from-the-Village-of-Shorewood.html?aid=kZpQXp6cmKU&soid=1127550827915"
+    },
+    {
+      "slug": "waverly-mn",
+      "text": "Nuvera announced planned 2026 fiber construction east of Carrigan Lake and south of Highway 12 near Emerson Avenue SW.",
+      "url": "https://nuvera.net/waverly-fiber-expansion-2026/"
+    },
+    {
+      "slug": "centerville-oh",
+      "text": "Centerville’s utility directory lists Metronet under fiber internet.",
+      "url": "https://www.centervilleohio.gov/268/Utilities"
+    },
+    {
+      "slug": "niles-mi",
+      "text": "Surf Internet markets fiber in Niles, subject to service-address availability.",
+      "url": "https://surfinternet.com/michigan/berrien/niles/"
+    },
+    {
+      "slug": "gretna-ne",
+      "text": "Gretna’s new-resident guide lists ALLO Fiber and Cox as internet options.",
+      "url": "https://www.gretnane.org/141/New-Residents-Guide"
+    },
+    {
+      "slug": "norfolk",
+      "text": "Norfolk’s municipal notice anticipated residential Metronet fiber construction beginning as early as December 2021.",
+      "url": "https://www.norfolk.gov/5116/MetroNet"
+    },
+    {
+      "slug": "huber-heights-oh",
+      "text": "Huber Heights maintains municipal information about the Metronet fiber construction project.",
+      "url": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction"
+    },
+    {
+      "slug": "waterloo",
+      "text": "Waterloo has a separate city-owned fiber initiative, Waterloo Fiber.",
+      "url": "https://waterloofiber.com/about/history/"
+    },
+    {
+      "slug": "palm-coast",
+      "text": "Palm Coast announced a privately funded Metronet fiber rollout in December 2021.",
+      "url": "https://www.palmcoast.gov/Newsroom/Home/Details/metro-net-to-make-palm-coast-certified-gigabit-city"
+    },
+    {
+      "slug": "sioux-city",
+      "text": "March 2024 local reporting described the Sioux City fiber construction project as approximately halfway complete at that time.",
+      "url": "https://www.ktiv.com/2024/03/14/progress-new-fiber-optic-internet-service-is-halfway-completed-sioux-city/"
+    },
+    {
+      "slug": "janesville-mn",
+      "text": "Fidium announced a fiber expansion in Janesville in August 2026.",
+      "url": "https://www.fidiumfiber.com/news/fidium-accelerates-southern-minnesota-expansion-with-five-new-fiber-communities"
+    },
+    {
+      "slug": "runnells-ia",
+      "text": "Mediacom announced completion of its initial Runnells fiber construction phase in May 2025, with 231 premises connected.",
+      "url": "https://www.globenewswire.com/news-release/2025/05/19/3084440/0/en/Mediacom-Communications-Ready-to-Connect-Customers-in-First-Phase-of-Construction-in-Runnells-Iowa.html"
+    },
+    {
+      "slug": "mantorville-mn",
+      "text": "KMTelecom identifies Mantorville as a community served by its fiber network.",
+      "url": "https://www.kmtel.com/kmtelecom-faqs/"
+    },
+    {
+      "slug": "oak-park-mi",
+      "text": "AT&T markets fiber in Oak Park, with availability dependent on the address.",
+      "url": "https://www.att.com/local/fiber/michigan/oak-park"
+    },
+    {
+      "slug": "new-smyrna-beach-fl",
+      "text": "Wire 3 describes its fiber build in New Smyrna Beach and the surrounding area.",
+      "url": "https://wire3.com/new-smyrna-beach-fl/"
+    },
+    {
+      "slug": "abita-springs-la",
+      "text": "AT&T markets fiber in parts of Abita Springs.",
+      "url": "https://www.att.com/local/fiber/louisiana/abita-springs"
+    },
+    {
+      "slug": "alafaya-fl",
+      "text": "AT&T maintains a fiber service page for Alafaya.",
+      "url": "https://www.att.com/local/fiber/florida/alafaya"
+    },
+    {
+      "slug": "plato-mn",
+      "text": "Nuvera markets fiber service in Plato, subject to an address check.",
+      "url": "https://nuvera.net/service-locations/plato/"
+    }
+  ]
+}
