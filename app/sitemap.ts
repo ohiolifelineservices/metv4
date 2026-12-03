@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next"
-import { getAllCitySlugs, getAllStateSlugs } from "@/lib/city-data"
+import { getIndexableCitySlugs, getIndexableStateSlugs } from "@/lib/city-data"
 import { getCanonicalCityPath } from "@/lib/canonical-map"
 
 const BASE = "https://metroconet.com"
@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/terms-and-conditions`, changeFrequency: "yearly", priority: 0.2 },
   ]
 
-  const statePages: MetadataRoute.Sitemap = getAllStateSlugs().map((slug) => ({
+  const statePages: MetadataRoute.Sitemap = getIndexableStateSlugs().map((slug) => ({
     url: `${BASE}/metronet-state/${slug}`,
     changeFrequency: "monthly" as const,
     priority: 0.8,
@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Use the canonical URL family for each city (some are /metronet/, most are /city/)
   const slugsSeen = new Set<string>()
-  const cityPages: MetadataRoute.Sitemap = getAllCitySlugs()
+  const cityPages: MetadataRoute.Sitemap = getIndexableCitySlugs()
     .filter((slug) => {
       if (slugsSeen.has(slug)) return false
       slugsSeen.add(slug)
