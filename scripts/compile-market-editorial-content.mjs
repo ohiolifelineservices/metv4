@@ -4,7 +4,7 @@ function compile(archive,provenance,batches){
  const byPath=new Map(provenance.marketRecords.map(x=>[x.canonicalPath,x]));
  const facts=new Map();
  const append=(key,entry)=>{if(!facts.has(key))facts.set(key,[]);facts.get(key).push(entry)};
- const safeURL=url=>{try{return new URL(url).protocol==="https:"}catch{return false}};
+ const safeURL=url=>typeof url==="string" && /^https:\/\/[a-z0-9][a-z0-9.-]*(?::[0-9]+)?(?:[/?#]|$)/i.test(url) && !/\s/.test(url);
  for(const f of provenance.factAssociations)if(f.statement&&safeURL(f.url))append(f.marketKey,{text:f.statement,url:f.url,limitation:f.limitation??"",retrieval:f.retrieval??"archived",kind:"archived-local-source"});
  for(const b of batches)for(const f of b.records)if(f.fact&&safeURL(f.sourceUrl))append(f.marketKey,{text:f.fact,url:f.sourceUrl,limitation:f.limitation??"",retrieval:f.retrieval??"archived",kind:f.evidenceType,otherSources:(f.otherRetrievedSources??[]).filter(safeURL)});
  const marketByKey=new Map(provenance.marketRecords.map(x=>[x.marketKey,x]));
@@ -16,7 +16,7 @@ function compile(archive,provenance,batches){
   const notes=facts.get(p.marketKey)??[];
   const localNotes=[...new Map(notes.map(n=>[n.url+"\n"+n.text,n])).values()];
   const nearby=m.nearbyCensusPlaces.map(n=>({name:n.name,distanceMiles:n.distanceMiles,path:marketByKey.get(n.marketKey)?.canonicalPath??null,existingMarket:marketByKey.get(n.marketKey)?.existingMarket??false}));
-  const directoryURL=p.officialDirectoryStatus==="named-directory-entry"&&safeURL(p.officialDirectoryUrl)?p.officialDirectoryUrl:null;
+  const directoryURL=["named-directory-entry","explicit-combined-directory-entry"].includes(p.officialDirectoryStatus)&&safeURL(p.officialDirectoryUrl)?p.officialDirectoryUrl:null;
   const eligibleForReleaseReview=!m.existingMarket&&Boolean(directoryURL);
   return {slug:m.slug,marketKey:p.marketKey,canonicalPath:m.canonicalPath,existingMarket:m.existingMarket,directoryURL,evidenceTier:p.evidenceTier,releaseTrack:m.existingMarket?"retain-existing":eligibleForReleaseReview?"directory-listed-candidate":"additional-evidence-candidate",nearby,localNotes};
  });
