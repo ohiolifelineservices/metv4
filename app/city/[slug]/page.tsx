@@ -8,13 +8,13 @@ import { PromoBadge } from "@/components/promo-badge"
 import { HeroConversionCtas } from "@/components/hero-conversion-ctas"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import {
-  getAllCitySlugs, slugToCity, getStateForCity, getStateForSlug, getCitiesForState,
+  getAllCitySlugs, slugToCity, getStateForSlug, getCitiesForState,
   cityToSlug, getStateAbbreviation, stateToSlug, PRIORITY_MARKET_SLUGS,
 } from "@/lib/city-data"
 import { cityIntro, cityAngle, cityAvailabilityNote, cityFaqs, citySecondaryContent } from "@/lib/city-content"
 import { getPriorityCityContent } from "@/lib/priority-city-content"
 import { breadcrumbSchema, faqSchema, localServiceSchema } from "@/lib/schema-data"
-import { getCanonicalCityPath } from "@/lib/canonical-map"
+import { getCanonicalCityPath, resolveCollisionSlug } from "@/lib/canonical-map"
 import { PLANS, CURRENT_PROMOTION } from "@/lib/commercial-data"
 import { cityMetadata } from "@/lib/seo-metadata"
 import { ArrowRight } from "lucide-react"
@@ -24,9 +24,10 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params
+  const { slug: requestedSlug } = await params
+  const slug = resolveCollisionSlug(requestedSlug)
   const city = slugToCity(slug)
-  const state = getStateForSlug(slug) || getStateForCity(city)
+  const state = getStateForSlug(slug)
   if (!state) return {}
   const abbr = getStateAbbreviation(state)
   const canonical = getCanonicalCityPath(slug)
@@ -34,9 +35,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function CityPage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params
+  const { slug: requestedSlug } = await params
+  const slug = resolveCollisionSlug(requestedSlug)
   const city = slugToCity(slug)
-  const state = getStateForSlug(slug) || getStateForCity(city)
+  const state = getStateForSlug(slug)
   if (!state) return notFound()
 
   const abbr = getStateAbbreviation(state)
