@@ -1,0 +1,5242 @@
+{
+  "source": "https://www.t-mobile.com/home-internet/fiber/availability",
+  "reviewed": "2026-12-03",
+  "method": "Conservative name matching against observed official city directory links. Selected exact spelling aliases and explicitly named combined markets only. Nonmatches are not evidence of absence. Not a check of reseller eligibility or individual addresses.",
+  "counts": {
+    "named-directory-entry": 225,
+    "not-matched-in-reviewed-list": 286,
+    "explicit-combined-directory-entry": 12
+  },
+  "records": [
+    {
+      "slug": "glendale-az",
+      "city": "Glendale",
+      "state": "AZ",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/az/glendale",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "phoenix-az",
+      "city": "Phoenix",
+      "state": "AZ",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "prescott-az",
+      "city": "Prescott",
+      "state": "AZ",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/az/prescott",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "williamson-az",
+      "city": "Williamson",
+      "state": "AZ",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "arvada-co",
+      "city": "Arvada",
+      "state": "CO",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "black-forest-co",
+      "city": "Black Forest",
+      "state": "CO",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "cimarron-hills-co",
+      "city": "Cimarron Hills",
+      "state": "CO",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "colorado-springs",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/co/colorado-springs",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "westminster-co",
+      "city": "Westminster",
+      "state": "CO",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/co/westminster-federal-heights",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "shelton-ct",
+      "city": "Shelton",
+      "state": "CT",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "alafaya-fl",
+      "city": "Alafaya",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "altamonte-springs",
+      "city": "Altamonte Springs",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "apopka",
+      "city": "Apopka",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "black-hammock-fl",
+      "city": "Black Hammock",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bunnell-fl",
+      "city": "Bunnell",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "casselberry-fl",
+      "city": "Casselberry",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "daytona-beach",
+      "city": "Daytona Beach",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/fl/daytona-beach",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "fern-park-fl",
+      "city": "Fern Park",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "flagler-beach",
+      "city": "Flagler Beach",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "goldenrod-fl",
+      "city": "Goldenrod",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "horizon-west-fl",
+      "city": "Horizon West",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "liberty-triangle-fl",
+      "city": "Liberty Triangle",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "longwood",
+      "city": "Longwood",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "maitland",
+      "city": "Maitland",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "marion-oaks-fl",
+      "city": "Marion Oaks",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "new-smyrna-beach-fl",
+      "city": "New Smyrna Beach",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ocala-fl",
+      "city": "Ocala",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ocoee-fl",
+      "city": "Ocoee",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "on-top-of-the-world-fl",
+      "city": "On Top of the World",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "orlando",
+      "city": "Orlando",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/fl/orlando",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "ormond-beach",
+      "city": "Ormond Beach",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "palm-coast",
+      "city": "Palm Coast",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "pine-hills-fl",
+      "city": "Pine Hills",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "port-orange",
+      "city": "Port Orange",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "silver-springs-fl",
+      "city": "Silver Springs",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "silver-springs-shores-fl",
+      "city": "Silver Springs Shores",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "south-daytona",
+      "city": "South Daytona",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "tallahassee",
+      "city": "Tallahassee",
+      "state": "FL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/fl/tallahassee",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "university-fl",
+      "city": "University",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wekiwa-springs-fl",
+      "city": "Wekiwa Springs",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "winter-springs-fl",
+      "city": "Winter Springs",
+      "state": "FL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "altoona",
+      "city": "Altoona",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "ames",
+      "city": "Ames",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/ames",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "ankeny",
+      "city": "Ankeny",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/ankeny",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bettendorf",
+      "city": "Bettendorf",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bondurant-ia",
+      "city": "Bondurant",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "carlisle-ia",
+      "city": "Carlisle",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "cedar-falls-ia",
+      "city": "Cedar Falls",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "clive",
+      "city": "Clive",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "coralville",
+      "city": "Coralville",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "council-bluffs-ia",
+      "city": "Council Bluffs",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/council-bluffs",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "davenport",
+      "city": "Davenport",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "des-moines",
+      "city": "Des Moines",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/des-moines",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "eldridge-ia",
+      "city": "Eldridge",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "elkhart-ia",
+      "city": "Elkhart",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "evansdale-ia",
+      "city": "Evansdale",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "gilbert",
+      "city": "Gilbert",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grimes",
+      "city": "Grimes",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hampton-ia",
+      "city": "Hampton",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "iowa-city",
+      "city": "Iowa City",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/iowa-city",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "iowa-falls",
+      "city": "Iowa Falls",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "jewell",
+      "city": "Jewell",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "jewell-junction-ia",
+      "city": "Jewell Junction",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "johnston",
+      "city": "Johnston",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "le-claire",
+      "city": "Le Claire",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "marshalltown-ia",
+      "city": "Marshalltown",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/marshalltown",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mason-city",
+      "city": "Mason City",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/mason-city",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mitchellville-ia",
+      "city": "Mitchellville",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "nevada",
+      "city": "Nevada",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "north-liberty-ia",
+      "city": "North Liberty",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "norwalk",
+      "city": "Norwalk",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "pleasant-hill",
+      "city": "Pleasant Hill",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "polk-city",
+      "city": "Polk City",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "raymond-ia",
+      "city": "Raymond",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "riceville-ia",
+      "city": "Riceville",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "runnells-ia",
+      "city": "Runnells",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sergeant-bluff-ia",
+      "city": "Sergeant Bluff",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sheffield",
+      "city": "Sheffield",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "sioux-city",
+      "city": "Sioux City",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/sioux-city",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "urbandale",
+      "city": "Urbandale",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waterloo",
+      "city": "Waterloo",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ia/waterloo",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waukee-ia",
+      "city": "Waukee",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "west-des-moines",
+      "city": "West Des Moines",
+      "state": "IA",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "windsor-heights-ia",
+      "city": "Windsor Heights",
+      "state": "IA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "aurora-il",
+      "city": "Aurora",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bartlett-il",
+      "city": "Bartlett",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/bartlett",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "batavia",
+      "city": "Batavia",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/batavia",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bloomington",
+      "city": "Bloomington",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/bloomington",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bolingbrook-il",
+      "city": "Bolingbrook",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bristol",
+      "city": "Bristol",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "burr-ridge-il",
+      "city": "Burr Ridge",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "campton-hills-il",
+      "city": "Campton Hills",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "carbon-cliff",
+      "city": "Carbon Cliff",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "carpentersville-il",
+      "city": "Carpentersville",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/carpentersville",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "colona",
+      "city": "Colona",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "cortland",
+      "city": "Cortland",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "darien-il",
+      "city": "Darien",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "dekalb",
+      "city": "DeKalb",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/dekalb",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "downers-grove-il",
+      "city": "Downers Grove",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/downers-grove",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "downs-il",
+      "city": "Downs",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "east-moline",
+      "city": "East Moline",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elburn",
+      "city": "Elburn",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elgin",
+      "city": "Elgin",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "geneseo-il",
+      "city": "Geneseo",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "geneva-il",
+      "city": "Geneva",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/geneva",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "genoa",
+      "city": "Genoa",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grayslake-il",
+      "city": "Grayslake",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/grayslake",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "hampton-il",
+      "city": "Hampton",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hanover-park-il",
+      "city": "Hanover Park",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "joliet-il",
+      "city": "Joliet",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/joliet",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "kingston-il",
+      "city": "Kingston",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lake-villa-il",
+      "city": "Lake Villa",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lawrenceville-il",
+      "city": "Lawrenceville",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "le-roy-il",
+      "city": "Le Roy",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "long-lake-il",
+      "city": "Long Lake",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "loves-park-il",
+      "city": "Loves Park",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/loves-park",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "machesney-park-il",
+      "city": "Machesney Park",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/machesney-park",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "maple-park-il",
+      "city": "Maple Park",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "milan",
+      "city": "Milan",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "moline",
+      "city": "Moline",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "montgomery",
+      "city": "Montgomery",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/montgomery",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "naperville",
+      "city": "Naperville",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "normal",
+      "city": "Normal",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "north-aurora",
+      "city": "North Aurora",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "oswego",
+      "city": "Oswego",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/oswego",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "plainfield",
+      "city": "Plainfield",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/plainfield",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "plano",
+      "city": "Plano",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/plano",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "port-byron-il",
+      "city": "Port Byron",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "rockford-il",
+      "city": "Rockford",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/rockford",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "rock-island",
+      "city": "Rock Island",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "rockton-il",
+      "city": "Rockton",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/rockton",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "romeoville",
+      "city": "Romeoville",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/romeoville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "roscoe-il",
+      "city": "Roscoe",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/roscoe",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "round-lake-il",
+      "city": "Round Lake",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/round-lake",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sandwich",
+      "city": "Sandwich",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "shorewood-il",
+      "city": "Shorewood",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "silvis-il",
+      "city": "Silvis",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "somonauk-il",
+      "city": "Somonauk",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "south-beloit-il",
+      "city": "South Beloit",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "south-elgin-il",
+      "city": "South Elgin",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "st-charles",
+      "city": "St Charles",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/saint-charles",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "streamwood-il",
+      "city": "Streamwood",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sugar-grove",
+      "city": "Sugar Grove",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/sugar-grove",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "sycamore",
+      "city": "Sycamore",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/sycamore",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "towanda-il",
+      "city": "Towanda",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/towanda",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wayne-il",
+      "city": "Wayne",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "west-chicago-il",
+      "city": "West Chicago",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "west-dundee-il",
+      "city": "West Dundee",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "woodridge-il",
+      "city": "Woodridge",
+      "state": "IL",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "yorkville",
+      "city": "Yorkville",
+      "state": "IL",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/il/yorkville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bargersville",
+      "city": "Bargersville",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/bargersville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "battle-ground-in",
+      "city": "Battle Ground",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "brownstown-in",
+      "city": "Brownstown",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "carmel",
+      "city": "Carmel",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/carmel",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "cicero-in",
+      "city": "Cicero",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "cloverdale-in",
+      "city": "Cloverdale",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/cloverdale",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "connersville",
+      "city": "Connersville",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/connersville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "crawfordsville",
+      "city": "Crawfordsville",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/crawfordsville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elkhart-in",
+      "city": "Elkhart",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "elwood-in",
+      "city": "Elwood",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/elwood",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "fillmore-in",
+      "city": "Fillmore",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/fillmore",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "fishers",
+      "city": "Fishers",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "franklin",
+      "city": "Franklin",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/franklin",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "granger",
+      "city": "Granger",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/granger",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "greencastle",
+      "city": "Greencastle",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/greencastle",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "greenwood",
+      "city": "Greenwood",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/greenwood",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hanover",
+      "city": "Hanover",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/hanover",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "huntington",
+      "city": "Huntington",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/huntington",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "indianapolis",
+      "city": "Indianapolis",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/indianapolis",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kokomo-in",
+      "city": "Kokomo",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/kokomo",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lafayette",
+      "city": "Lafayette",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/lafayette",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "la-fontaine",
+      "city": "La Fontaine",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/la-fontaine",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lawrence-in",
+      "city": "Lawrence",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lebanon",
+      "city": "Lebanon",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/lebanon",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "logansport-in",
+      "city": "Logansport",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "madison",
+      "city": "Madison",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/madison",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "marion",
+      "city": "Marion",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mccordsville-in",
+      "city": "McCordsville",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "milton-in",
+      "city": "Milton",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mishawaka-in",
+      "city": "Mishawaka",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/mishawaka",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "monticello-in",
+      "city": "Monticello",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "new-castle",
+      "city": "New Castle",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/new-castle",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "new-whiteland",
+      "city": "New Whiteland",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "noblesville",
+      "city": "Noblesville",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/noblesville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "north-manchester",
+      "city": "North Manchester",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/north-manchester",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "north-vernon",
+      "city": "North Vernon",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/north-vernon",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "notre-dame-in",
+      "city": "Notre Dame",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "osceola",
+      "city": "Osceola",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/osceola",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "pendleton",
+      "city": "Pendleton",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/pendleton",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "peru-in",
+      "city": "Peru",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "pierceton-in",
+      "city": "Pierceton",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "roanoke",
+      "city": "Roanoke",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/roanoke",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "seymour",
+      "city": "Seymour",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/seymour",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "shadeland-in",
+      "city": "Shadeland",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sheridan-in",
+      "city": "Sheridan",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/sheridan",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "somerset-in",
+      "city": "Somerset",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "south-bend",
+      "city": "South Bend",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/south-bend",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "thorntown",
+      "city": "Thorntown",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/thorntown",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "vincennes",
+      "city": "Vincennes",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/vincennes",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "wabash",
+      "city": "Wabash",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/wabash",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "warsaw",
+      "city": "Warsaw",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/warsaw",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "westfield",
+      "city": "Westfield",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/westfield",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "west-lafayette",
+      "city": "West Lafayette",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/west-lafayette",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "whiteland-in",
+      "city": "Whiteland",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/whiteland",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "winona-lake-in",
+      "city": "Winona Lake",
+      "state": "IN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "zionsville",
+      "city": "Zionsville",
+      "state": "IN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/in/zionsville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "berea",
+      "city": "Berea",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/berea",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lexington",
+      "city": "Lexington",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/lexington",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "midway",
+      "city": "Midway",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/midway",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "milton-ky",
+      "city": "Milton",
+      "state": "KY",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "nicholasville",
+      "city": "Nicholasville",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/nicholasville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "paint-lick",
+      "city": "Paint Lick",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/paint-lick",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "richmond",
+      "city": "Richmond",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/richmond",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "versailles",
+      "city": "Versailles",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/versailles",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "wilmore",
+      "city": "Wilmore",
+      "state": "KY",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ky/wilmore",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "abita-springs-la",
+      "city": "Abita Springs",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "alexandria-la",
+      "city": "Alexandria",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/alexandria",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "amite-city-la",
+      "city": "Amite City",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "baton-rouge-la",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/baton-rouge",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "brownfields-la",
+      "city": "Brownfields",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "carlyss-la",
+      "city": "Carlyss",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "covington-la",
+      "city": "Covington",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/covington",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "hammond-la",
+      "city": "Hammond",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/hammond",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "independence-la",
+      "city": "Independence",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lake-charles-la",
+      "city": "Lake Charles",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/lake-charles",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mandeville-la",
+      "city": "Mandeville",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/mandeville",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "pineville-la",
+      "city": "Pineville",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/pineville",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ponchatoula-la",
+      "city": "Ponchatoula",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "slidell-la",
+      "city": "Slidell",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/slidell",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "st-george-la",
+      "city": "St. George",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sulphur-la",
+      "city": "Sulphur",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/la/sulphur",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "westlake-la",
+      "city": "Westlake",
+      "state": "LA",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ann-arbor",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/ann-arbor",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "augusta-mi",
+      "city": "Augusta",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "battle-creek-mi",
+      "city": "Battle Creek",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/battle-creek",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "berkley-mi",
+      "city": "Berkley",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "birmingham-mi",
+      "city": "Birmingham",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bloomfield-hills-mi",
+      "city": "Bloomfield Hills",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/bloomfield-hills",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "byron-center-mi",
+      "city": "Byron Center",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "caledonia-mi",
+      "city": "Caledonia",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "climax",
+      "city": "Climax",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "comstock-northwest-mi",
+      "city": "Comstock Northwest",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "detroit",
+      "city": "Detroit",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/detroit",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "dewitt-mi",
+      "city": "DeWitt",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "dimondale",
+      "city": "Dimondale",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "east-lansing",
+      "city": "East Lansing",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "edwardsburg-mi",
+      "city": "Edwardsburg",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "flint-mi",
+      "city": "Flint",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "forest-hills-mi",
+      "city": "Forest Hills",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "galesburg",
+      "city": "Galesburg",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grand-ledge",
+      "city": "Grand Ledge",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grand-rapids",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/grand-rapids",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grandville-mi",
+      "city": "Grandville",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "haslett",
+      "city": "Haslett",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hickory-corners-mi",
+      "city": "Hickory Corners",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "holt",
+      "city": "Holt",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hudsonville",
+      "city": "Hudsonville",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "huntington-woods",
+      "city": "Huntington Woods",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "jackson-mi",
+      "city": "Jackson",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/jackson",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "jenison",
+      "city": "Jenison",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kalamazoo",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/kalamazoo",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kentwood-mi",
+      "city": "Kentwood",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lansing",
+      "city": "Lansing",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/lansing",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "marshall-mi",
+      "city": "Marshall",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mason-mi",
+      "city": "Mason",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mattawan",
+      "city": "Mattawan",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mendon-mi",
+      "city": "Mendon",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "niles-mi",
+      "city": "Niles",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "northview-mi",
+      "city": "Northview",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "oak-park-mi",
+      "city": "Oak Park",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "okemos",
+      "city": "Okemos",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "paw-paw-mi",
+      "city": "Paw Paw",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "portage",
+      "city": "Portage",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/portage",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "royal-oak-mi",
+      "city": "Royal Oak",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "saline-mi",
+      "city": "Saline",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "schoolcraft-mi",
+      "city": "Schoolcraft",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "scotts",
+      "city": "Scotts",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "south-gull-lake-mi",
+      "city": "South Gull Lake",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "swartz-creek-mi",
+      "city": "Swartz Creek",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "three-rivers-mi",
+      "city": "Three Rivers",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "vicksburg-mi",
+      "city": "Vicksburg",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wacousta-mi",
+      "city": "Wacousta",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "walker-mi",
+      "city": "Walker",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "waverly-mi",
+      "city": "Waverly",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "williamston-mi",
+      "city": "Williamston",
+      "state": "MI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wyoming",
+      "city": "Wyoming",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "ypsilanti",
+      "city": "Ypsilanti",
+      "state": "MI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mi/ypsilanti",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "adams",
+      "city": "Adams",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/adams",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "albert-lea-mn",
+      "city": "Albert Lea",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/albert-lea",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "albertville",
+      "city": "Albertville",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/albertville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "apple-valley-mn",
+      "city": "Apple Valley",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/apple-valley-rosemount",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "austin",
+      "city": "Austin",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/austin",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "belle-plaine",
+      "city": "Belle Plaine",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/belle-plaine",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "blooming-prairie",
+      "city": "Blooming Prairie",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/blooming-prairie",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bloomington-mn",
+      "city": "Bloomington",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/bloomington",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "brownsdale",
+      "city": "Brownsdale",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/brownsdale",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "burnsville-mn",
+      "city": "Burnsville",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/burnsville-shakopee",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "byron",
+      "city": "Byron",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/byron",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "cannon-falls",
+      "city": "Cannon Falls",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/cannon-falls",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "carver",
+      "city": "Carver",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/carver",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "chanhassen",
+      "city": "Chanhassen",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chanhassen-shorewood-victoria",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "chaska-mn",
+      "city": "Chaska",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chaska",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "claremont-mn",
+      "city": "Claremont",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/claremont",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "clarks-grove",
+      "city": "Clarks Grove",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/clarks-grove",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "cleveland",
+      "city": "Cleveland",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/cleveland",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "cologne",
+      "city": "Cologne",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/cologne",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "credit-river-mn",
+      "city": "Credit River",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "delano",
+      "city": "Delano",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/delano",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "dennison-mn",
+      "city": "Dennison",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/dennison",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "dexter",
+      "city": "Dexter",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/dexter",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "dodge-center-mn",
+      "city": "Dodge Center",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "dundas",
+      "city": "Dundas",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/dundas",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "eagan-mn",
+      "city": "Eagan",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "eagle-lake",
+      "city": "Eagle Lake",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/eagle-lake",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "eden-prairie-mn",
+      "city": "Eden Prairie",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/eden-prairie",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "edina-mn",
+      "city": "Edina",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/edina",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "elko-new-market",
+      "city": "Elko New Market",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elkton-mn",
+      "city": "Elkton",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/elkton",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ellendale",
+      "city": "Ellendale",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/ellendale",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elysian",
+      "city": "Elysian",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/elysian",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "empire-mn",
+      "city": "Empire",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "excelsior",
+      "city": "Excelsior",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/excelsior",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "eyota",
+      "city": "Eyota",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "faribault",
+      "city": "Faribault",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/faribault",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "geneva-mn",
+      "city": "Geneva",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/geneva",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "glenville",
+      "city": "Glenville",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/glenville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grand-meadow-mn",
+      "city": "Grand Meadow",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "green-isle-mn",
+      "city": "Green Isle",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "hamburg",
+      "city": "Hamburg",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/hamburg",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hayfield",
+      "city": "Hayfield",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/hayfield",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hayward",
+      "city": "Hayward",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/hayward",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "henderson",
+      "city": "Henderson",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/henderson",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hollandale",
+      "city": "Hollandale",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/hollandale",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "independence-mn",
+      "city": "Independence",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "janesville-mn",
+      "city": "Janesville",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "jordan",
+      "city": "Jordan",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/jordan",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kasota",
+      "city": "Kasota",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/kasota",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kasson-mn",
+      "city": "Kasson",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "kenyon",
+      "city": "Kenyon",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/kenyon",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "kilkenny",
+      "city": "Kilkenny",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/kilkenny",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lakeville",
+      "city": "Lakeville",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/lakeville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lansing-mn",
+      "city": "Lansing",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "le-center",
+      "city": "Le Center",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/le-center",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "le-roy-mn",
+      "city": "Le Roy",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/le-roy",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lester-prairie-mn",
+      "city": "Lester Prairie",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/lester-prairie",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "le-sueur",
+      "city": "Le Sueur",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/le-sueur",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lonsdale-mn",
+      "city": "Lonsdale",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lyle",
+      "city": "Lyle",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/lyle",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "madison-lake",
+      "city": "Madison Lake",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/madison-lake",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mankato",
+      "city": "Mankato",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/mankato",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mantorville-mn",
+      "city": "Mantorville",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mayer",
+      "city": "Mayer",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/mayer",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "medford-mn",
+      "city": "Medford",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/medford",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "minneapolis-mn",
+      "city": "Minneapolis",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/minneapolis-st-paul",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "minnetonka-mn",
+      "city": "Minnetonka",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/minnetonka",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "minnetrista-mn",
+      "city": "Minnetrista",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "montgomery-mn",
+      "city": "Montgomery",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/montgomery",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "montrose-mn",
+      "city": "Montrose",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "morristown-mn",
+      "city": "Morristown",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "nerstrand",
+      "city": "Nerstrand",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/nerstrand",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "new-germany",
+      "city": "New Germany",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/new-germany",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "new-prague-mn",
+      "city": "New Prague",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "new-richland",
+      "city": "New Richland",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/new-richland",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "northfield",
+      "city": "Northfield",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/northfield",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "north-mankato-mn",
+      "city": "North Mankato",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "norwood-young-america",
+      "city": "Norwood Young America",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/norwood-young-america",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "oakland",
+      "city": "Oakland",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "oronoco-mn",
+      "city": "Oronoco",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ostrander-mn",
+      "city": "Ostrander",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "owatonna",
+      "city": "Owatonna",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/owatonna",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "plato-mn",
+      "city": "Plato",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "plymouth-mn",
+      "city": "Plymouth",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/plymouth",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "prior-lake",
+      "city": "Prior Lake",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/prior-lake",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "racine-mn",
+      "city": "Racine",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "randolph-mn",
+      "city": "Randolph",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/randolph",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "richfield-mn",
+      "city": "Richfield",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/richfield",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "rochester",
+      "city": "Rochester",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/rochester",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "rose-creek-mn",
+      "city": "Rose Creek",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/rose-creek",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "rosemount",
+      "city": "Rosemount",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/apple-valley-rosemount",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "sargeant-mn",
+      "city": "Sargeant",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "savage-mn",
+      "city": "Savage",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "shakopee",
+      "city": "Shakopee",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/burnsville-shakopee",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "shorewood-mn",
+      "city": "Shorewood",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chanhassen-shorewood-victoria",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "stewartville",
+      "city": "Stewartville",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/stewartville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "saint-paul",
+      "city": "Saint Paul",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/minneapolis-st-paul",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "saint-peter",
+      "city": "Saint Peter",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/st-peter",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "taopi-mn",
+      "city": "Taopi",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "victoria",
+      "city": "Victoria",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/chanhassen-shorewood-victoria",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waconia",
+      "city": "Waconia",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/waconia",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waltham-mn",
+      "city": "Waltham",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/waltham",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "waseca",
+      "city": "Waseca",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/waseca",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "watertown",
+      "city": "Watertown",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/watertown",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waterville",
+      "city": "Waterville",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/waterville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "waverly-mn",
+      "city": "Waverly",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "west-concord-mn",
+      "city": "West Concord",
+      "state": "MN",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/west-concord",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "winsted",
+      "city": "Winsted",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/winsted",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "zumbro-falls",
+      "city": "Zumbro Falls",
+      "state": "MN",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mn/zumbro-falls",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "st-joseph-mo",
+      "city": "St. Joseph",
+      "state": "MO",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/mo/st-joseph",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "picayune-ms",
+      "city": "Picayune",
+      "state": "MS",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "anderson-creek-nc",
+      "city": "Anderson Creek",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "ayden",
+      "city": "Ayden",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "conover-nc",
+      "city": "Conover",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "eastover-nc",
+      "city": "Eastover",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "fayetteville",
+      "city": "Fayetteville",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/fayetteville.html",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "five-points-nc",
+      "city": "Five Points",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "greenville",
+      "city": "Greenville",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/greenville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "grimesland",
+      "city": "Grimesland",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "havelock",
+      "city": "Havelock",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hickory",
+      "city": "Hickory",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/hickory",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "hope-mills",
+      "city": "Hope Mills",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "jacksonville",
+      "city": "Jacksonville",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/jacksonville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "linden",
+      "city": "Linden",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "lumber-bridge-nc",
+      "city": "Lumber Bridge",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "midway-park",
+      "city": "Midway Park",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "new-bern",
+      "city": "New Bern",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/new-bern",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "newton-nc",
+      "city": "Newton",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "parkton",
+      "city": "Parkton",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "piney-green-nc",
+      "city": "Piney Green",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "pollocksville-nc",
+      "city": "Pollocksville",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "raeford",
+      "city": "Raeford",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/raeford",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "red-oak-nc",
+      "city": "Red Oak",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "richlands-nc",
+      "city": "Richlands",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "rocky-mount",
+      "city": "Rocky Mount",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/rocky-mount",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "simpson-nc",
+      "city": "Simpson",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wade-nc",
+      "city": "Wade",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wilmington-nc",
+      "city": "Wilmington",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/wilmington",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "winterville",
+      "city": "Winterville",
+      "state": "NC",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nc/winterville",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "wrightsville-beach-nc",
+      "city": "Wrightsville Beach",
+      "state": "NC",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bennington",
+      "city": "Bennington",
+      "state": "NE",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "elkhorn",
+      "city": "Elkhorn",
+      "state": "NE",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "gretna-ne",
+      "city": "Gretna",
+      "state": "NE",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "omaha",
+      "city": "Omaha",
+      "state": "NE",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ne/omaha",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "south-sioux-city-ne",
+      "city": "South Sioux City",
+      "state": "NE",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "waterloo-ne",
+      "city": "Waterloo",
+      "state": "NE",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "albuquerque-nm",
+      "city": "Albuquerque",
+      "state": "NM",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/nm/albuquerque",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "las-cruces-nm",
+      "city": "Las Cruces",
+      "state": "NM",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "sandia-heights-nm",
+      "city": "Sandia Heights",
+      "state": "NM",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "university-park-nm",
+      "city": "University Park",
+      "state": "NM",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "beavercreek",
+      "city": "Beavercreek",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/oh/beaver-creek",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "beavercreek-township",
+      "city": "Beavercreek Township",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "bellbrook",
+      "city": "Bellbrook",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "brookville",
+      "city": "Brookville",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "centerville-oh",
+      "city": "Centerville",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "clayton",
+      "city": "Clayton",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "crystal-lakes-oh",
+      "city": "Crystal Lakes",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "dayton",
+      "city": "Dayton",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/oh/dayton",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "donnelsville-oh",
+      "city": "Donnelsville",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "englewood",
+      "city": "Englewood",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "fairborn",
+      "city": "Fairborn",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "findlay",
+      "city": "Findlay",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/oh/findlay",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "huber-heights-oh",
+      "city": "Huber Heights",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "kent-oh",
+      "city": "Kent",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "kettering-oh",
+      "city": "Kettering",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "medway",
+      "city": "Medway",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "new-carlisle",
+      "city": "New Carlisle",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/oh/new-carlisle",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "phillipsburg-oh",
+      "city": "Phillipsburg",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "piqua",
+      "city": "Piqua",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/oh/piqua",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "springfield-oh",
+      "city": "Springfield",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "spring-valley-oh",
+      "city": "Spring Valley",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "stow-oh",
+      "city": "Stow",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "tipp-city",
+      "city": "Tipp City",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "toledo",
+      "city": "Toledo",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "trotwood-oh",
+      "city": "Trotwood",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "troy",
+      "city": "Troy",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "vandalia",
+      "city": "Vandalia",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "west-milton",
+      "city": "West Milton",
+      "state": "OH",
+      "existingMarket": true,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "xenia-oh",
+      "city": "Xenia",
+      "state": "OH",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "broken-arrow-ok",
+      "city": "Broken Arrow",
+      "state": "OK",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/ok/broken-arrow",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "tulsa-ok",
+      "city": "Tulsa",
+      "state": "OK",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "north-sioux-city-sd",
+      "city": "North Sioux City",
+      "state": "SD",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "abernathy-tx",
+      "city": "Abernathy",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/abernathy",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "abilene-tx",
+      "city": "Abilene",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/abilene",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "alamo-tx",
+      "city": "Alamo",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "alton-tx",
+      "city": "Alton",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "amarillo-tx",
+      "city": "Amarillo",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/amarillo",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "borger-tx",
+      "city": "Borger",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/borger",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "bryan",
+      "city": "Bryan",
+      "state": "TX",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/bryan",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "burkburnett-tx",
+      "city": "Burkburnett",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/burkburnett",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "canyon-tx",
+      "city": "Canyon",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/canyon",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "college-station-tx",
+      "city": "College Station",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "copperas-cove-tx",
+      "city": "Copperas Cove",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/killeen-copperas-cove",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "denison-tx",
+      "city": "Denison",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/denison",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "donna-tx",
+      "city": "Donna",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "edinburg-tx",
+      "city": "Edinburg",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "grape-creek-tx",
+      "city": "Grape Creek",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "harlingen-tx",
+      "city": "Harlingen",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "huntsville-tx",
+      "city": "Huntsville",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/huntsville",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "iowa-park-tx",
+      "city": "Iowa Park",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/iowa-park",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "kempner-tx",
+      "city": "Kempner",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "killeen-tx",
+      "city": "Killeen",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "explicit-combined-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/killeen-copperas-cove",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "la-feria-tx",
+      "city": "La Feria",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "la-homa-tx",
+      "city": "La Homa",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lake-colorado-city-tx",
+      "city": "Lake Colorado City",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "laredo-tx",
+      "city": "Laredo",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/laredo",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lindale-tx",
+      "city": "Lindale",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "linn-tx",
+      "city": "Linn",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "littlefield-tx",
+      "city": "Littlefield",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/littlefield",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "lubbock-tx",
+      "city": "Lubbock",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/lubbock",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mcallen-tx",
+      "city": "McAllen",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "mission-tx",
+      "city": "Mission",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "nacogdoches-tx",
+      "city": "Nacogdoches",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/nacogdoches",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "olton-tx",
+      "city": "Olton",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "pampa-tx",
+      "city": "Pampa",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/pampa",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "pharr-tx",
+      "city": "Pharr",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "plainview-tx",
+      "city": "Plainview",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/plainview",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "san-angelo-tx",
+      "city": "San Angelo",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/san-angelo",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "san-juan-tx",
+      "city": "San Juan",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "shallowater-tx",
+      "city": "Shallowater",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "slaton-tx",
+      "city": "Slaton",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/slaton",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "tyler-tx",
+      "city": "Tyler",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/tyler",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "weslaco-tx",
+      "city": "Weslaco",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "whitehouse-tx",
+      "city": "Whitehouse",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/whitehouse",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wichita-falls-tx",
+      "city": "Wichita Falls",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/wichita-falls",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "wolfforth-tx",
+      "city": "Wolfforth",
+      "state": "TX",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/tx/wolfforth",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "chesapeake-va",
+      "city": "Chesapeake",
+      "state": "VA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/va/chesapeake",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "norfolk",
+      "city": "Norfolk",
+      "state": "VA",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/va/norfolk",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "virginia-beach-va",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/va/va-beach",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "beloit-wi",
+      "city": "Beloit",
+      "state": "WI",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/beloit",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "la-crosse",
+      "city": "La Crosse",
+      "state": "WI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/la-crosse",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "mount-pleasant-wi",
+      "city": "Mount Pleasant",
+      "state": "WI",
+      "existingMarket": false,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/mount-pleasant",
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "onalaska",
+      "city": "Onalaska",
+      "state": "WI",
+      "existingMarket": true,
+      "directoryEvidence": "named-directory-entry",
+      "url": "https://www.t-mobile.com/home-internet/fiber/city/wi/onalaska",
+      "retailerEligibility": "unverified",
+      "publication": "retain-existing"
+    },
+    {
+      "slug": "racine-wi",
+      "city": "Racine",
+      "state": "WI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    },
+    {
+      "slug": "raymond-wi",
+      "city": "Raymond",
+      "state": "WI",
+      "existingMarket": false,
+      "directoryEvidence": "not-matched-in-reviewed-list",
+      "url": null,
+      "retailerEligibility": "unverified",
+      "publication": "hold"
+    }
+  ]
+}
