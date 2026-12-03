@@ -1,0 +1,80 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { execFileSync } from "node:child_process";
+import vm from "node:vm";
+import ts from "typescript";
+
+const BASE = "d6da037abdb40f89ed69747ab0fe25a253a67532";
+const original = (path) => execFileSync("git", ["show", BASE + ":" + path], {encoding:"utf8"});
+const current = (path) => fs.readFileSync(path,"utf8");
+function load(source, imports = {}) {
+  const module = {exports:{}};
+  const js = ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+  vm.runInNewContext(js,{module,exports:module.exports,require:(name)=>{assert.ok(name in imports, name);return imports[name];}});
+  return module.exports;
+}
+const old = load(original("lib/city-data.ts"));
+const data = load(current("lib/city-data.ts"));
+const map = load(current("lib/canonical-map.ts"));
+const origMap = load(original("lib/canonical-map.ts"));
+const marketMap = (d,m) => Object.fromEntries(d.getAllCitiesWithStates().map(({city,state})=>[city+":"+state,m.getCanonicalCityPath(d.cityToSlug(city,state))]));
+const expected = marketMap(old,origMap);
+assert.equal(Object.keys(expected).length,234);
+assert.deepEqual(marketMap(data,map),expected);
+assert.equal(new Set(Object.values(expected)).size,234);
+assert.equal(Object.values(expected).filter(p=>p.startsWith("/metronet/")).length,42);
+assert.equal(data.getAllStateSlugs().length,14);
+const expanded = load(current("lib/city-data.ts").replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'));
+assert.equal(expanded.getAllCitySlugs().length,237);
+for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(expanded.cityToSlug(city,state),old.cityToSlug(city,state));
+for(const city of ["Austin","Richmond","Lafayette"]) assert.equal(expanded.cityToSlug(city,"Texas"),city.toLowerCase()+"-tx");
+const nextResponse={next:()=>({status:200}),redirect:(url,status)=>({status,location:url.pathname})};
+const middleware=load(current("middleware.ts"),{"next/server":{NextResponse:nextResponse},"./lib/canonical-map":map,"./lib/city-data":data}).middleware;
+const invoke=(path)=>middleware({nextUrl:{pathname:path,clone:()=>new URL("https://metroconet.com"+path)}});
+const aliases=Object.keys(map.COLLISION_REDIRECTS);
+const routes=[];
+for(const slug of [...data.getAllCitySlugs(),...aliases]) for(const family of ["city","metronet"]) {
+  const path="/"+family+"/"+slug;
+  const target=map.getCanonicalCityPath(map.resolveCollisionSlug(slug));
+  const res=invoke(path);
+  assert.equal(res.status,path===target?200:301,path);
+  if(path!==target){assert.equal(res.location,target);assert.equal(invoke(target).status,200);}
+  routes.push({path,target,status:res.status});
+}
+assert.equal(routes.length,474);
+assert.equal(routes.filter(r=>r.status===301).length,240);
+const unknown=["/city/not-a-real-market","/metronet/not-a-real-market","/city/lexington-ky","/metronet/lexington-ky","/city/constructor"];
+for(const path of unknown) assert.equal(invoke(path).status,200,"unknown must reach route-level 404");
+assert.equal(data.getStateForSlug("lexington-ky"),undefined);
+for(const slug of aliases) assert.ok(data.getStateForSlug(map.resolveCollisionSlug(slug)));
+const origPage=original("app/city/[slug]/page.tsx"), page=current("app/city/[slug]/page.tsx");
+const render=(s)=>s.slice(s.indexOf("  const abbr",s.indexOf("export default")));
+assert.equal(render(page),render(origPage),"commercial rendering changed");
+assert.equal(current("lib/canonical-map.ts"),original("lib/canonical-map.ts"));
+assert.equal(current("app/sitemap.ts"),original("app/sitemap.ts"));
+const sitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":data,"@/lib/canonical-map":map}).default();
+assert.equal(sitemap.length,259);
+assert.equal(new Set(sitemap.map(x=>x.url)).size,259);
+const paths=sitemap.map(x=>new URL(x.url).pathname);
+for(const target of Object.values(expected)) assert.ok(paths.includes(target),target);
+for(const r of routes.filter(r=>r.status===301)) assert.ok(!paths.includes(r.path),r.path);
+console.log("PASS: 234 stable markets; 3 expansion collision tests; 474 middleware routes; 259 canonical sitemap entries; unchanged commercial rendering");
+if(process.argv.includes("--http")){
+  const base="http://127.0.0.1:3000";
+  const check=async(r)=>{
+    const res=await fetch(base+r.path,{redirect:"manual",signal:AbortSignal.timeout(30000)});
+    assert.equal(res.status,r.status,r.path);
+    if(r.status===301){assert.equal(new URL(res.headers.get("location"),base).pathname,r.target);await res.arrayBuffer();}
+    else {
+      const html=await res.text();
+      assert.ok(html.includes('rel="canonical"') && html.includes('https://metroconet.com'+r.target),r.path+" canonical");
+      assert.ok(html.includes('data-testid="city-hero"') && html.includes('data-testid="city-plans-section"'),r.path+" conversion sections");
+      assert.ok(html.indexOf('data-testid="city-hero"')<html.indexOf('data-testid="city-plans-section"'),r.path+" hierarchy");
+    }
+  };
+  for(let i=0;i<routes.length;i+=8) await Promise.all(routes.slice(i,i+8).map(check));
+  for(const path of unknown){const r=await fetch(base+path,{redirect:"manual"});assert.equal(r.status,404,path);await r.arrayBuffer();}
+  const sm=await fetch(base+"/sitemap.xml");assert.equal(sm.status,200);const xml=await sm.text();assert.equal((xml.match(/<loc>/g)||[]).length,259);for(const {url} of sitemap) assert.ok(xml.includes("<loc>"+url+"</loc>"),url);
+  for(const path of ["/","/plans-pricing","/check-availability","/promotions","/metronet-state/texas"]){const res=await fetch(base+path);assert.equal(res.status,200,path);await res.arrayBuffer();}
+  console.log("PASS: all 474 HTTP routes, 5 invalid routes, 259 live sitemap URLs, 5 commercial smoke pages");
+}
