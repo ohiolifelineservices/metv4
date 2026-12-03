@@ -1,6 +1,6 @@
 {
   "purpose": "Second opt-in expansion cohort: local internet guides using historical ZIP evidence and attributed local context, not confirmed current Metronet retail markets.",
-  "batch": 1,
+  "batch": 2,
   "records": [
     {
       "slug": "huber-heights-oh",
@@ -251,6 +251,256 @@
       "slug": "northview-mi",
       "largestHistoricalPrimaryZipLocations": 837,
       "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "darien-il",
+      "largestHistoricalPrimaryZipLocations": 815,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "tulsa-ok",
+      "largestHistoricalPrimaryZipLocations": 798,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "new-prague-mn",
+      "largestHistoricalPrimaryZipLocations": 763,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "mccordsville-in",
+      "largestHistoricalPrimaryZipLocations": 716,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "trotwood-oh",
+      "largestHistoricalPrimaryZipLocations": 697,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "saline-mi",
+      "largestHistoricalPrimaryZipLocations": 689,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "piney-green-nc",
+      "largestHistoricalPrimaryZipLocations": 677,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "bunnell-fl",
+      "largestHistoricalPrimaryZipLocations": 674,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "mitchellville-ia",
+      "largestHistoricalPrimaryZipLocations": 647,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "bolingbrook-il",
+      "largestHistoricalPrimaryZipLocations": 646,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "empire-mn",
+      "largestHistoricalPrimaryZipLocations": 602,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "arvada-co",
+      "largestHistoricalPrimaryZipLocations": 599,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "jewell-junction-ia",
+      "largestHistoricalPrimaryZipLocations": 565,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "byron-center-mi",
+      "largestHistoricalPrimaryZipLocations": 494,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "peru-in",
+      "largestHistoricalPrimaryZipLocations": 464,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "west-chicago-il",
+      "largestHistoricalPrimaryZipLocations": 441,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "royal-oak-mi",
+      "largestHistoricalPrimaryZipLocations": 435,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "oronoco-mn",
+      "largestHistoricalPrimaryZipLocations": 432,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "black-hammock-fl",
+      "largestHistoricalPrimaryZipLocations": 420,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "silver-springs-shores-fl",
+      "largestHistoricalPrimaryZipLocations": 407,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "lindale-tx",
+      "largestHistoricalPrimaryZipLocations": 400,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "south-beloit-il",
+      "largestHistoricalPrimaryZipLocations": 396,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "somerset-in",
+      "largestHistoricalPrimaryZipLocations": 374,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "berkley-mi",
+      "largestHistoricalPrimaryZipLocations": 335,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "monticello-in",
+      "largestHistoricalPrimaryZipLocations": 335,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "raymond-ia",
+      "largestHistoricalPrimaryZipLocations": 332,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "silver-springs-fl",
+      "largestHistoricalPrimaryZipLocations": 324,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "comstock-northwest-mi",
+      "largestHistoricalPrimaryZipLocations": 316,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "ponchatoula-la",
+      "largestHistoricalPrimaryZipLocations": 315,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "long-lake-il",
+      "largestHistoricalPrimaryZipLocations": 312,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "ocoee-fl",
+      "largestHistoricalPrimaryZipLocations": 307,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "simpson-nc",
+      "largestHistoricalPrimaryZipLocations": 297,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "waukee-ia",
+      "largestHistoricalPrimaryZipLocations": 287,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "college-station-tx",
+      "largestHistoricalPrimaryZipLocations": 269,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "phillipsburg-oh",
+      "largestHistoricalPrimaryZipLocations": 254,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "maple-park-il",
+      "largestHistoricalPrimaryZipLocations": 252,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "centerville-oh",
+      "largestHistoricalPrimaryZipLocations": 217,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "cedar-falls-ia",
+      "largestHistoricalPrimaryZipLocations": 210,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "niles-mi",
+      "largestHistoricalPrimaryZipLocations": 203,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "on-top-of-the-world-fl",
+      "largestHistoricalPrimaryZipLocations": 194,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "dodge-center-mn",
+      "largestHistoricalPrimaryZipLocations": 183,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "brownstown-in",
+      "largestHistoricalPrimaryZipLocations": 179,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "caledonia-mi",
+      "largestHistoricalPrimaryZipLocations": 179,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "eagan-mn",
+      "largestHistoricalPrimaryZipLocations": 177,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "donna-tx",
+      "largestHistoricalPrimaryZipLocations": 159,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "kempner-tx",
+      "largestHistoricalPrimaryZipLocations": 159,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "new-smyrna-beach-fl",
+      "largestHistoricalPrimaryZipLocations": 159,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "north-sioux-city-sd",
+      "largestHistoricalPrimaryZipLocations": 159,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "oak-park-mi",
+      "largestHistoricalPrimaryZipLocations": 142,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "cicero-in",
+      "largestHistoricalPrimaryZipLocations": 135,
+      "evidenceTier": "primary-historical-ZIP"
     }
   ],
   "slugs": [
@@ -303,6 +553,56 @@
     "crystal-lakes-oh",
     "kent-oh",
     "minnetrista-mn",
-    "northview-mi"
+    "northview-mi",
+    "darien-il",
+    "tulsa-ok",
+    "new-prague-mn",
+    "mccordsville-in",
+    "trotwood-oh",
+    "saline-mi",
+    "piney-green-nc",
+    "bunnell-fl",
+    "mitchellville-ia",
+    "bolingbrook-il",
+    "empire-mn",
+    "arvada-co",
+    "jewell-junction-ia",
+    "byron-center-mi",
+    "peru-in",
+    "west-chicago-il",
+    "royal-oak-mi",
+    "oronoco-mn",
+    "black-hammock-fl",
+    "silver-springs-shores-fl",
+    "lindale-tx",
+    "south-beloit-il",
+    "somerset-in",
+    "berkley-mi",
+    "monticello-in",
+    "raymond-ia",
+    "silver-springs-fl",
+    "comstock-northwest-mi",
+    "ponchatoula-la",
+    "long-lake-il",
+    "ocoee-fl",
+    "simpson-nc",
+    "waukee-ia",
+    "college-station-tx",
+    "phillipsburg-oh",
+    "maple-park-il",
+    "centerville-oh",
+    "cedar-falls-ia",
+    "niles-mi",
+    "on-top-of-the-world-fl",
+    "dodge-center-mn",
+    "brownstown-in",
+    "caledonia-mi",
+    "eagan-mn",
+    "donna-tx",
+    "kempner-tx",
+    "new-smyrna-beach-fl",
+    "north-sioux-city-sd",
+    "oak-park-mi",
+    "cicero-in"
   ]
 }
