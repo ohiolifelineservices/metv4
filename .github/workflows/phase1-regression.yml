@@ -18,6 +18,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Inspect pinned local font package integrity
+        run: |
+          npm view @fontsource-variable/outfit@5.2.6 dist.integrity
+          npm view @fontsource-variable/manrope@5.2.6 dist.integrity
       - run: pnpm install --frozen-lockfile
       - name: Install isolated browser test tooling
         run: |
