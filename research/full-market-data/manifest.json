@@ -1,0 +1,43 @@
+{
+  "source": "Metroconet_523_Market_Research.jsonl",
+  "markets": 523,
+  "zipAssociations": 849,
+  "parts": [
+    {
+      "path": "research/full-market-data/part-01.jsonl",
+      "count": 77,
+      "characters": 348876
+    },
+    {
+      "path": "research/full-market-data/part-02.jsonl",
+      "count": 81,
+      "characters": 348335
+    },
+    {
+      "path": "research/full-market-data/part-03.jsonl",
+      "count": 80,
+      "characters": 349227
+    },
+    {
+      "path": "research/full-market-data/part-04.jsonl",
+      "count": 92,
+      "characters": 349970
+    },
+    {
+      "path": "research/full-market-data/part-05.jsonl",
+      "count": 96,
+      "characters": 347184
+    },
+    {
+      "path": "research/full-market-data/part-06.jsonl",
+      "count": 76,
+      "characters": 348123
+    },
+    {
+      "path": "research/full-market-data/part-07.jsonl",
+      "count": 21,
+      "characters": 101460
+    }
+  ],
+  "publication": "research only; archived claims must be reviewed"
+}
