@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { MarketResearchSection } from "@/components/market-research-section"
 import { PlanCards } from "@/components/plan-cards"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { SectionHeading } from "@/components/section-heading"
@@ -179,6 +180,8 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
           </div>
         </div>
       </section>
+
+      <MarketResearchSection slug={slug} />
 
       {nearby.length > 0 && (
         <section className="py-14 border-t border-white/5" data-testid="city-nearby-markets">
