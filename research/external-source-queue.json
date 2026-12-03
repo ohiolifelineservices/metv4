@@ -1,0 +1,2972 @@
+{
+  "source": "Full market archive, external references deduplicated by exact URL. Unreviewed claims are not approved for rendering.",
+  "references": [
+    {
+      "url": "https://glendaleaz.new.swagit.com/videos/376268",
+      "title": "Glendale City Council — February 24, 2026 agenda",
+      "sourceType": "municipal_public_facility_fiber_agenda",
+      "published": "2026-02-24",
+      "marketKeys": [
+        "glendale-az"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://glendaleaz.new.swagit.com/videos/403890",
+      "title": "Glendale City Council — October 13, 2026 agenda",
+      "sourceType": "municipal_network_sharing_agenda",
+      "published": "2026-10-13",
+      "marketKeys": [
+        "glendale-az"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.phoenix.gov/administration/departments/communications/public-notice-tax-fee-changes.html",
+      "title": "City of Phoenix — Public Notice: Network Infrastructure Services licensing",
+      "sourceType": "municipal_ftth_license_proposal",
+      "published": "2024-12",
+      "marketKeys": [
+        "phoenix-az"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.arvadaco.gov/429/Internet-and-Cable",
+      "title": "City of Arvada — Internet and Cable FAQ",
+      "sourceType": "municipal_fiber_policy_faq",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "arvada-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.arvadaco.gov/1534/Annual-Action-Plan-for-2026",
+      "title": "City of Arvada — Annual Action Plan for 2026",
+      "sourceType": "municipal_private_broadband_project",
+      "published": "2026",
+      "marketKeys": [
+        "arvada-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://gazette.com/2025/08/10/annexations-across-northeast-colorado-springs-expand-the-city-into-enclaves/",
+      "title": "Colorado Springs Gazette — annexations and Cimarron Hills geography",
+      "sourceType": "independent_local_government_reporting",
+      "published": "2025",
+      "marketKeys": [
+        "cimarron-hills-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.koaa.com/news/covering-colorado/construction-begins-on-100-percent-fiber-optic-network-in-colorado-springs",
+      "title": "KOAA — Metronet construction begins in Colorado Springs",
+      "sourceType": "regional_build_reporting",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "cimarron-hills-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.csu.org/current-projects/fiber-network",
+      "title": "Colorado Springs Utilities — Fiber Network",
+      "sourceType": "official_utility",
+      "published": "2026-10",
+      "marketKeys": [
+        "colorado-springs-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.csu.org/blog/fiber-network-for-the-future",
+      "title": "Colorado Springs Utilities — Building a fiber network for the future",
+      "sourceType": "official_utility",
+      "published": "2026-10-21",
+      "marketKeys": [
+        "colorado-springs-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.rmpbs.org/news/business-economy/colorado-springs-fiber-network",
+      "title": "Rocky Mountain PBS — fiber construction across the city",
+      "sourceType": "local_reporting",
+      "published": "2025-09-19",
+      "marketKeys": [
+        "colorado-springs-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://our.westminsterco.gov/fiberinstallation",
+      "title": "City of Westminster — Fiber installation and project map",
+      "sourceType": "municipal_live_utility_permit_map",
+      "published": "2026",
+      "marketKeys": [
+        "westminster-co"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://beta.seminolecountyfl.gov/departments-services/county-managers-office/broadband",
+      "title": "Seminole County — Broadband assessment and digital access",
+      "sourceType": "county_assessment_identifying_city_gaps",
+      "published": "Historical municipal or provider record",
+      "marketKeys": [
+        "altamonte-springs-fl",
+        "casselberry-fl",
+        "wekiwa-springs-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://theapopkachief.com/rock-springs-ridge-hoa-weighs-legal-action-over-fiber-installation-damage/",
+      "title": "The Apopka Chief: Rock Springs Ridge fiber installation report",
+      "sourceType": "independent_local_reporting",
+      "published": "2025",
+      "marketKeys": [
+        "apopka-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.visitflagler.com/economic-development/site-selectors/utilities/",
+      "title": "Flagler County Economic Development — Utilities and Fiber Internet Providers",
+      "sourceType": "county_provider_development_directory",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "bunnell-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.observerlocalnews.com/news/2025/oct/29/wire-3-completes-construction-in-volusia-county/",
+      "title": "Observer Local News — Wire 3 completes initial Volusia County construction",
+      "sourceType": "independent_local_competitor_reporting",
+      "published": "October 2025",
+      "marketKeys": [
+        "daytona-beach-fl",
+        "south-daytona-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/goldenrod-fl/",
+      "title": "Broadband Map — Goldenrod reported fiber providers",
+      "sourceType": "independent_fcc_place_comparison",
+      "published": "2026",
+      "marketKeys": [
+        "goldenrod-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/horizon-west-fl/",
+      "title": "Broadband Map — Horizon West fiber and cable comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "horizon-west-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.census.gov/quickfacts/fact/table/horizonwestcdpflorida/INT100224",
+      "title": "Census QuickFacts — Horizon West broadband subscriptions",
+      "sourceType": "official_census_place_data",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "horizon-west-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandtrail.com/internet/florida/liberty-triangle/",
+      "title": "Broadband Trail — Liberty Triangle, Marion County provider comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "October 2026",
+      "marketKeys": [
+        "liberty-triangle-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.marionfl.org/our-county/marion-county-broadband-initiative",
+      "title": "Marion County — Broadband Initiative and awarded fiber expansions",
+      "sourceType": "county_broadband_grant_and_competing_build",
+      "published": "Historical municipal or provider record",
+      "marketKeys": [
+        "marion-oaks-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.ocalafl.gov/government/city-departments-i-z/ocala-fiber-network/",
+      "title": "City of Ocala — Ocala Fiber Network",
+      "sourceType": "municipal_competing_network",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "ocala-fl",
+        "silver-springs-shores-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://stories.opengov.com/ormondbeachfl/published/DyH6WV8Uv",
+      "title": "City of Ormond Beach: MetroNet installation FAQ",
+      "sourceType": "municipal_fiber_faq",
+      "published": "Municipal construction guidance",
+      "marketKeys": [
+        "ormond-beach-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.palmcoast.gov/Newsroom/Home/Details/metro-net-to-make-palm-coast-certified-gigabit-city",
+      "title": "City of Palm Coast — Metronet gigabit city project",
+      "sourceType": "municipal_record",
+      "published": "2021-12",
+      "marketKeys": [
+        "palm-coast-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://agendas.palmcoastgov.com/meetings/2023/4/123_A_City_Council_Workshop_23-04-11.pdf",
+      "title": "City of Palm Coast — fiber corridor council workshop",
+      "sourceType": "municipal_record",
+      "published": "2023-04",
+      "marketKeys": [
+        "palm-coast-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.clickorlando.com/news/local/2023/06/26/att-expands-home-internet-access-into-pine-hills-in-effort-to-close-digital-gap/",
+      "title": "ClickOrlando — AT&T expands home internet access into Pine Hills",
+      "sourceType": "verified_external_local_record",
+      "published": "2023-06-26",
+      "marketKeys": [
+        "pine-hills-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2023-10-9-metronet-launches-ultra-fast-speeds-in-port-orange-residents-now-eligible-for-service",
+      "title": "Port Orange initial service announcement",
+      "sourceType": "provider_announcement",
+      "published": "See source",
+      "marketKeys": [
+        "port-orange-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://tallahasseereports.com/2019/10/23/metronet-to-develop-fiber-optic-network-in-tallahassee/",
+      "title": "Tallahassee Reports: MetroNet to Develop Fiber Optic Network",
+      "sourceType": "local_reporting",
+      "published": "2019-10-23",
+      "marketKeys": [
+        "tallahassee-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/wekiwa-springs-fl/",
+      "title": "Broadband Map — Wekiwa Springs",
+      "sourceType": "independent_fcc_city_comparison",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "wekiwa-springs-fl"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms2.revize.com/revize/altoona/Government/agendas_minutes/planning%20and%20zoning/2025/PZ%20Packet%2003.25.2025.pdf?t=202506251003190",
+      "title": "City of Altoona March 2025 planning packet",
+      "sourceType": "municipal_utility_records",
+      "published": "See source",
+      "marketKeys": [
+        "altoona-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://vault.amesnews.net/gov/city/CouncilPackets/2020/011420CouncilAgenda/22.pdf",
+      "title": "Ames City Council January 2020 action form",
+      "sourceType": "municipal_agenda",
+      "published": "See source",
+      "marketKeys": [
+        "ames-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.ankenyiowa.gov/282/MetroNet",
+      "title": "City of Ankeny — MetroNet project information",
+      "sourceType": "municipal_record",
+      "published": "undated",
+      "marketKeys": [
+        "ankeny-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms8.revize.com/revize/bettendorfia/Administration/Council%20Packets/060325.pdf",
+      "title": "City of Bettendorf — June 2025 Council Packet",
+      "sourceType": "municipal_record",
+      "published": "2025-06",
+      "marketKeys": [
+        "bettendorf-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.carlisleiowa.org/1199/Utility-StartEnd-Service",
+      "title": "City of Carlisle — Utility start/end service and internet listing",
+      "sourceType": "municipal_local_provider_directory",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "carlisle-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cfu.net/",
+      "title": "Cedar Falls Utilities — About the municipal broadband network",
+      "sourceType": "municipal_fiber_utility_profile",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "cedar-falls-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cfu.net/community/newsletter/may-2025-cfu-completes-96-square-mile-broadband-expansion-to-bring-high-speed-internet-to-rural-residents",
+      "title": "CFU — Rural fiber expansion update",
+      "sourceType": "municipal_fiber_expansion_report",
+      "published": "2025-05",
+      "marketKeys": [
+        "cedar-falls-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.axios.com/local/des-moines/2023/10/11/clive-internet-island-access-mediacom-metronet-tmobile",
+      "title": "Axios Des Moines: Clive internet access",
+      "sourceType": "local_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "clive-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.coralville.org/946/Fiber-to-Home-Internet",
+      "title": "City of Coralville fiber-to-home project information",
+      "sourceType": "municipal_competing_fiber",
+      "published": "See source",
+      "marketKeys": [
+        "coralville-ia",
+        "iowa-city-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://fiber.google.com/cities/councilbluffs/",
+      "title": "Google Fiber — Council Bluffs construction and local service",
+      "sourceType": "provider_city_specific_build",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "council-bluffs-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://councilbluffs.novusagenda.com/AgendaPublic/CoverSheet.aspx?ItemID=7020&MeetingID=667",
+      "title": "Council Bluffs — 2024 public right-of-way license agenda",
+      "sourceType": "municipal_right_of_way_agenda",
+      "published": "2024",
+      "marketKeys": [
+        "council-bluffs-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.kwqc.com/2022/12/29/fully-wired-quad-cities-embraces-fiber-optic-speeds/",
+      "title": "KWQC: Fully wired—Quad-Cities embraces fiber-optic speeds",
+      "sourceType": "local_reporting",
+      "published": "2022-12-29",
+      "marketKeys": [
+        "davenport-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businessrecord.com/metronet-completes-fiber-optic-build-in-des-moines/",
+      "title": "Business Record: Metronet completes fiber-optic build in Des Moines",
+      "sourceType": "local_reporting",
+      "published": "2025-02-20",
+      "marketKeys": [
+        "des-moines-ia",
+        "norwalk-ia",
+        "waukee-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mediacomcable.com/news/multi-gig-and-symmetrical-speed-upgrades-in-des-moines-and-cedar-rapids-iowa",
+      "title": "Mediacom: Multi-Gig and Symmetrical Speed Upgrades in Des Moines",
+      "sourceType": "provider_announcement",
+      "published": "2025-10-21",
+      "marketKeys": [
+        "des-moines-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.evansdale.lib.ia.us/online-resources/local-info",
+      "title": "Evansdale Public Library — Local Information and Internet Providers",
+      "sourceType": "local_public_library_directory",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "evansdale-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.grimesiowa.gov/230/Services-Directory",
+      "title": "City of Grimes utility and services directory",
+      "sourceType": "municipal_service_directory",
+      "published": "See source",
+      "marketKeys": [
+        "grimes-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityofjohnston.com/582/Property-Easements-and-Public-Right-of-W",
+      "title": "City of Johnston property easement guidance",
+      "sourceType": "municipal_easement_guidance",
+      "published": "See source",
+      "marketKeys": [
+        "johnston-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.leclaireiowa.gov/374/Metronet",
+      "title": "City of Le Claire: Metronet utility listing",
+      "sourceType": "municipal_provider_directory",
+      "published": "Current municipal utility directory",
+      "marketKeys": [
+        "le-claire-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.1230kfjb.com/2024/07/01/internet-providers-adding-fiber-in-marshalltown/",
+      "title": "KFJB — Marshalltown internet providers adding fiber",
+      "sourceType": "independent_local_multiple_fiber_builds",
+      "published": "July 2024",
+      "marketKeys": [
+        "marshalltown-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://northiowanow.com/2026/04/22/update-mason-city-internet-outage-restoration-delayed-following-fiber-cut/",
+      "title": "NorthIowaNow — Mason City fiber-cut restoration update",
+      "sourceType": "independent_local_infrastructure_incident",
+      "published": "April 2026",
+      "marketKeys": [
+        "mason-city-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/iowa/polk/infrastructure/broadband",
+      "title": "MyTownView — Polk County broadband by municipality",
+      "sourceType": "regional_or_independent_record",
+      "published": "2026",
+      "marketKeys": [
+        "mitchellville-ia",
+        "polk-city-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityofnevadaiowa.org/community-news/focus-on-housing-feature-oak-park-estates/",
+      "title": "City of Nevada — Oak Park Estates development feature",
+      "sourceType": "municipal_housing_development_fiber_context",
+      "published": "2025",
+      "marketKeys": [
+        "nevada-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.pleasanthilliowa.org/405/Internet",
+      "title": "Pleasant Hill municipal internet provider directory",
+      "sourceType": "municipal_competitor_directory",
+      "published": "Current city resource directory",
+      "marketKeys": [
+        "pleasant-hill-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/raymond-ia/",
+      "title": "Broadband Map — Raymond, Iowa fiber-provider comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "raymond-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://dom.iowa.gov/broadband",
+      "title": "Iowa Department of Management — Broadband",
+      "sourceType": "state_broadband_resource",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "raymond-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.ktiv.com/2024/03/14/progress-new-fiber-optic-internet-service-is-halfway-completed-sioux-city/",
+      "title": "KTIV — Sioux City Metronet network construction progress",
+      "sourceType": "local_reporting",
+      "published": "2024-03-14",
+      "marketKeys": [
+        "sioux-city-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://urbandale.org/939/Press-Release---2020",
+      "title": "City of Urbandale — 2020 Council/Metronet agreement",
+      "sourceType": "municipal_record",
+      "published": "2020",
+      "marketKeys": [
+        "urbandale-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.urbandale.org/1000/2020-Council-Recap",
+      "title": "City of Urbandale — 2020 Council Recap",
+      "sourceType": "municipal_record",
+      "published": "2020",
+      "marketKeys": [
+        "urbandale-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://waterloofiber.com/about/history/",
+      "title": "Waterloo Fiber — project history",
+      "sourceType": "municipal_provider",
+      "published": "undated",
+      "marketKeys": [
+        "waterloo-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.streetinsider.com/Business+Wire/Metronet+Completes+Fiber-Optic+Construction+in+Waterloo/24406490.html",
+      "title": "Metronet — Waterloo construction completion announcement",
+      "sourceType": "provider_announcement",
+      "published": "2025-02-26",
+      "marketKeys": [
+        "waterloo-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wdm.iowa.gov/Home/Components/News/News/6579/397",
+      "title": "City of West Des Moines: open-access conduit project announcement",
+      "sourceType": "municipal_open_access_infrastructure",
+      "published": "July 2, 2020",
+      "marketKeys": [
+        "west-des-moines-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://windsorheights.org/562/Read-City-Council-Recaps",
+      "title": "Windsor Heights: 2026 City Council Recaps",
+      "sourceType": "municipal_fiber_licensing",
+      "published": "October 6 and August 17, 2026",
+      "marketKeys": [
+        "windsor-heights-ia"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://aurora-il.legistar.com/LegislationDetail.aspx?FullText=1&GUID=B876C883-6A18-4037-AF09-59F3E5F99F87&ID=8194182&Options=&Search=",
+      "title": "Aurora, Illinois: legislative file 26-0496",
+      "sourceType": "municipal_facility_application",
+      "published": "2026",
+      "marketKeys": [
+        "aurora-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5349/Cob/cf62deff-d9e5-4035-86ec-394ca20325bd/Aug_22__2017.pdf?disposition=inline",
+      "title": "Batavia resolution 17-94-R",
+      "sourceType": "municipal_resolution",
+      "published": "See source",
+      "marketKeys": [
+        "batavia-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wglt.org/local-news/2026-08-12/scattered-internet-outages-reported-in-bloomington-normal",
+      "title": "WGLT — Bloomington-Normal internet outages resolved",
+      "sourceType": "local_reporting",
+      "published": "2026-08-12",
+      "marketKeys": [
+        "bloomington-il",
+        "normal-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://imegcorp.com/project/central-illinois-regional-broadband-network/",
+      "title": "IMEG — Central Illinois Regional Broadband Network",
+      "sourceType": "regional_infrastructure",
+      "published": "undated",
+      "marketKeys": [
+        "bloomington-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.bolingbrook.gov/utilities",
+      "title": "Village of Bolingbrook: utility and fiber construction information",
+      "sourceType": "municipal_competing_utility_notices",
+      "published": "Current municipal utilities resource",
+      "marketKeys": [
+        "bolingbrook-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://camptonhills.illinois.gov/village-of-campton-hills-building-zoning/permit-applications/",
+      "title": "Village of Campton Hills — right-of-way permit applications",
+      "sourceType": "municipal_right_of_way_permitting",
+      "published": "Current",
+      "marketKeys": [
+        "campton-hills-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://codelibrary.amlegal.com/codes/camptonhillsil/latest/camptonhills_il/0-0-0-5722",
+      "title": "Campton Hills municipal code — communications facilities",
+      "sourceType": "municipal_telecom_code",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "campton-hills-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/carbon-cliff-il/",
+      "title": "Broadband Map — Carbon Cliff fiber and other local networks",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "October 2026",
+      "marketKeys": [
+        "carbon-cliff-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cville.org/612/Fiber-Optic-Internet",
+      "title": "Village of Carpentersville: Fiber Optic Internet project maps",
+      "sourceType": "municipal_competitor_progress_maps",
+      "published": "Municipal construction project list",
+      "marketKeys": [
+        "carpentersville-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.colonail.com/utilities",
+      "title": "City of Colona — Utilities directory",
+      "sourceType": "municipal_utility_directory",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "colona-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cortlandil.org/index.asp?SEC=EBF176A3-245E-4C51-B80C-7BEAC9144B3B",
+      "title": "Town of Cortland — Utilities",
+      "sourceType": "town_government_provider_directory",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "cortland-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://darien.il.us/reference-desk/news/fiber-optic-internet-to-darien/",
+      "title": "City of Darien — Fiber Optic Internet to Darien",
+      "sourceType": "verified_external_local_record",
+      "published": "2025-11-13",
+      "marketKeys": [
+        "darien-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityofdekalb.com/1546/2025-Resolutions",
+      "title": "City of DeKalb 2025 resolution list",
+      "sourceType": "municipal_franchise_change",
+      "published": "See source",
+      "marketKeys": [
+        "dekalb-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.downers.us/pressroom-preview%26prrid%3D301",
+      "title": "Village of Downers Grove — Installation of Fiber-Optic Internet Network Begins Soon",
+      "sourceType": "verified_external_local_record",
+      "published": "2025-05",
+      "marketKeys": [
+        "downers-grove-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cablinginstall.com/design-install/article/14234402/metronet-begins-fiber-installation-for-east-moline-il",
+      "title": "Cabling Installation & Maintenance: East Moline fiber installations",
+      "sourceType": "industry_rollout_report",
+      "published": "February 22, 2022",
+      "marketKeys": [
+        "east-moline-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.maltaillinois.com/elburn-approves-agreement-with-metronet-for-fiber-optics/",
+      "title": "Malta Illinois local-news archive — Elburn fiber agreement",
+      "sourceType": "local_village_agreement_reporting",
+      "published": "2020",
+      "marketKeys": [
+        "elburn-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.geneva.il.us/CivicAlerts.aspx?AID=1989&ARC=7085",
+      "title": "City of Geneva — Metronet franchise and fiber installation",
+      "sourceType": "municipal_record",
+      "published": "2021",
+      "marketKeys": [
+        "geneva-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.geneva.il.us/Blog.aspx?ARC=775&IID=228",
+      "title": "City of Geneva — Network nearing completion",
+      "sourceType": "municipal_update",
+      "published": "2019",
+      "marketKeys": [
+        "geneva-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.genoa-il.com/1505/Licenses-and-Building-Permits",
+      "title": "City of Genoa — licenses and building permits",
+      "sourceType": "municipal_local_permitting",
+      "published": "Current",
+      "marketKeys": [
+        "genoa-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/genoa-il/",
+      "title": "Broadband Map — Genoa network comparison",
+      "sourceType": "independent_fcc_city_comparison",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "genoa-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/hampton-il/",
+      "title": "Broadband Map — Hampton, Illinois fiber providers",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "hampton-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.joliet.gov/Our-City/Residents/Frequently-Asked-Questions",
+      "title": "City of Joliet — Residents’ FAQs and fiber construction map",
+      "sourceType": "municipal_public_fiber_construction_resource",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "joliet-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.leroy.org/residents/utility-info/metronet-faq",
+      "title": "City of Le Roy — Metronet FAQ",
+      "sourceType": "municipal_fiber_project_faq",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "le-roy-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityoflovespark.com/wp-content/uploads/2024/04/Loves-Park-Communication-Presentation-Metronet.pdf",
+      "title": "City of Loves Park construction presentation",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "loves-park-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.yahoo.com/news/metronet-fiber-optic-internet-now-144501103.html",
+      "title": "Rockford-area reporting — Metronet service launches in Machesney Park",
+      "sourceType": "local_reporting",
+      "published": "2024-10-31",
+      "marketKeys": [
+        "machesney-park-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://iconnect.bistateonline.org/economic-development/ceds-comprehensive-economic-development-strategy",
+      "title": "Bi-State Regional Commission — 2026 Comprehensive Economic Development Strategy",
+      "sourceType": "regional_development_strategy",
+      "published": "2026",
+      "marketKeys": [
+        "milan-il",
+        "silvis-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.moline.il.us/CivicAlerts.aspx?AID=2772",
+      "title": "City of Moline network-completion announcement",
+      "sourceType": "municipal_completion",
+      "published": "See source",
+      "marketKeys": [
+        "moline-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.montgomeryil.org/CivicAlerts.aspx?AID=591&ARC=1004",
+      "title": "Village of Montgomery construction notice",
+      "sourceType": "municipal_notice",
+      "published": "See source",
+      "marketKeys": [
+        "montgomery-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.naperville.il.us/617/Fiber-Installation",
+      "title": "City of Naperville — Fiber Installation",
+      "sourceType": "verified_external_local_record",
+      "published": "2026",
+      "marketKeys": [
+        "naperville-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wjbc.com/2016/08/16/normal-gives-thumbs-up-to-metronet-franchise-agreement/",
+      "title": "WJBC — Normal approves Metronet franchise agreement",
+      "sourceType": "local_reporting",
+      "published": "2016-08-16",
+      "marketKeys": [
+        "normal-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://northaurora.org/wp-content/uploads/2024/11/24-11-18-COW-Packet.pdf",
+      "title": "North Aurora committee-of-the-whole packet",
+      "sourceType": "municipal_franchise",
+      "published": "See source",
+      "marketKeys": [
+        "north-aurora-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.oswegoil.org/residents/for-new-residents/utility-information",
+      "title": "Village of Oswego utility information",
+      "sourceType": "municipal_utility_directory",
+      "published": "See source",
+      "marketKeys": [
+        "oswego-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://d3n9y02raazwpg.cloudfront.net/plainfieldil/fa5fc7cc-1e2c-11f1-bb28-005056a89546-e16e2a31-1409-459b-9138-1a01d747913e-1773349411.pdf",
+      "title": "Plainfield Village Board telecom franchise packet",
+      "sourceType": "municipal_franchise_competition",
+      "published": "See source",
+      "marketKeys": [
+        "plainfield-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityofplanoil.com/270/What-is-that-phone-number",
+      "title": "City of Plano — community utilities telephone directory",
+      "sourceType": "municipal_provider_directory",
+      "published": "Current",
+      "marketKeys": [
+        "plano-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.planocommerce.org/business_category/internet/",
+      "title": "Plano Area Chamber — internet business directory",
+      "sourceType": "local_business_directory",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "plano-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.rockrivercurrent.com/2025/01/rockford-fibercity-rollout-is-about-40-complete-heres-what-to-know-about-the-internet-initiative/",
+      "title": "Rock River Current — Rockford FiberCity rollout update",
+      "sourceType": "verified_external_local_record",
+      "published": "2025-01",
+      "marketKeys": [
+        "rockford-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.rigov.org/DocumentCenter/View/20209/2025-2029-Consolidated-Plan--Final?bidId=",
+      "title": "City of Rock Island 2025–2029 consolidated plan",
+      "sourceType": "municipal_planning",
+      "published": "See source",
+      "marketKeys": [
+        "rock-island-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://roscoenews.com/public-works-projects-coming-to-village-of-rockton/",
+      "title": "Roscoe News — Rockton road and utility construction rules",
+      "sourceType": "independent_local_public_works_reporting",
+      "published": "2025",
+      "marketKeys": [
+        "rockton-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://romeoville.org/m/newsflash/Archive/Item/505?arcId=1297",
+      "title": "Village of Romeoville Metronet construction FAQ",
+      "sourceType": "municipal_construction_faq",
+      "published": "See source",
+      "marketKeys": [
+        "romeoville-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://meetings.municode.com/adaHtmlDocument/index?cc=ROSCOEIL&ip=False&me=69ed92e29007493baa46adb5f9e919be",
+      "title": "Village of Roscoe — September 2025 board agenda and agreements",
+      "sourceType": "village_multiple_provider_agreements",
+      "published": "September 2025",
+      "marketKeys": [
+        "roscoe-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.roundlakeil.gov/newsview.aspx?nid=6138",
+      "title": "Village of Round Lake Metronet construction notice",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "round-lake-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://meetings.municode.com/adaHtmlDocument/index?cc=SANDWICHIL&ip=True&me=733e2cfcc10e43da901749778cc49377",
+      "title": "City of Sandwich — Committee-of-the-Whole, November 2024",
+      "sourceType": "municipal_franchise_video_distinction",
+      "published": "November 2024",
+      "marketKeys": [
+        "sandwich-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms3.revize.com/revize/dundee/Documents/Government/Agenda%20%26%20MInutes/2025/02-17-25_Agenda%20PACKET.2.pdf",
+      "title": "West Dundee village telecom agreement packet",
+      "sourceType": "regional_municipal_document",
+      "published": "See source",
+      "marketKeys": [
+        "south-elgin-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.stcharlesil.gov/Government/Meetings/Committee-of-the-Whole-02-17-2026/Agenda",
+      "title": "City of St. Charles — February 2026 Committee agenda",
+      "sourceType": "municipal_record",
+      "published": "2026-02-17",
+      "marketKeys": [
+        "st-charles-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.stcharlesil.gov/Government/Meetings/City-Council-Meeting-03-16-2026/Agenda",
+      "title": "City of St. Charles — March 2026 Council agenda",
+      "sourceType": "municipal_record",
+      "published": "2026-03-16",
+      "marketKeys": [
+        "st-charles-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.sugargroveil.gov/metronet-inc-franchise-approved",
+      "title": "Village of Sugar Grove Metronet franchise notice",
+      "sourceType": "municipal_franchise",
+      "published": "See source",
+      "marketKeys": [
+        "sugar-grove-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityofsycamore.com/289/Construction-Notices",
+      "title": "City of Sycamore: construction notices and external utility coordination",
+      "sourceType": "municipal_utility_coordination",
+      "published": "Current municipal engineering updates",
+      "marketKeys": [
+        "sycamore-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://westchicago.org/news-archive-2026/business-community-update-summer-2026/",
+      "title": "City of West Chicago — Business Community Update (Summer 2026)",
+      "sourceType": "verified_external_local_record",
+      "published": "2026-07-17",
+      "marketKeys": [
+        "west-chicago-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/illinois/kane/west-dundee/meetings/62-village-board-2026-04-06",
+      "title": "West Dundee Village Board — April 2026 meeting coverage",
+      "sourceType": "local_public_meeting_coverage",
+      "published": "April 2026",
+      "marketKeys": [
+        "west-dundee-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://patch.com/illinois/yorkville/construction-new-fiber-optic-network-starts-soon-yorkville",
+      "title": "Yorkville Patch — New fiber network construction",
+      "sourceType": "local_news_network_history",
+      "published": "2019",
+      "marketKeys": [
+        "yorkville-il"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20220321005382/en/Bargersville-IN-to-Become-Certified-Gigabit-City",
+      "title": "Metronet announcement — Bargersville certified gigabit city project",
+      "sourceType": "provider_market_specific_buildout",
+      "published": "March 2022",
+      "marketKeys": [
+        "bargersville-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.carmel.in.gov/government/departments-services/engineering/right-of-way-information",
+      "title": "City of Carmel: Right-of-Way Information",
+      "sourceType": "municipal_guidance",
+      "published": "undated",
+      "marketKeys": [
+        "carmel-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://news.cision.com/metronet-inc-/r/metronet-launches-1-gigabit-internet-service-in-19-cities-and-rural-communities-across-indiana%2Cc9653371",
+      "title": "Metronet — 19-city Indiana gigabit network announcement",
+      "sourceType": "specific_historical_network_announcement",
+      "published": "2014",
+      "marketKeys": [
+        "connersville-in",
+        "madison-in",
+        "new-castle-in",
+        "new-whiteland-in",
+        "north-vernon-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://crawfordsville.in.gov/300/Utility-Providers",
+      "title": "City of Crawfordsville — official Internet / Fiber / Telephone utility directory",
+      "sourceType": "official_city_provider_directory",
+      "published": "Current",
+      "marketKeys": [
+        "crawfordsville-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://dccm.com/wp-content/uploads/2026/03/20260212-Elwood-Water-System-Improvements-Project_Bid-Set-Copy.pdf",
+      "title": "Elwood water-system improvements — utility coordination plan",
+      "sourceType": "local_public_works_utility_coordination",
+      "published": "2026",
+      "marketKeys": [
+        "elwood-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/elwood-in/",
+      "title": "Broadband Map — Elwood comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "elwood-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://fishersin.gov/wp-content/uploads/2023/12/Fishers-construction-FAQ.pdf",
+      "title": "City of Fishers — Construction FAQ",
+      "sourceType": "municipal_resource",
+      "published": "2019",
+      "marketKeys": [
+        "fishers-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.franklin.in.gov/egov/documents/1621347579_71246.pdf",
+      "title": "City of Franklin — Board of Public Works Metronet agreement",
+      "sourceType": "municipal_telecom_contract",
+      "published": "2021",
+      "marketKeys": [
+        "franklin-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://franklinisp.net/",
+      "title": "Internet Communications Inc. — Franklin-based ISP",
+      "sourceType": "local_competitor_provider",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "franklin-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2022-12-27-metronet-connects-granger-and-lawrence-to-symmetrical-multi-gigabit-speeds",
+      "title": "Metronet announcement on Granger and Lawrence",
+      "sourceType": "provider_announcement",
+      "published": "See source",
+      "marketKeys": [
+        "granger-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20220728005364/en/Greencastle-Certified-Gigabit-City-as-Metronet-Ultra-High-Speed-Fiber-Optic-Network-Expands",
+      "title": "Metronet — Greencastle Certified Gigabit City as network expands",
+      "sourceType": "verified_external_local_record",
+      "published": "2022-07-28",
+      "marketKeys": [
+        "greencastle-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wglt.org/science-and-technology/2016-01-11/metronet-past-shows-problems",
+      "title": "WGLT reporting on Greenwood construction oversight",
+      "sourceType": "local_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "greenwood-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.huntington-chamber.com/member/metronet/",
+      "title": "Huntington County Chamber — MetroNet",
+      "sourceType": "verified_external_local_record",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "huntington-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://readthereporter.com/metronet-debuts-symmetrical-multi-gigabit-internet-service-in-noblesville-northeast-indy/",
+      "title": "Hamilton County Reporter: Metronet debuts symmetrical multi-gigabit service in Noblesville and northeast Indianapolis",
+      "sourceType": "local_reporting",
+      "published": "2023-03-01",
+      "marketKeys": [
+        "indianapolis-in",
+        "noblesville-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://markets.chroniclejournal.com/thepilotnews/article/bizwire-2025-6-23-metronet-lights-up-kokomo-with-100-fiber-optic-internet",
+      "title": "Metronet June 2025 Kokomo announcement",
+      "sourceType": "provider_announcement",
+      "published": "See source",
+      "marketKeys": [
+        "kokomo-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.lafayette.in.gov/Calendar.aspx?EID=4611&calType=0&day=1&month=9&year=2025",
+      "title": "Lafayette public works construction calendar",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "lafayette-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityoflawrence.org/sites/default/files/documents/Lawrence%20Construction%20FAQ.pdf",
+      "title": "City of Lawrence Metronet construction FAQ",
+      "sourceType": "municipal_faq",
+      "published": "See source",
+      "marketKeys": [
+        "lawrence-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://lebanon.in.gov/wp-content/uploads/2020/09/Fordice-Road-Final-Report.pdf",
+      "title": "City of Lebanon — Fordice Road utilities scoping study",
+      "sourceType": "municipal_public_works_utility_study",
+      "published": "2020",
+      "marketKeys": [
+        "lebanon-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityofnewcastle.net/egov/apps/document/center.egov?id=664&view=item",
+      "title": "City of New Castle — ordinance referencing Cinergy Metronet financing",
+      "sourceType": "municipal_historical_fiber_financing",
+      "published": "2010",
+      "marketKeys": [
+        "new-castle-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://neindiana.com/why-nei/business-workforce/infrastructure/",
+      "title": "Northeast Indiana Regional Partnership — Infrastructure",
+      "sourceType": "regional_or_independent_record",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "north-manchester-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/osceola-in/",
+      "title": "Broadband Map — Osceola, Indiana fiber providers",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "osceola-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.town.pendleton.in.us/sites/g/files/vyhlif7516/f/minutes/plan_commission_1-7-2026_meeting_minutes_final.pdf",
+      "title": "Town of Pendleton — Plan Commission meeting minutes, January 7, 2026",
+      "sourceType": "municipal_planning_minutes",
+      "published": "2026-01-07",
+      "marketKeys": [
+        "pendleton-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/pendleton-in/",
+      "title": "Broadband Map — Pendleton reported fiber networks",
+      "sourceType": "independent_fcc_local_comparison",
+      "published": "2026",
+      "marketKeys": [
+        "pendleton-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://jcidc.com/utilities/",
+      "title": "Jackson County Industrial Development Corporation — Seymour utilities",
+      "sourceType": "local_economic_development_provider_directory",
+      "published": "Historical municipal or provider record",
+      "marketKeys": [
+        "seymour-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.benton.org/headlines/tippecanoe-county-indiana-invests-15-million-american-rescue-plan-funds-broadband",
+      "title": "Benton Institute — Tippecanoe County ARPA broadband investment",
+      "sourceType": "independent_local_policy_reporting",
+      "published": "2022",
+      "marketKeys": [
+        "shadeland-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://civiciq.com/public-contract/town-of-sheridan-in-qc-communications-utilities-2026-08-04",
+      "title": "Civic IQ — Sheridan QC Communications fiber permit",
+      "sourceType": "verified_external_local_record",
+      "published": "2026-08-04",
+      "marketKeys": [
+        "sheridan-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://gis.southbendin.gov/arcgis/rest/services/Infrastructure/MetroNet/MapServer",
+      "title": "City of South Bend GIS: Infrastructure/MetroNet service",
+      "sourceType": "municipal_fiber_infrastructure_gis",
+      "published": "Municipal GIS service description",
+      "marketKeys": [
+        "south-bend-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.growwabashcounty.com/grow-your-business/infrastructure-and-transportation/",
+      "title": "Grow Wabash County — Infrastructure and Transportation",
+      "sourceType": "verified_external_local_record",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "wabash-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.ibj.com/articles/52136-evansvilles-metronet-plans-17m-fiber-optic-network-for-westfield",
+      "title": "Indianapolis Business Journal — Westfield Metronet network plans",
+      "sourceType": "local_reporting",
+      "published": "2015",
+      "marketKeys": [
+        "westfield-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://d3n9y02raazwpg.cloudfront.net/westlafayette/a6a37f9c-bd78-11ef-ab4b-005056a89546-9877950e-0676-400b-9b87-858108bdf899-1738959842.pdf",
+      "title": "West Lafayette February 2025 Board of Works minutes",
+      "sourceType": "municipal_street_construction",
+      "published": "See source",
+      "marketKeys": [
+        "west-lafayette-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://citizenportal.ai/articles/7864431/acting-building-commissioner-updates-whiteland-planning-commission-on-comprehensive-plan-udo-downtown-revitalization-and-broadband",
+      "title": "Whiteland Planning Commission meeting coverage — broadband permits",
+      "sourceType": "local_meeting_reporting",
+      "published": "2026",
+      "marketKeys": [
+        "whiteland-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://zionsville-in.gov/322/New-to-Town",
+      "title": "Town of Zionsville: New to Town internet resources",
+      "sourceType": "municipal_provider_directory",
+      "published": "Current town newcomer guide",
+      "marketKeys": [
+        "zionsville-in"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wkyt.com/2021/11/02/metronet-customers-lose-internet-service-richmond-berea-area/",
+      "title": "WKYT — Metronet fiber cut in Richmond–Berea area",
+      "sourceType": "independent_regional_service_incident",
+      "published": "November 2021",
+      "marketKeys": [
+        "berea-ky",
+        "richmond-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://lexington.legistar.com/LegislationDetail.aspx?GUID=A6DCDC7C-4AC1-4789-AC5C-816415A53F46&ID=7257782&Options=&Search=",
+      "title": "Lexington-Fayette Urban County Council resolution R-121-2025",
+      "sourceType": "municipal_legislation",
+      "published": "2025-03-20",
+      "marketKeys": [
+        "lexington-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://nicholasville.org/wp-content/uploads/2023/03/2020-Report-to-the-Community.pdf",
+      "title": "City of Nicholasville 2020 community report",
+      "sourceType": "municipal_market_report",
+      "published": "See source",
+      "marketKeys": [
+        "nicholasville-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://civiciq.com/public-contract/city-of-versailles-ky-metronet-business-technology-2026-08-04-b3f772",
+      "title": "Civic IQ — Versailles City Council Metronet Business technology agreement",
+      "sourceType": "independent_municipal_contract_reporting",
+      "published": "August 2026",
+      "marketKeys": [
+        "versailles-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://wilmore.org/faq/",
+      "title": "City of Wilmore — resident utility information",
+      "sourceType": "municipal_resident_services",
+      "published": "Current",
+      "marketKeys": [
+        "wilmore-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/wilmore-ky/",
+      "title": "Broadband Map — Wilmore fiber networks",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "wilmore-ky"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/alexandria-declared-certified-gigabit-city-powered-by-vexus-fiber/",
+      "title": "Vexus — Alexandria Certified Gigabit City announcement",
+      "sourceType": "provider_specific_local_network_history",
+      "published": "October 2024",
+      "marketKeys": [
+        "alexandria-la"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.connect.la.gov/news",
+      "title": "ConnectLA — REV Fiber / East Baton Rouge expansion",
+      "sourceType": "state_broadband_project_competition",
+      "published": "October 2026",
+      "marketKeys": [
+        "baton-rouge-la"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-announces-plans-to-build-new-50-million-fiber-optic-network-in-lake-charles-sulphur-and-westlake-la/",
+      "title": "Vexus — Lake Charles, Sulphur and Westlake fiber rollout",
+      "sourceType": "provider_specific_regional_buildout",
+      "published": "2021",
+      "marketKeys": [
+        "lake-charles-la"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-internet-alexandria-pineville-lousiana/",
+      "title": "Vexus — Alexandria and Pineville construction announcement",
+      "sourceType": "provider_specific_two_city_buildout",
+      "published": "2022",
+      "marketKeys": [
+        "pineville-la"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.sulphur.org/egov/documents/1746048437_94111.pdf",
+      "title": "City of Sulphur — City Council proceedings April 14, 2025",
+      "sourceType": "municipal_fiber_franchise_record",
+      "published": "2025-04-14",
+      "marketKeys": [
+        "sulphur-la"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?FullText=1&GUID=FAED5CAF-3808-44FE-9AFE-4CE9B25A2611&ID=7298241&Options=&Search=",
+      "title": "City of Ann Arbor — Broadband Project contract resolution",
+      "sourceType": "municipal_broadband_infrastructure_resolution",
+      "published": "2025",
+      "marketKeys": [
+        "ann-arbor-mi",
+        "ypsilanti-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://annarborusa.org/news/ann-arbor-ypsilanti-fiber-backbone-complete-expanding-high-speed-infrastructure-across-regional-innovation-corridor/",
+      "title": "Ann Arbor SPARK — Regional fiber backbone completion",
+      "sourceType": "regional_broadband_project_update",
+      "published": "2026-08-26",
+      "marketKeys": [
+        "ann-arbor-mi",
+        "ypsilanti-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.battlecreekmi.gov/1010/Metronet-Construction",
+      "title": "City of Battle Creek: Metronet Construction",
+      "sourceType": "municipal_build_stage_guide",
+      "published": "Municipal infrastructure project guide",
+      "marketKeys": [
+        "battle-creek-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://docs.ingham.org/Department/BOC/FC%20Meetings/2024/24jun05FC.pdf",
+      "title": "Ingham County finance committee record",
+      "sourceType": "county_procurement",
+      "published": "See source",
+      "marketKeys": [
+        "east-lansing-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.michigan.gov/mpsc/regulatory/telecommunications/metro/reports",
+      "title": "Michigan Public Service Commission — METRO Act Permit Activity Reports",
+      "sourceType": "verified_external_local_record",
+      "published": "2026",
+      "marketKeys": [
+        "flint-mi",
+        "hudsonville-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms2.revize.com/revize/adatownship/BOARD%20PACKET%20-%2001-12-26.pdf?t=202601071645400",
+      "title": "Ada Township — January 2026 board packet addressing fiber right-of-way work",
+      "sourceType": "township_fiber_construction_record",
+      "published": "January 2026",
+      "marketKeys": [
+        "forest-hills-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/forest-hills-mi/",
+      "title": "Broadband Map — Forest Hills, Michigan",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "forest-hills-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/ArchivedAgenda/_01082024-316",
+      "title": "East Grand Rapids municipal right-of-way agenda",
+      "sourceType": "municipal_permit",
+      "published": "See source",
+      "marketKeys": [
+        "grand-rapids-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/grandville-mi/",
+      "title": "Broadband Map — Grandville provider comparison",
+      "sourceType": "independent_fcc_city_comparison",
+      "published": "2026",
+      "marketKeys": [
+        "grandville-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.walkermi.gov/733/MetroNet-Fiber-Installation",
+      "title": "City of Walker — separate Metronet construction program",
+      "sourceType": "neighboring_municipal_record",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "grandville-mi",
+        "walker-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.meridian.mi.us/media/n5abjifm/february-12-2020-communications-commission-regular-meeting.pdf",
+      "title": "Meridian Township 2020 communications commission minutes",
+      "sourceType": "township_record",
+      "published": "See source",
+      "marketKeys": [
+        "haslett-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://acd.net/municipalities",
+      "title": "ACD.net municipal fiber partnerships",
+      "sourceType": "provider_municipal_partnership",
+      "published": "See source",
+      "marketKeys": [
+        "holt-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.lanereport.com/110133/2019/01/metronet-fiber-announces-acquisition-of-michigan-based-lightspeed-fiber/",
+      "title": "The Lane Report — Metronet acquires LightSpeed Fiber including Huntington Woods",
+      "sourceType": "independent_local_acquisition_reporting",
+      "published": "January 2019",
+      "marketKeys": [
+        "huntington-woods-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://library.municode.com/mi/huntington_woods/codes/code_of_ordinances?nodeId=COOR_CH34TE_ARTIIIWICOFAWC_S34-165TYLO",
+      "title": "Huntington Woods municipal right-of-way telecommunications rules",
+      "sourceType": "municipal_telecommunications_code",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "huntington-woods-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://myemail.constantcontact.com/Georgetown-Township-E-News--June-2024.html?aid=WzT7k6mlKqE&soid=1140293130350",
+      "title": "Georgetown Township newsletter: right-of-way fiber project",
+      "sourceType": "township_construction_notice",
+      "published": "June 2024",
+      "marketKeys": [
+        "jenison-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.telecompaper.com/news/cts-to-join-metronet--1397420",
+      "title": "CTS-to-Metronet acquisition report",
+      "sourceType": "industry_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "kalamazoo-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms2.revize.com/revize/gaines/05_13_2024%20Township%20Board%20Meeting%20Agenda%20Packet%204.pdf",
+      "title": "Gaines Township board May 2024 packet",
+      "sourceType": "municipal_regional_record",
+      "published": "See source",
+      "marketKeys": [
+        "kentwood-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.lightwaveonline.com/broadband/article/55024742/metronet-fiber-expanding-into-michigan",
+      "title": "Lightwave: MetroNet Fiber expanding into Michigan through LightSpeed",
+      "sourceType": "industry_reporting",
+      "published": "2019-01-31",
+      "marketKeys": [
+        "lansing-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.fox17online.com/news/local-news/walker-northview-comstock-park/whats-going-on-what-to-know-about-the-work-on-plainfield-avenue",
+      "title": "FOX 17 — Plainfield Avenue fiber construction report",
+      "sourceType": "local_corridor_construction_reporting",
+      "published": "2026",
+      "marketKeys": [
+        "northview-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wilx.com/2022/08/16/meridian-township-broadband-work-resume-after-contractor-banned/?outputType=amp",
+      "title": "Meridian Township Metronet contractor report",
+      "sourceType": "local_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "okemos-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.portagemi.gov/305/Utilities",
+      "title": "City of Portage — Public utilities and Metronet construction",
+      "sourceType": "municipal_resource",
+      "published": "undated",
+      "marketKeys": [
+        "portage-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.portagemi.gov/CivicAlerts.aspx?AID=811&ARC=1367",
+      "title": "City of Portage — Metronet construction notice",
+      "sourceType": "municipal_notice",
+      "published": "2023",
+      "marketKeys": [
+        "portage-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.clinton-county.org/909/Broadband-Initiative",
+      "title": "Clinton County — Broadband Initiative and R.O.B.I.N. program",
+      "sourceType": "county_broadband_deployment_program",
+      "published": "Current",
+      "marketKeys": [
+        "wacousta-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://ispreports.org/internet-service-providers-wacousta-mi/",
+      "title": "Broadband coverage comparison — Wacousta",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "wacousta-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms9files.revize.com/deltatwpmi/Document_Center/How%20Do%20I/Major%20Delta%20Township%20Plan/test%202023%20Parks%20and%20Recreation%20Master%20Plan.pdf",
+      "title": "Delta Township parks and recreation master plan",
+      "sourceType": "municipal_geography",
+      "published": "See source",
+      "marketKeys": [
+        "waverly-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.georgetown-mi.gov/AgendaCenter/ViewFile/ArchivedAgenda/_03242025-1968?packet=true",
+      "title": "Wyoming utility-permit material reproduced in a Georgetown Township agenda",
+      "sourceType": "municipal_permit",
+      "published": "See source",
+      "marketKeys": [
+        "wyoming-mi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.applevalleymn.gov/1027/Fiber-and-Internet",
+      "title": "City of Apple Valley fiber and internet information",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "apple-valley-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.yahoo.com/news/city-council-votes-cancel-ordinance-021700440.html",
+      "title": "Austin City Council franchise action — local news coverage",
+      "sourceType": "local_video_franchise_news",
+      "published": "2024",
+      "marketKeys": [
+        "austin-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20240628801013/en/Belle-Plaines-Digital-Landscape-to-be-Transformed-by-Metronets-Multi-Million-Dollar-Expansion",
+      "title": "Metronet — Belle Plaine fiber investment announcement",
+      "sourceType": "operator_announcement",
+      "published": "2024-06-28",
+      "marketKeys": [
+        "belle-plaine-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.belleplainemn.gov/ArchiveCenter/ViewFile/Item/111",
+      "title": "City of Belle Plaine — Fiber Optic Installation information",
+      "sourceType": "municipal_public_notice",
+      "published": "2025",
+      "marketKeys": [
+        "belle-plaine-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.bloomingtonmn.gov/pw/briefing/fiber-optics-bloomington-2026-11-04",
+      "title": "City of Bloomington — Fiber optics in Bloomington (November 2026)",
+      "sourceType": "municipal_current_provider_construction_guide",
+      "published": "2026-11-04",
+      "marketKeys": [
+        "bloomington-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.burnsvillemn.gov/streetprojects",
+      "title": "City of Burnsville — Third-party right-of-way construction",
+      "sourceType": "municipal_utility_permit_explorer",
+      "published": "2026",
+      "marketKeys": [
+        "burnsville-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://carverlink.com/history/",
+      "title": "Carver County CarverLink: chronological network history",
+      "sourceType": "county_city_fiber_agreement",
+      "published": "2021 city agreement; county historical record",
+      "marketKeys": [
+        "carver-mn",
+        "cologne-mn",
+        "mayer-mn",
+        "new-germany-mn",
+        "victoria-mn",
+        "waconia-mn",
+        "watertown-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://carverlink.com/broadband-efforts/",
+      "title": "CarverLink: broadband initiatives and providers",
+      "sourceType": "county_network_structure",
+      "published": "County public broadband resource",
+      "marketKeys": [
+        "carver-mn",
+        "chaska-mn",
+        "hamburg-mn",
+        "norwood-young-america-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.chanhassenmn.gov/government/projects/fiber-optic-buildout",
+      "title": "City of Chanhassen — Fiber-Optic Buildout",
+      "sourceType": "municipal_multi_provider_fiber_guide",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "chanhassen-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://carverlink.com/connect-up-carver/",
+      "title": "CarverLink — Connect Up Carver fiber expansion",
+      "sourceType": "county_public_private_fiber_program",
+      "published": "2026",
+      "marketKeys": [
+        "chanhassen-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://gis.co.carver.mn.us/embedded_apps/carverlink/carverlink1.html",
+      "title": "CarverLink — Broadband Efforts and city build map",
+      "sourceType": "county_fiber_map",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "cologne-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.creditriver-mn.gov/our-city/resident-information/services/tv-phone-internet",
+      "title": "City of Credit River — TV, phone and internet services",
+      "sourceType": "municipal_local_provider_directory",
+      "published": "Current",
+      "marketKeys": [
+        "credit-river-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityofeagan.com/experience-eagan-october-2026-november-2026",
+      "title": "City of Eagan — Why are fiber companies digging again?",
+      "sourceType": "municipal_current_fiber_construction_faq",
+      "published": "2026-10",
+      "marketKeys": [
+        "eagan-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityofeagan.com/private-utilities",
+      "title": "City of Eagan — Private Utilities construction guide",
+      "sourceType": "municipal_fiber_construction_guide",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "eagan-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.edenprairiemn.gov/Home/Components/News/News/12152/",
+      "title": "City of Eden Prairie — 2026 Fiber-Optic Cable Projects",
+      "sourceType": "municipal_private_fiber_construction_update",
+      "published": "2025-05-27",
+      "marketKeys": [
+        "eden-prairie-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.edenprairiemn.gov/city-government/departments/public-works/utilities/utility-companies",
+      "title": "City of Eden Prairie — Utility Companies",
+      "sourceType": "municipal_provider_contact_directory",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "eden-prairie-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://nuvera.net/nuvera-fiber-internet-project-in-elko-new-market/",
+      "title": "Nuvera — Elko New Market Gig City expansion",
+      "sourceType": "independent_competing_fiber_buildout",
+      "published": "July 2023",
+      "marketKeys": [
+        "elko-new-market-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.faribaultmn.gov/786/T-Mobile-Fiber-Construction",
+      "title": "City of Faribault — fiber construction FAQ",
+      "sourceType": "municipal_partnership_construction_guidance",
+      "published": "2026",
+      "marketKeys": [
+        "faribault-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.lakevillemn.gov/1442/Fiber-Electric-and-Gas-Projects-by-Priva",
+      "title": "City of Lakeville private fiber utility project page",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "lakeville-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.mprnews.org/story/2025/09/02/metronet-buys-minnetonkabased-us-internet",
+      "title": "Minnesota Public Radio — Metronet buys Minnetonka-based US Internet",
+      "sourceType": "verified_external_local_record",
+      "published": "2025-09-02",
+      "marketKeys": [
+        "minnetonka-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://midco.com/about/service-areas/minnesota/minnetrista/",
+      "title": "Midco — Minnetrista fiber service area and construction map",
+      "sourceType": "named_local_competing_fiber_project",
+      "published": "Current",
+      "marketKeys": [
+        "minnetrista-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://northfieldmn.gov/1709/Resilient-Infrastructure",
+      "title": "City of Northfield — Resilient infrastructure and fiber access",
+      "sourceType": "municipal_broadband_policy",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "northfield-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://carverlink.com/coverage-area/",
+      "title": "CarverLink — Coverage Area map",
+      "sourceType": "county_broadband_map",
+      "published": "2024",
+      "marketKeys": [
+        "norwood-young-america-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://oakhill.com/2020/07/02/metronet-announces-acquisition-of-minnesotas-jaguar-communications/",
+      "title": "Oak Hill — Metronet acquisition of Owatonna-based Jaguar Communications",
+      "sourceType": "provider_acquisition_local_history",
+      "published": "July 2020",
+      "marketKeys": [
+        "owatonna-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://owatonna.org/economic-development/resources/utilities/",
+      "title": "Owatonna Area Chamber — Utilities",
+      "sourceType": "local_economic_development",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "owatonna-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.plymouthmn.gov/departments/public-works/project-spotlight/private-utility-and-fiber-optic-internet",
+      "title": "City of Plymouth — Private utility and broadband fiber projects",
+      "sourceType": "municipal_live_fiber_permit_map",
+      "published": "2026",
+      "marketKeys": [
+        "plymouth-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://nuvera.net/nuvera-gig-city-fiber-project-in-prior-lake/",
+      "title": "Nuvera — Prior Lake Gig City fiber expansion",
+      "sourceType": "provider_competing_fiber_construction",
+      "published": "2023",
+      "marketKeys": [
+        "prior-lake-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.kttc.com/2024/01/09/metronet-discontinue-tv-services-rochester-late-march/",
+      "title": "KTTC: Metronet to discontinue TV services in Rochester in late March",
+      "sourceType": "local_reporting",
+      "published": "2024-01-09",
+      "marketKeys": [
+        "rochester-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://rosemountmn.gov/149/Utilities",
+      "title": "Rosemount official utilities and fiber providers",
+      "sourceType": "municipal_competing_fiber",
+      "published": "Current municipal utility directory",
+      "marketKeys": [
+        "rosemount-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://letstalksavage.com/fiber-installation-projects",
+      "title": "Let’s Talk Savage — Fiber Installation Projects",
+      "sourceType": "verified_external_local_record",
+      "published": "2026",
+      "marketKeys": [
+        "savage-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cld.bz/users/user-DG5Sc0h/Engineering-and-Public-Works-2025-Annual-Report/33",
+      "title": "City of Shakopee: 2025 Engineering and Public Works annual report, p. 33",
+      "sourceType": "municipal_multiple_fiber_projects",
+      "published": "2025 annual report",
+      "marketKeys": [
+        "shakopee-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.shorewoodmn.gov/627/Fiber-Optic-Buildout",
+      "title": "City of Shorewood — Fiber-Optic Buildout",
+      "sourceType": "municipal_multi_provider_construction_guide",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "shorewood-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.shorewoodmn.gov/m/newsflash/Archive/Item/65?arcId=160",
+      "title": "City of Shorewood — 2024 Metronet construction announcement",
+      "sourceType": "municipal_provider_construction_notice",
+      "published": "2024",
+      "marketKeys": [
+        "shorewood-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://waconiamn.gov/m/faq?cat=26",
+      "title": "City of Waconia: utility-easement and fiber FAQ",
+      "sourceType": "municipal_installation_guidance",
+      "published": "Municipal resident information",
+      "marketKeys": [
+        "waconia-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://watertownmn.gov/AgendaCenter/ViewFile/Minutes/_10252022-389",
+      "title": "City of Watertown: council meeting minutes on the fiber agreement",
+      "sourceType": "municipal_city_council_minutes",
+      "published": "October 25, 2022",
+      "marketKeys": [
+        "watertown-mn"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.stjosephmo.gov/AgendaCenter/ViewFile/Minutes/_02052024-2816",
+      "title": "City of St. Joseph — February 2024 council minutes",
+      "sourceType": "municipal_record",
+      "published": "2024-02-05",
+      "marketKeys": [
+        "st-joseph-mo"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://fcedc.com/metronet-and-fayetteville-n-c-announce-partnership-to-build-100-fiber-optic-network/",
+      "title": "Fayetteville Cumberland Economic Development Corporation — Metronet county rollout",
+      "sourceType": "local_economic_development_network_announcement",
+      "published": "January 2021",
+      "marketKeys": [
+        "eastover-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://fcedc.com/metronet-launches-gigabit-internet-service-in-cumberland-county/",
+      "title": "FCEDC — Metronet launches gigabit in Cumberland County",
+      "sourceType": "regional_rollout_update",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "eastover-nc",
+        "hope-mills-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://services.arcgis.com/j3zNT485kmwrBtMJ/ArcGIS/rest/services/Metronet_Installation_Areas_CoF/FeatureServer",
+      "title": "City of Fayetteville: Metronet Installation Areas (ArcGIS)",
+      "sourceType": "municipal_gis",
+      "published": "undated",
+      "marketKeys": [
+        "fayetteville-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://corporate.charter.com/newsroom/spectrum-expands-gigabit-broadband-in-hoke-county-north-carolina",
+      "title": "Charter — Spectrum launches broadband expansion in Hoke County",
+      "sourceType": "verified_external_county_record",
+      "published": "2025-12-17",
+      "marketKeys": [
+        "five-points-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.investgreenvillenc.com/news-posts/metronet-declares-greenville-certified-gigabit-city-powered-by-metronet",
+      "title": "Invest Greenville Metronet build announcement",
+      "sourceType": "economic_development_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "greenville-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/havelock-nc/",
+      "title": "Broadband Map — Havelock, North Carolina fiber-provider comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "havelock-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.hickorync.gov/hickorys-rise",
+      "title": "City of Hickory — Hickory’s on the rise, Metronet fiber project",
+      "sourceType": "municipal_city_specific_network_history",
+      "published": "March 2022",
+      "marketKeys": [
+        "hickory-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.witn.com/2022/05/19/metronet-expanding-another-eastern-carolina-city/?outputType=amp",
+      "title": "WITN Eastern Carolina fiber construction report",
+      "sourceType": "local_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "jacksonville-nc",
+        "rocky-mount-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cms7files.revize.com/newbernnc/BOA%20Agendas/2021/072721%20Agenda%20Pkg%20WEB.pdf",
+      "title": "New Bern Board of Aldermen July 2021 agenda",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "new-bern-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wral.com/archive/20692391/",
+      "title": "WRAL: Rocky Mount broadband partnership and planned build",
+      "sourceType": "independent_local_reporting",
+      "published": "2022",
+      "marketKeys": [
+        "rocky-mount-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://villageofsimpsonnc.com/?page_id=384",
+      "title": "Village of Simpson — local history and municipal identity",
+      "sourceType": "official_village_background",
+      "published": "Current",
+      "marketKeys": [
+        "simpson-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/simpson-nc/",
+      "title": "Broadband Map — Simpson fiber comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "simpson-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.wilmingtonbiz.com/technology/2024/07/24/metronet_starts_fiber_optic_network_construction_in_wilmington/25807",
+      "title": "WilmingtonBiz: 2024 Metronet project and competing networks",
+      "sourceType": "independent_local_business_reporting",
+      "published": "July 24, 2024",
+      "marketKeys": [
+        "wilmington-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.witn.com/2022/03/18/metronet-internet-service-installation-underway-enc-communities/",
+      "title": "WITN: Eastern North Carolina Metronet installations",
+      "sourceType": "independent_local_reporting",
+      "published": "March 18, 2022",
+      "marketKeys": [
+        "winterville-nc"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://benningtonbuzz.com/2026/11/12/bennington-city-council-recognizes-officer-discusses-fiber-expansion-sewer-rates-and-pool-permits/",
+      "title": "Bennington Buzz — November 2026 council fiber agreements",
+      "sourceType": "local_council_reporting",
+      "published": "2026-11-12",
+      "marketKeys": [
+        "bennington-ne"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.omahadailyrecord.com/content/city-bennington-public-notices-4302025",
+      "title": "Omaha Daily Record — Bennington public notices",
+      "sourceType": "published_municipal_minutes",
+      "published": "2025-04-30",
+      "marketKeys": [
+        "bennington-ne"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://unomahanews.com/2025/03/27/new-internet-service-providers-bring-competition-to-omaha/",
+      "title": "The Omaha News (UNO): New Internet Service Providers Bring Competition to Omaha",
+      "sourceType": "local_reporting",
+      "published": "2025-03-27",
+      "marketKeys": [
+        "omaha-ne"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cabq.gov/technology-innovation/broadband-office/high-speed-fiber",
+      "title": "City of Albuquerque: High Speed Fiber Internet Expansion",
+      "sourceType": "municipal_build_rules",
+      "published": "City guidance reviewed 2026",
+      "marketKeys": [
+        "albuquerque-nm"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://lascruces.gov/rt-update/street-work-notice-fiber-line-installations-july-22-2025/",
+      "title": "City of Las Cruces: July 2025 fiber installation notice",
+      "sourceType": "municipal_street_level_project",
+      "published": "July 22, 2025",
+      "marketKeys": [
+        "las-cruces-nm"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://lascruces.gov/road-and-traffic-updates/",
+      "title": "City of Las Cruces: ongoing fiber line notices",
+      "sourceType": "municipal_street_level_project",
+      "published": "City construction updates reviewed 2026",
+      "marketKeys": [
+        "las-cruces-nm"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.greenecountyohio.gov/1925/Metronet",
+      "title": "Greene County — Metronet information",
+      "sourceType": "county_resource",
+      "published": "undated",
+      "marketKeys": [
+        "beavercreek-oh",
+        "bellbrook-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.beavercreekfire.org/153/Community-Development-and-Risk",
+      "title": "Beavercreek Township — Community Development and Risk",
+      "sourceType": "municipal_information",
+      "published": "undated",
+      "marketKeys": [
+        "beavercreek-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2021-12-13-brookville-one-step-closer-to-gaining-metronets-certified-gigabit-city-status",
+      "title": "Metronet — Brookville network construction announcement",
+      "sourceType": "verified_external_local_record",
+      "published": "2021-12-13",
+      "marketKeys": [
+        "brookville-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cablinginstall.com/design-install/article/14177157/metronet-continues-construction-of-30m-fiber-optic-network-near-dayton-oh",
+      "title": "North Dayton Metronet construction report",
+      "sourceType": "regional_construction_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "clayton-oh",
+        "dayton-oh",
+        "englewood-oh",
+        "tipp-city-oh",
+        "west-milton-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/ohio/clark/donnelsville/infrastructure/broadband",
+      "title": "MyTownView — Donnelsville broadband by technology",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026-08",
+      "marketKeys": [
+        "donnelsville-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://clarkcountyohio.gov/BusinessDirectoryii.aspx?lngBusinessCategoryID=22&lngNewPage=2&txtAreaCode=&txtBusinessName=&txtCity=&txtCustomField1=&txtCity=&txtCustomField2=&txtCustomField3=&txtCustomField4=&txtLetter=&txtState=&txtZipCode=&ysnShowAll=0",
+      "title": "Clark County — Village of Donnelsville community directory",
+      "sourceType": "county_place_reference",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "donnelsville-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://fairbornoh.new.swagit.com/videos/393579",
+      "title": "Fairborn City Council — July 20, 2026 meeting",
+      "sourceType": "verified_external_local_record",
+      "published": "2026-07-20",
+      "marketKeys": [
+        "fairborn-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.findlayohio.gov/Home/Components/News/News/1443/",
+      "title": "City of Findlay — MetroNet Utility Work notice",
+      "sourceType": "municipal_fiber_construction_guidance",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "findlay-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.hhoh.org/539/MetroNet-Fiber-Optic-Construction",
+      "title": "City of Huber Heights Metronet construction information",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "huber-heights-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.mvcc.net/gateway-network/",
+      "title": "Miami Valley Communications Council — Gateway fiber network",
+      "sourceType": "regional_municipal_fiber_infrastructure",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "kettering-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://newcarlisleohio.gov/wp-content/uploads/2024/02/MetronetConstruction_New-Carlisle.pdf",
+      "title": "City of New Carlisle — Metronet construction FAQ",
+      "sourceType": "verified_external_local_record",
+      "published": "2024",
+      "marketKeys": [
+        "new-carlisle-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/ohio/montgomery/phillipsburg/infrastructure/broadband",
+      "title": "MyTownView — Phillipsburg, Ohio provider and technology snapshot",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "2026",
+      "marketKeys": [
+        "phillipsburg-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.spectrum.com/locations/internet-wifi-service/phillipsburg-oh-i35595",
+      "title": "Spectrum — Phillipsburg local service page",
+      "sourceType": "local_competing_provider_page",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "phillipsburg-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20211221005438/en/Piqua-On-Way-to-Gaining-Certified-Gigabit-City-Status",
+      "title": "Metronet: Piqua construction launch (Business Wire)",
+      "sourceType": "historic_network_announcement",
+      "published": "December 21, 2021",
+      "marketKeys": [
+        "piqua-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20220801005137/en/Metronet-Brings-Ultra-High-Speed-Fiber-Optic-Internet-Power-to-Piqua-Ohio",
+      "title": "Metronet: Piqua first installations (Business Wire)",
+      "sourceType": "historic_network_announcement",
+      "published": "August 1, 2022",
+      "marketKeys": [
+        "piqua-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://stowohio.gov/m/newsflash/home/detail/572",
+      "title": "City of Stow — Summit Connects project update",
+      "sourceType": "city_public_safety_fiber_update",
+      "published": "2026",
+      "marketKeys": [
+        "stow-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://co.summitoh.net/pages/Summit-Connects-Construction-Updates.html",
+      "title": "Summit County — Summit Connects construction updates",
+      "sourceType": "county_public_safety_network",
+      "published": "2026",
+      "marketKeys": [
+        "stow-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://trotwood.org/news/metronet-fiber-optic-internet-installation/",
+      "title": "City of Trotwood — MetroNet fiber optic internet installation",
+      "sourceType": "municipal_neighborhood_construction_notice",
+      "published": "2024-02-01",
+      "marketKeys": [
+        "trotwood-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://troyohio.gov/CivicAlerts.asp?AID=341&ARC=577",
+      "title": "City of Troy fiber-installation advisory",
+      "sourceType": "municipal_construction",
+      "published": "See source",
+      "marketKeys": [
+        "troy-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://vandalia.granicus.com/player/clip/229?redirect=true&view_id=5",
+      "title": "City of Vandalia — Council telecommunications agreement agenda",
+      "sourceType": "municipal_provider_contract_record",
+      "published": "2024",
+      "marketKeys": [
+        "vandalia-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.myhamlet.com/xenia-oh/city-council--942/04-09-2026/ba9c3359-e047-44e0-b0bd-352875cb65d3?t=4044",
+      "title": "Xenia City Council — April 9, 2026 meeting transcript",
+      "sourceType": "local_city_council_record",
+      "published": "2026-04-09",
+      "marketKeys": [
+        "xenia-oh"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://basentinel.com/broken-arrow-tapping-into-metronet-fiber-optic-internet/",
+      "title": "Broken Arrow Sentinel fiber-market report",
+      "sourceType": "local_reporting",
+      "published": "See source",
+      "marketKeys": [
+        "broken-arrow-ok"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://publicbidsearch.com/bids/fiber-optic-inventory-project-tulsa-ok-b847c2",
+      "title": "City of Tulsa — Fiber Optic Inventory Project public procurement",
+      "sourceType": "municipal_infrastructure_procurement",
+      "published": "2026",
+      "marketKeys": [
+        "tulsa-ok"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/locations/alamo-tx/",
+      "title": "Vexus Fiber — Alamo residential service",
+      "sourceType": "provider_city_specific_retail_page",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "alamo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandtrail.com/internet/texas/alton/",
+      "title": "Broadband Trail — Alton, Texas provider comparison",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "October 2026",
+      "marketKeys": [
+        "alton-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-offers-fiber-internet-in-mission/",
+      "title": "Vexus — Mission fiber launch",
+      "sourceType": "neighboring_provider_announcement",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "alton-tx",
+        "mission-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://amarillotx.new.swagit.com/videos/295605",
+      "title": "Amarillo City Council — January 23, 2024 meeting recording",
+      "sourceType": "municipal_council_record",
+      "published": "2024-01-23",
+      "marketKeys": [
+        "amarillo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.newschannel10.com/2025/09/26/city-amarillo-att-complete-fiber-internet-project/",
+      "title": "KFDA — City of Amarillo and AT&T complete fiber project",
+      "sourceType": "local_news",
+      "published": "2025-09-26",
+      "marketKeys": [
+        "amarillo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-announces-new-build-plans-in-borger-texas/",
+      "title": "Vexus — Planned fiber network construction in Borger",
+      "sourceType": "provider_specific_brand_history",
+      "published": "2023",
+      "marketKeys": [
+        "borger-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://docs.bryantx.gov/projects/sotc-2022/index-accessible.html",
+      "title": "City of Bryan — 2022 State of the City",
+      "sourceType": "municipal_record",
+      "published": "2022",
+      "marketKeys": [
+        "bryan-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://150.bryantx.gov/sotc-city-manager/",
+      "title": "City of Bryan — City Manager project record",
+      "sourceType": "municipal_record",
+      "published": "2021",
+      "marketKeys": [
+        "bryan-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.kwtx.com/2024/08/20/internet-company-responds-incident-that-caused-city-wide-boil-water-issues-copperas-cove/?outputType=amp",
+      "title": "KWTX: Copperas Cove construction and water-line incident",
+      "sourceType": "independent_local_reporting",
+      "published": "August 20, 2024",
+      "marketKeys": [
+        "copperas-cove-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-begins-construction-in-denison-texas/",
+      "title": "Vexus — Denison network construction announcement",
+      "sourceType": "specific_competing_fiber_announcement",
+      "published": "2023",
+      "marketKeys": [
+        "denison-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.sparklight.com/news/sparklight-completes-fiber-network-expansion-bringing-multigig-internet-to-downtown-denison",
+      "title": "Sparklight — downtown Denison fiber expansion",
+      "sourceType": "local_competing_network_completed",
+      "published": "Reviewed November 2026",
+      "marketKeys": [
+        "denison-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mybluepeak.com/bluepeak-advances-multi-million-dollar-fiber-expansion-in-denison-texas/",
+      "title": "Bluepeak — multi-million dollar Denison fiber build",
+      "sourceType": "local_competing_network_rollout",
+      "published": "2024",
+      "marketKeys": [
+        "denison-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/locations/donna-tx/",
+      "title": "Vexus Fiber — Donna, Texas",
+      "sourceType": "verified_external_local_record",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "donna-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/locations/edinburg-tx/",
+      "title": "Vexus Fiber — Edinburg residential service",
+      "sourceType": "provider_city_specific_service_page",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "edinburg-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024019133",
+      "title": "Texas Department of Licensing and Regulation — Edinburg Vexus project",
+      "sourceType": "state_licensing_record",
+      "published": "2024",
+      "marketKeys": [
+        "edinburg-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2024014057",
+      "title": "Texas Department of Licensing and Regulation — Vexus Fiber Harlingen project",
+      "sourceType": "verified_external_local_record",
+      "published": "2024-03-18",
+      "marketKeys": [
+        "harlingen-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.killeentexas.gov/301/Engineering",
+      "title": "City of Killeen Engineering — Fiber optic work and operator directory",
+      "sourceType": "municipal_multi_provider_construction_resource",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "killeen-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://broadbandmap.com/internet-providers/la-homa-tx/",
+      "title": "Broadband Map — La Homa, Texas provider detail",
+      "sourceType": "independent_fcc_place_profile",
+      "published": "October 2026",
+      "marketKeys": [
+        "la-homa-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cityoflaredo.com/departments/building-development-services/utility-coordination-committee",
+      "title": "City of Laredo: Utility Coordination Committee",
+      "sourceType": "municipal_utility_coordination",
+      "published": "City infrastructure coordination resource",
+      "marketKeys": [
+        "laredo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.optimum.com/about-us/about-us/about-us/about-us/news/articles/optimum-invests-6-million-strengthen-network-lubbock-texas",
+      "title": "Optimum 2026 Lubbock network investment",
+      "sourceType": "provider_infrastructure_competition",
+      "published": "See source",
+      "marketKeys": [
+        "lubbock-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/press-releases/vexus-fiber-begins-construction-in-rio-grande-valley/",
+      "title": "Vexus — Initial Rio Grande Valley service and construction",
+      "sourceType": "provider_specific_city_buildout",
+      "published": "2022",
+      "marketKeys": [
+        "mcallen-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.sanangelo.gov/270/Fiber-Optic-Work",
+      "title": "City of San Angelo — Fiber-Optic Work",
+      "sourceType": "municipal_private_fiber_construction_guide",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "san-angelo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://members.sanangelo.org/member-directory/Details/metronet-formerly-vexus-fiber-1673374",
+      "title": "San Angelo Chamber — Metronet formerly Vexus Fiber",
+      "sourceType": "local_chamber_provider_directory",
+      "published": "2026",
+      "marketKeys": [
+        "san-angelo-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/texas/hidalgo/infrastructure/broadband",
+      "title": "MyTownView — Hidalgo County broadband by municipality",
+      "sourceType": "regional_or_independent_record",
+      "published": "2026",
+      "marketKeys": [
+        "san-juan-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.businesswire.com/news/home/20211207005649/en/Tyler-On-Way-to-Gaining-Certified-Gigabit-City-Status",
+      "title": "Business Wire — Metronet starts Tyler construction",
+      "sourceType": "provider_announcement",
+      "published": "2021-12-07",
+      "marketKeys": [
+        "tyler-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.optimum.com/about-us/about-us/about-us/about-us/news/articles/optimum-fiber-network-expansion-powers-emergency-and-government-services-additional",
+      "title": "Optimum — Tyler public infrastructure investment",
+      "sourceType": "provider_announcement",
+      "published": "2025-10-15",
+      "marketKeys": [
+        "tyler-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.vexusfiber.com/locations/weslaco-tx/",
+      "title": "Vexus Fiber — Weslaco, Texas",
+      "sourceType": "verified_external_local_record",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "weslaco-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://whitehousetx.org/270/Fiber-Feasibility-Study",
+      "title": "City of Whitehouse — Fiber Feasibility Study",
+      "sourceType": "municipal_fiber_feasibility",
+      "published": "Historical or current local record",
+      "marketKeys": [
+        "whitehouse-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.cartesian.com/state-of-us-broadband-june-2026-data/",
+      "title": "Cartesian: State of U.S. Broadband, June 2026 data tables",
+      "sourceType": "independent_regional_broadband_study",
+      "published": "June 2026",
+      "marketKeys": [
+        "wichita-falls-tx"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://www.norfolk.gov/5116/MetroNet",
+      "title": "City of Norfolk: MetroNet construction information",
+      "sourceType": "municipal_construction_notice",
+      "published": "historical_2021_plan",
+      "marketKeys": [
+        "norfolk-va"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://budget.virginiabeach.gov/cable-franchise",
+      "title": "City of Virginia Beach — Cable Franchise",
+      "sourceType": "municipal_competing_provider_franchise_guide",
+      "published": "Reviewed 2026-11-18",
+      "marketKeys": [
+        "virginia-beach-va"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityoflacrosse.legistar.com/MeetingDetail.aspx?GUID=1604A12B-61CA-4502-8F4F-86F9EA68A1DB&ID=1385224&Options=info%7C&Search=",
+      "title": "City of La Crosse Board of Public Works: November 9, 2026 agenda",
+      "sourceType": "municipal_street_permits",
+      "published": "November 9, 2026",
+      "marketKeys": [
+        "la-crosse-wi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://cityoflacrosse.legistar.com/MeetingDetail.aspx?GUID=D2A77567-D6AA-4898-8AA0-70B205153AA8&ID=1364893&Search=",
+      "title": "City of La Crosse: August 17, 2026 public works agenda",
+      "sourceType": "municipal_street_permits",
+      "published": "August 17, 2026",
+      "marketKeys": [
+        "la-crosse-wi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://wi-mountpleasant.civicplus.com/m/newsflash/home/detail/572",
+      "title": "Village of Mount Pleasant — Metronet utility-project FAQ",
+      "sourceType": "municipal_fiber_construction_faq",
+      "published": "2025",
+      "marketKeys": [
+        "mount-pleasant-wi"
+      ],
+      "status": "archived-unreviewed"
+    },
+    {
+      "url": "https://mytownview.com/wisconsin/la-crosse/infrastructure/broadband",
+      "title": "MyTownView — La Crosse County broadband comparison",
+      "sourceType": "regional_or_independent_record",
+      "published": "2026",
+      "marketKeys": [
+        "onalaska-wi"
+      ],
+      "status": "archived-unreviewed"
+    }
+  ]
+}
