@@ -69,10 +69,10 @@ for(const [identity,path] of Object.entries(expected)) assert.equal(marketMap(re
 for(const slug of release.slugs) assert.ok(released.getStateForSlug(slug),slug);
 for(const r of inventory.records.filter(r=>!release.slugs.includes(r.slug))) assert.equal(released.getStateForSlug(r.slug),undefined,r.slug);
 const bothReleased=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_GUIDE_RELEASE:"1"});
-assert.equal(guides.slugs.length,150);
-assert.equal(new Set([...release.slugs,...guides.slugs]).size,239);
-assert.equal(bothReleased.getAllCitySlugs().length,473);
-assert.equal(bothReleased.getIndexableCitySlugs().length,473);
+assert.equal(guides.slugs.length,200);
+assert.equal(new Set([...release.slugs,...guides.slugs]).size,289);
+assert.equal(bothReleased.getAllCitySlugs().length,523);
+assert.equal(bothReleased.getIndexableCitySlugs().length,523);
 for(const slug of guides.slugs) assert.ok(bothReleased.getStateForSlug(slug),slug);
 for(const r of inventory.records.filter(r=>![...release.slugs,...guides.slugs].includes(r.slug))) assert.equal(bothReleased.getStateForSlug(r.slug),undefined,r.slug);
 const guideSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":bothReleased,"@/lib/canonical-map":map}).default();

@@ -1,6 +1,6 @@
 {
   "purpose": "Second opt-in expansion cohort: local internet guides using historical ZIP evidence and attributed local context, not confirmed current Metronet retail markets.",
-  "batch": 3,
+  "batch": 4,
   "records": [
     {
       "slug": "huber-heights-oh",
@@ -751,6 +751,256 @@
       "slug": "milton-in",
       "largestHistoricalPrimaryZipLocations": 0,
       "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "milton-ky",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "montrose-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "newton-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "north-liberty-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "north-mankato-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "notre-dame-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "olton-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "ostrander-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "paw-paw-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "pharr-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "phoenix-az",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "picayune-ms",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "pierceton-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "plato-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "pollocksville-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "port-byron-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "racine-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "racine-wi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "raymond-wi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "red-oak-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "riceville-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "richlands-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "runnells-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "sandia-heights-nm",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "sargeant-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "sergeant-bluff-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "shallowater-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "shelton-ct",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "shorewood-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "somonauk-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "south-gull-lake-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "south-sioux-city-ne",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "spring-valley-oh",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "springfield-oh",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "st-george-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "streamwood-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "taopi-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "three-rivers-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "university-park-nm",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "vicksburg-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "wade-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "waterloo-ne",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "waverly-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "wayne-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "weslaco-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "westlake-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "williamson-az",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "williamston-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "winona-lake-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "wrightsville-beach-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
     }
   ],
   "slugs": [
@@ -903,6 +1153,56 @@
     "marshall-mi",
     "mason-mi",
     "mendon-mi",
-    "milton-in"
+    "milton-in",
+    "milton-ky",
+    "montrose-mn",
+    "newton-nc",
+    "north-liberty-ia",
+    "north-mankato-mn",
+    "notre-dame-in",
+    "olton-tx",
+    "ostrander-mn",
+    "paw-paw-mi",
+    "pharr-tx",
+    "phoenix-az",
+    "picayune-ms",
+    "pierceton-in",
+    "plato-mn",
+    "pollocksville-nc",
+    "port-byron-il",
+    "racine-mn",
+    "racine-wi",
+    "raymond-wi",
+    "red-oak-nc",
+    "riceville-ia",
+    "richlands-nc",
+    "runnells-ia",
+    "sandia-heights-nm",
+    "sargeant-mn",
+    "sergeant-bluff-ia",
+    "shallowater-tx",
+    "shelton-ct",
+    "shorewood-il",
+    "somonauk-il",
+    "south-gull-lake-mi",
+    "south-sioux-city-ne",
+    "spring-valley-oh",
+    "springfield-oh",
+    "st-george-la",
+    "streamwood-il",
+    "taopi-mn",
+    "three-rivers-mi",
+    "university-park-nm",
+    "vicksburg-mi",
+    "wade-nc",
+    "waterloo-ne",
+    "waverly-mn",
+    "wayne-il",
+    "weslaco-tx",
+    "westlake-la",
+    "williamson-az",
+    "williamston-mi",
+    "winona-lake-in",
+    "wrightsville-beach-nc"
   ]
 }
