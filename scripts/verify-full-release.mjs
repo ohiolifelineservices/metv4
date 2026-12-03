@@ -10,7 +10,7 @@ for(let i=0;i<records.length;i+=12) await Promise.all(records.slice(i,i+12).map(
  const response=await fetch(base+m.canonicalPath,{redirect:"manual",signal:AbortSignal.timeout(30000)});
  assert.equal(response.status,200,m.canonicalPath);
  const html=await response.text();
- for(const marker of ['data-testid="city-hero"','data-testid="city-plans-section"','data-testid="city-research-section"','data-testid="city-faq-section"','"@type":"WebPage"']) assert.ok(html.includes(marker),m.slug+" "+marker);
+ for(const marker of ['data-testid="city-hero"','data-testid="city-plans-section"','data-testid="city-research-section"','data-testid="city-faq-section"','data-testid="city-direct-order-button"','"@type":"WebPage"']) assert.ok(html.includes(marker),m.slug+" "+marker);
  assert.ok(html.includes("https://metroconet.com"+m.canonicalPath),m.slug+" canonical");
  assert.ok(!html.includes('data-testid="expansion-qa-notice"')&&!html.includes('data-testid="market-editorial-draft"'),m.slug+" QA content leaked");
  assert.ok(sitemap.includes("<loc>https://metroconet.com"+m.canonicalPath+"</loc>"),m.slug+" sitemap");

@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 :root {
+  --font-outfit: "Outfit Variable";
+  --font-manrope: "Manrope Variable";
   --background: 0 0% 0%;
   --foreground: 0 0% 100%;
   --card: 248 36% 15%;

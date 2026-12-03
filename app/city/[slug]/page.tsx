@@ -7,6 +7,7 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 import { SectionHeading } from "@/components/section-heading"
 import { PromoBadge } from "@/components/promo-badge"
 import { HeroConversionCtas } from "@/components/hero-conversion-ctas"
+import { DirectOrderButton } from "@/components/direct-order-button"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import {
   getAllCitySlugs, slugToCity, getStateForSlug, getCitiesForState,
@@ -236,6 +237,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
           <Link href="/plans-pricing" data-testid="city-bottom-cta" className="btn-shine inline-flex items-center gap-2 bg-mc-purple text-white font-display font-bold px-8 py-4 rounded-full mt-10 hover:bg-mc-green hover:text-black transition-colors">
             View Plans &amp; Order Now <ArrowRight size={16} />
           </Link>
+          <DirectOrderButton market={slug} placement="city" />
         </div>
       </section>
     </>

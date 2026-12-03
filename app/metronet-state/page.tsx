@@ -3,6 +3,7 @@ import { staticPageMetadata } from "@/lib/seo-metadata"
 import Link from "next/link"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import { SectionHeading } from "@/components/section-heading"
+import { MarketFinder } from "@/components/market-finder"
 import { states, stateToSlug, getStateAbbreviation, cities, PRIORITY_MARKET_SLUGS, cityToSlug, slugToCity } from "@/lib/city-data"
 import { getCanonicalCityPath } from "@/lib/canonical-map"
 import { breadcrumbSchema } from "@/lib/schema-data"
@@ -40,6 +41,7 @@ export default function ServiceAreasIndexPage() {
 
       <section className="pb-20" data-testid="service-areas-state-grid">
         <div className="container">
+          <MarketFinder markets={entries.flatMap(([state, stateCities])=>stateCities.map(c=>({name:c,state:getStateAbbreviation(state),path:getCanonicalCityPath(cityToSlug(c,state))})))} />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {entries.map(([state, stateCities], i) => (
               <ScrollReveal key={state} delay={i * 0.04}>

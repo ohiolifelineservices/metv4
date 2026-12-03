@@ -71,6 +71,21 @@ try {
           await page.keyboard.press("Escape");
           await modal.waitFor({state:"hidden"});
         }
+        if(width===390 && name==="lexington"){
+          await page.getByTestId("city-direct-order-button").click();
+          await page.getByTestId("order-form-modal").waitFor({state:"visible"});
+          await page.keyboard.press("Escape");
+          await page.getByTestId("order-form-modal").waitFor({state:"hidden"});
+          record.directOrder="opened existing modal; no submission";
+        }
+        if(width===390 && name==="texas"){
+          await page.getByTestId("market-finder-query").fill("Bryan");
+          const result=page.getByTestId("market-finder-result").first();
+          await result.waitFor({state:"visible"});
+          assert.equal(await result.getAttribute("href"),"/city/bryan");
+          assert.ok(await page.getByTestId("state-city-list").count());
+          record.marketFinder="correct canonical link; original list retained";
+        }
         assert.equal(record.errors.length,0,record.errors.join("\n"));
         record.status="pass";
       } catch(e){

@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
-import { Outfit, Manrope } from "next/font/google"
+import "@fontsource-variable/outfit"
+import "@fontsource-variable/manrope"
 import "./globals.css"
 import { SmoothScrollProvider } from "@/lib/smooth-scroll"
 import { GoogleAnalytics } from "@/components/google-analytics"
@@ -10,9 +11,6 @@ import { StickyMobileCTA } from "@/components/sticky-mobile-cta"
 import { OrderFormProvider } from "@/components/order-form-context"
 import { Toaster } from "@/components/ui/sonner"
 import { organizationSchema, websiteSchema } from "@/lib/schema-data"
-
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", weight: ["400", "500", "600", "700", "800"] })
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", weight: ["400", "500", "600", "700"] })
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://metroconet.com"),
@@ -37,7 +35,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${outfit.variable} ${manrope.variable} dark`}>
+    <html lang="en" className="dark">
       <body>
         <script
           type="application/ld+json"

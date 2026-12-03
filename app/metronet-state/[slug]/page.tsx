@@ -6,6 +6,8 @@ import { ScrollReveal } from "@/components/scroll-reveal"
 import { SectionHeading } from "@/components/section-heading"
 import { PromoBadge } from "@/components/promo-badge"
 import { HeroConversionCtas } from "@/components/hero-conversion-ctas"
+import { DirectOrderButton } from "@/components/direct-order-button"
+import { MarketFinder } from "@/components/market-finder"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import {
   getAllStateSlugs, slugToState, getCitiesForState, cityToSlug,
@@ -125,6 +127,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
             ))}
           </div>
 
+          <MarketFinder markets={priorityFirst.map(c=>({name:c,state:abbr,path:getCanonicalCityPath(cityToSlug(c,state))}))} />
           <div className="flex flex-wrap gap-2.5" data-testid="state-city-list">
             {priorityFirst.map((c) => (
               <Link key={c} href={getCanonicalCityPath(cityToSlug(c, state))} data-testid={`state-city-link-${cityToSlug(c, state)}`} className="px-5 py-2.5 rounded-full border border-white/10 bg-white/[0.02] text-white/70 text-sm hover:border-mc-purple hover:bg-mc-purple/10 hover:text-white transition-colors">
@@ -186,6 +189,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
               <Link href="/plans-pricing" className="btn-shine inline-flex items-center gap-2 bg-mc-purple text-white font-display font-bold px-8 py-4 rounded-full mt-9 hover:bg-mc-green hover:text-black transition-colors" data-testid="state-bottom-cta">
                 View Plans &amp; Order Now <ArrowRight size={16} />
               </Link>
+              <DirectOrderButton market={slug} placement="state" />
             </ScrollReveal>
           </div>
         </div>
