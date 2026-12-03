@@ -1,0 +1,36 @@
+name: Phase 1 routing regression
+on:
+  push:
+    branches: ['seo/full-footprint-recovery-20261203']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/verify-phase1.mjs
+      - run: pnpm build
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+      - name: Production runtime validation
+        run: |
+          pnpm exec next start -H 127.0.0.1 -p 3000 > /tmp/metv4-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; cat /tmp/metv4-server.log' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:3000/ > /dev/null; then break; fi
+            sleep 2
+          done
+          node scripts/verify-phase1.mjs --http
