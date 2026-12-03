@@ -17,7 +17,7 @@ export function ServiceAreasTeaser() {
           <div className="max-w-2xl">
             <p className="text-mc-teal font-display font-bold text-xs uppercase tracking-[0.2em] mb-3">Where Metronet serves</p>
             <h2 className="text-3xl sm:text-4xl font-display font-extrabold text-white leading-[1.08]">
-              Metronet fiber internet in {cities.length}+ cities across {stateCount} states
+              Explore Metronet fiber internet in {cities.length} markets across {stateCount} states
             </h2>
             <p className="text-white/60 leading-relaxed mt-4">
               Fiber is built street by street, so availability can differ between two addresses in the same town. Find

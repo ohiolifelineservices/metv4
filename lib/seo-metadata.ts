@@ -37,7 +37,7 @@ const PRIORITY_CITY_VARIANTS = [
   (city: string, abbr: string) =>
     `Get your first month FREE on eligible new Metronet service in ${city}, ${abbr}. Choose speeds up to 2 Gig. Shop plans online.`,
   (city: string, abbr: string) =>
-    `Shop Metronet in ${city}, ${abbr} with speeds up to 2 Gig and plans. First month FREE for eligible new customers. Order online today.`,
+    `Shop Metronet in ${city}, ${abbr} with speeds up to 2 Gig. First month FREE for eligible new customers. Order online today.`,
   (city: string, abbr: string) =>
     `Compare Metronet 500 Mbps, 1 Gig and 2 Gig plans in ${city}, ${abbr}. Get your first month FREE on eligible new service.`,
   (city: string, abbr: string) =>
@@ -68,7 +68,7 @@ export function cityMetadata(slug: string, city: string, abbr: string, canonical
   const title = `Metronet ${city}, ${abbr} | Order Today – First Month FREE`
   const explicit = TOP_CITY_DESCRIPTIONS[slug]
   const priorityIndex = PRIORITY_MARKET_SLUGS.indexOf(slug)
-  const guideDescription = `Explore Metronet fiber plans for ${city}, ${abbr}. Check your address and order eligible new service online. Get your first month FREE if eligible.`
+  const guideDescription = `Explore Metronet fiber plans for ${city}, ${abbr}. Check your address and order eligible new service online. Get your first month FREE on eligible new service.`
   const directoryDescription = `Order Metronet fiber internet in ${city}, ${abbr}. Compare speeds up to 2 Gig and get your first month FREE on eligible new service. Check your address.`
   const description = guide ? guideDescription : getExpansionEvidence(slug) ? directoryDescription : explicit
     ? explicit(city, abbr)

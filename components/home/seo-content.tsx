@@ -26,7 +26,7 @@ export function HomeSeoContent() {
                 and place a new service order online without a store visit or a phone queue.
               </p>
               <p>
-                Metronet fiber is currently available in <strong>{cities.length}+ markets across {stateCount} states</strong>,
+                Explore Metronet fiber internet across <strong>{cities.length} market guides in {stateCount} states</strong>,
                 including major metros like Indianapolis, Lexington, Des Moines, Omaha, Grand Rapids, Lansing, Dayton,
                 Rochester, Fayetteville, and Tallahassee, alongside dozens of smaller communities where fiber arrived
                 before the national carriers.

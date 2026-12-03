@@ -5,7 +5,7 @@ import * as expansionInventory from "../data/expansion-candidates.json"
 import directoryRelease from "../data/directory-release.json"
 import guideRelease from "../data/market-guide-release.json"
 
-export const EXPANSION_PREVIEW = process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1"
+export const EXPANSION_PREVIEW: boolean = false
 const LEGACY_STATES = {
   Colorado: ["Colorado Springs"],
   Florida: [
@@ -73,10 +73,10 @@ const LEGACY_STATES = {
   Wisconsin: ["La Crosse", "Onalaska"],
 } as const
 
-// Candidate markets are included only in the isolated QA build. The production
-// default remains the existing service-area inventory until explicit approval.
-export const DIRECTORY_RELEASE = process.env.NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE === "1"
-export const GUIDE_RELEASE = process.env.NEXT_PUBLIC_METROCONET_GUIDE_RELEASE === "1"
+// The full approved market inventory is the default for every build.
+// No hosting environment flags are required to publish either market cohort.
+export const DIRECTORY_RELEASE: boolean = true
+export const GUIDE_RELEASE: boolean = true
 const guideReleaseSlugs = new Set(guideRelease.slugs)
 const directoryReleaseSlugs = new Set(directoryRelease.slugs)
 export function isGuideReleaseMarket(slug: string) { return guideReleaseSlugs.has(slug) }

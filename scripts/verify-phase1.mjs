@@ -18,7 +18,18 @@ const inventory = JSON.parse(current("data/expansion-candidates.json"));
 const release = JSON.parse(current("data/directory-release.json"));
 const guides = JSON.parse(current("data/market-guide-release.json"));
 const cityImports = {"../data/expansion-candidates.json":inventory,"../data/directory-release.json":{default:release},"../data/market-guide-release.json":{default:guides}};
-const data = load(current("lib/city-data.ts"),cityImports);
+const productionSource = current("lib/city-data.ts");
+const production = load(productionSource,cityImports);
+assert.equal(production.getAllCitySlugs().length,523);
+assert.equal(production.getAllStateSlugs().length,22);
+assert.equal(production.getIndexableCitySlugs().length,523);
+assert.equal(production.getIndexableStateSlugs().length,22);
+// Test-only reconstruction of the previous gated inventory, to preserve all legacy route checks.
+const legacySource = productionSource
+  .replace('export const EXPANSION_PREVIEW: boolean = false','export const EXPANSION_PREVIEW = process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1"')
+  .replace('export const DIRECTORY_RELEASE: boolean = true','export const DIRECTORY_RELEASE = process.env.NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE === "1"')
+  .replace('export const GUIDE_RELEASE: boolean = true','export const GUIDE_RELEASE = process.env.NEXT_PUBLIC_METROCONET_GUIDE_RELEASE === "1"');
+const data = load(legacySource,cityImports);
 const map = load(current("lib/canonical-map.ts"));
 const origMap = load(original("lib/canonical-map.ts"));
 const marketMap = (d,m) => Object.fromEntries(d.getAllCitiesWithStates().map(({city,state})=>[city+":"+state,m.getCanonicalCityPath(d.cityToSlug(city,state))]));
@@ -28,14 +39,14 @@ assert.deepEqual(marketMap(data,map),expected);
 assert.equal(new Set(Object.values(expected)).size,234);
 assert.equal(Object.values(expected).filter(p=>p.startsWith("/metronet/")).length,42);
 assert.equal(data.getAllStateSlugs().length,14);
-const preview = load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
+const preview = load(legacySource,cityImports,{NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
 assert.equal(preview.getAllCitySlugs().length,523);
 assert.equal(preview.getAllStateSlugs().length,22);
 assert.deepEqual(new Set(preview.getIndexableCitySlugs()),new Set(data.getAllCitySlugs()));
 assert.deepEqual(new Set(preview.getIndexableStateSlugs()),new Set(data.getAllStateSlugs()));
 for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(preview.cityToSlug(city,state),old.cityToSlug(city,state));
 for(const r of inventory.records) assert.equal(preview.cityToSlug(r.city,r.stateName),r.slug);
-const expanded = load(current("lib/city-data.ts").replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'),cityImports);
+const expanded = load(legacySource.replace('Texas: ["Bryan"]','Texas: ["Bryan", "Austin", "Richmond", "Lafayette"]'),cityImports);
 assert.equal(expanded.getAllCitySlugs().length,237);
 for(const {city,state} of old.getAllCitiesWithStates()) assert.equal(expanded.cityToSlug(city,state),old.cityToSlug(city,state));
 for(const city of ["Austin","Richmond","Lafayette"]) assert.equal(expanded.cityToSlug(city,"Texas"),city.toLowerCase()+"-tx");
@@ -61,14 +72,18 @@ for(const slug of aliases) assert.ok(data.getStateForSlug(map.resolveCollisionSl
 const page=current("app/city/[slug]/page.tsx");
 for(const marker of ["<PlanCards />","<HeroConversionCtas","<MarketResearchSection slug={slug} />", "city-faq-section","city-bottom-cta","city-sidebar-cta"]) assert.ok(page.includes(marker),marker);
 for(const file of ["components/order-form.tsx","components/order-form-context.tsx","components/plan-cards.tsx","lib/commercial-data.ts"]) assert.equal(current(file),original(file),file+" commercial regression");
-const released=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1"});
+const released=load(legacySource,cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1"});
 assert.equal(release.slugs.length,89);
 assert.equal(released.getAllCitySlugs().length,323);
 assert.equal(released.getIndexableCitySlugs().length,323);
 for(const [identity,path] of Object.entries(expected)) assert.equal(marketMap(released,map)[identity],path,identity);
 for(const slug of release.slugs) assert.ok(released.getStateForSlug(slug),slug);
 for(const r of inventory.records.filter(r=>!release.slugs.includes(r.slug))) assert.equal(released.getStateForSlug(r.slug),undefined,r.slug);
-const bothReleased=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_GUIDE_RELEASE:"1"});
+const bothReleased=production;
+for(const [identity,path] of Object.entries(expected)) assert.equal(marketMap(production,map)[identity],path,identity);
+const withStaleFlags=load(productionSource,cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"0",NEXT_PUBLIC_METROCONET_GUIDE_RELEASE:"0",NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
+assert.equal(withStaleFlags.getIndexableCitySlugs().length,523);
+assert.equal(withStaleFlags.getIndexableStateSlugs().length,22);
 assert.equal(guides.slugs.length,200);
 assert.equal(new Set([...release.slugs,...guides.slugs]).size,289);
 assert.equal(bothReleased.getAllCitySlugs().length,523);
@@ -92,7 +107,7 @@ for(const row of seoContext){assert.ok(allMarketPaths.has(row.canonicalPath),row
 assert.ok(page.includes("...localMarketFaqs(slug)") && page.includes("marketWebPageSchema("));
 const localHighlights=JSON.parse(current("data/local-market-highlights.json")).records;
 for(const slug of guides.slugs) assert.ok(localHighlights.some(x=>x.slug===slug&&x.text&&x.url),slug);
-const combinedPreview=load(current("lib/city-data.ts"),cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
+const combinedPreview=load(legacySource,cityImports,{NEXT_PUBLIC_METROCONET_DIRECTORY_RELEASE:"1",NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW:"1"});
 assert.equal(combinedPreview.getAllCitySlugs().length,523);
 assert.equal(combinedPreview.getIndexableCitySlugs().length,234);
 assert.deepEqual(Array.from(map.METRONET_CANONICAL_SLUGS),Array.from(origMap.METRONET_CANONICAL_SLUGS));
@@ -110,7 +125,7 @@ for(const r of routes.filter(r=>r.status===301)) assert.ok(!paths.includes(r.pat
 const releaseSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":released,"@/lib/canonical-map":map}).default();
 assert.equal(releaseSitemap.length,11+released.getIndexableStateSlugs().length+323);
 for(const slug of release.slugs) assert.ok(releaseSitemap.some(x=>x.url==="https://metroconet.com"+map.getCanonicalCityPath(slug)),slug);
-console.log("PASS: 234 stable routes, 89 opt-in expansion routes, 523 preview markets, sitemap and commercial components");
+console.log("PASS: 234 stable routes, 523 default production markets, sitemap and commercial components");
 if(process.argv.includes("--http")){
   const base="http://127.0.0.1:3000";
   const check=async(r)=>{
@@ -129,7 +144,7 @@ if(process.argv.includes("--http")){
   };
   for(let i=0;i<routes.length;i+=8) await Promise.all(routes.slice(i,i+8).map(check));
   for(const path of unknown){const r=await fetch(base+path,{redirect:"manual"});assert.equal(r.status,404,path);await r.arrayBuffer();}
-  const sm=await fetch(base+"/sitemap.xml");assert.equal(sm.status,200);const xml=await sm.text();assert.equal((xml.match(/<loc>/g)||[]).length,259);for(const {url} of sitemap) assert.ok(xml.includes("<loc>"+url+"</loc>"),url);
+  const sm=await fetch(base+"/sitemap.xml");assert.equal(sm.status,200);const xml=await sm.text();assert.equal((xml.match(/<loc>/g)||[]).length,556);for(const {url} of guideSitemap) assert.ok(xml.includes("<loc>"+url+"</loc>"),url);
   for(const path of ["/","/plans-pricing","/check-availability","/promotions","/metronet-state/texas"]){const res=await fetch(base+path);assert.equal(res.status,200,path);await res.arrayBuffer();}
-  console.log("PASS: all 474 HTTP routes, 9 invalid routes, 259 live sitemap URLs, 5 commercial smoke pages");
+  console.log("PASS: all 474 HTTP routes, 9 invalid routes, 556 live sitemap URLs, 5 commercial smoke pages");
 }

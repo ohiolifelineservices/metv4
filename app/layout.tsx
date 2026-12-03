@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   applicationName: "Order Metronet",
   description:
     "Order Metronet fiber internet online. Choose speeds up to 2 Gig, unlimited data and no annual contract. Get your first month FREE on eligible new service.",
-  robots: process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1" ? { index: false, follow: false } : { index: true, follow: true },
+  robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Metronet internet plans and pricing" }],
@@ -45,13 +45,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
-        {process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW !== "1" && <GoogleAnalytics />}
+        <GoogleAnalytics />
         <SmoothScrollProvider>
           <OrderFormProvider>
             <div className="grain-overlay" aria-hidden="true" />
             <Navigation />
             <AvailabilityBar />
-            <main className="min-h-screen pb-16 lg:pb-0">{process.env.NEXT_PUBLIC_METROCONET_EXPANSION_PREVIEW === "1" && <div data-testid="expansion-qa-notice" className="bg-amber-100 text-black text-center text-sm py-2 px-4">Internal QA only — market and offer eligibility are not approved. Do not submit orders.</div>}{children}</main>
+            <main className="min-h-screen pb-16 lg:pb-0">{children}</main>
             <Footer />
             <StickyMobileCTA />
             <Toaster />
