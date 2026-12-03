@@ -43,14 +43,16 @@ for(const slug of [...data.getAllCitySlugs(),...aliases]) for(const family of ["
 }
 assert.equal(routes.length,474);
 assert.equal(routes.filter(r=>r.status===301).length,240);
-const unknown=["/city/not-a-real-market","/metronet/not-a-real-market","/city/lexington-ky","/metronet/lexington-ky","/city/constructor"];
+const unknown=["/city/not-a-real-market","/metronet/not-a-real-market","/city/lexington-ky","/metronet/lexington-ky","/city/constructor","/metronet/constructor","/city/toString","/city/__proto__","/metronet/hasOwnProperty"];
 for(const path of unknown) assert.equal(invoke(path).status,200,"unknown must reach route-level 404");
 assert.equal(data.getStateForSlug("lexington-ky"),undefined);
 for(const slug of aliases) assert.ok(data.getStateForSlug(map.resolveCollisionSlug(slug)));
 const origPage=original("app/city/[slug]/page.tsx"), page=current("app/city/[slug]/page.tsx");
 const render=(s)=>s.slice(s.indexOf("  const abbr",s.indexOf("export default")));
 assert.equal(render(page),render(origPage),"commercial rendering changed");
-assert.equal(current("lib/canonical-map.ts"),original("lib/canonical-map.ts"));
+assert.deepEqual(Array.from(map.METRONET_CANONICAL_SLUGS),Array.from(origMap.METRONET_CANONICAL_SLUGS));
+assert.equal(JSON.stringify(map.COLLISION_REDIRECTS),JSON.stringify(origMap.COLLISION_REDIRECTS));
+for(const slug of ["constructor","toString","__proto__","hasOwnProperty"]) {assert.equal(map.resolveCollisionSlug(slug),slug);assert.equal(data.getStateForSlug(slug),undefined);assert.equal(map.getCanonicalCityPath(slug),"/city/"+slug);}
 assert.equal(current("app/sitemap.ts"),original("app/sitemap.ts"));
 const sitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":data,"@/lib/canonical-map":map}).default();
 assert.equal(sitemap.length,259);
@@ -76,5 +78,5 @@ if(process.argv.includes("--http")){
   for(const path of unknown){const r=await fetch(base+path,{redirect:"manual"});assert.equal(r.status,404,path);await r.arrayBuffer();}
   const sm=await fetch(base+"/sitemap.xml");assert.equal(sm.status,200);const xml=await sm.text();assert.equal((xml.match(/<loc>/g)||[]).length,259);for(const {url} of sitemap) assert.ok(xml.includes("<loc>"+url+"</loc>"),url);
   for(const path of ["/","/plans-pricing","/check-availability","/promotions","/metronet-state/texas"]){const res=await fetch(base+path);assert.equal(res.status,200,path);await res.arrayBuffer();}
-  console.log("PASS: all 474 HTTP routes, 5 invalid routes, 259 live sitemap URLs, 5 commercial smoke pages");
+  console.log("PASS: all 474 HTTP routes, 9 invalid routes, 259 live sitemap URLs, 5 commercial smoke pages");
 }
