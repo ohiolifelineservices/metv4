@@ -113,7 +113,12 @@ assert.equal(combinedPreview.getIndexableCitySlugs().length,234);
 assert.deepEqual(Array.from(map.METRONET_CANONICAL_SLUGS),Array.from(origMap.METRONET_CANONICAL_SLUGS));
 assert.equal(JSON.stringify(map.COLLISION_REDIRECTS),JSON.stringify(origMap.COLLISION_REDIRECTS));
 for(const slug of ["constructor","toString","__proto__","hasOwnProperty"]) {assert.equal(map.resolveCollisionSlug(slug),slug);assert.equal(data.getStateForSlug(slug),undefined);assert.equal(map.getCanonicalCityPath(slug),"/city/"+slug);}
-assert.equal(current("app/sitemap.ts").replaceAll("getIndexableCitySlugs","getAllCitySlugs").replaceAll("getIndexableStateSlugs","getAllStateSlugs"),original("app/sitemap.ts"));
+const originalSitemap=load(original("app/sitemap.ts"),{"@/lib/city-data":old,"@/lib/canonical-map":origMap}).default();
+assert.ok(originalSitemap.every(x=>guideSitemap.some(y=>x.url===y.url)),"original sitemap URL preservation");
+const updated=guideSitemap.filter(x=>x.lastModified==="2026-12-03");
+assert.equal(updated.length,551);
+for(const slug of bothReleased.getAllCitySlugs()){const entry=guideSitemap.find(x=>x.url==="https://metroconet.com"+map.getCanonicalCityPath(slug));assert.equal(entry.lastModified,"2026-12-03");assert.equal(entry.priority,bothReleased.PRIORITY_MARKET_SLUGS.includes(slug)?0.9:0.8);}
+for(const url of ["/support","/contact-us","/careers","/privacy-policy","/terms-and-conditions"])assert.equal(guideSitemap.find(x=>x.url==="https://metroconet.com"+url).lastModified,undefined);
 const sitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":data,"@/lib/canonical-map":map}).default();
 assert.equal(sitemap.length,259);
 const previewSitemap=load(current("app/sitemap.ts"),{"@/lib/city-data":preview,"@/lib/canonical-map":map}).default();

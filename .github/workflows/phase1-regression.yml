@@ -1,7 +1,7 @@
 name: Phase 1 routing regression
 on:
   push:
-    branches: ['seo/full-footprint-recovery-20261203']
+    branches: ['main', 'seo/full-footprint-recovery-20261203']
 permissions:
   contents: read
 jobs:

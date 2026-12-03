@@ -5,6 +5,11 @@ const records=JSON.parse(fs.readFileSync("data/market-seo-context.json","utf8"))
 assert.equal(records.length,523);
 const sitemap=await fetch(base+"/sitemap.xml").then(r=>{assert.equal(r.status,200);return r.text()});
 assert.equal((sitemap.match(/<loc>/g)||[]).length,556);
+const sitemapEntries=sitemap.match(/<url>[\s\S]*?<\/url>/g)||[];
+assert.equal(sitemapEntries.filter(x=>/<lastmod>2026-12-03(?:T[^<]+)?<\/lastmod>/.test(x)).length,551);
+const byUrl=new Map(sitemapEntries.map(x=>[x.match(/<loc>([^<]+)<\/loc>/)?.[1],x]));
+for(const m of records){const entry=byUrl.get("https://metroconet.com"+m.canonicalPath)||"";assert.match(entry,/<lastmod>2026-12-03(?:T[^<]+)?<\/lastmod>/,m.slug);assert.match(entry,/<priority>0\.[89]<\/priority>/,m.slug);}
+for(const m of records.filter(x=>["bloomington","lexington","ames","davenport","fayetteville","lafayette","hickory","bryan","indianapolis","waterloo"].includes(x.slug)))assert.match(byUrl.get("https://metroconet.com"+m.canonicalPath)||"",/<priority>0\.9<\/priority>/,m.slug);
 const robots=await fetch(base+"/robots.txt").then(r=>{assert.equal(r.status,200);return r.text()});
 assert.ok(robots.includes("Sitemap: https://metroconet.com/sitemap.xml"),"robots sitemap discovery");
 let passed=0;
