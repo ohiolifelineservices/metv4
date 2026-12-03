@@ -1,6 +1,6 @@
 {
   "purpose": "Second opt-in expansion cohort: local internet guides using historical ZIP evidence and attributed local context, not confirmed current Metronet retail markets.",
-  "batch": 2,
+  "batch": 3,
   "records": [
     {
       "slug": "huber-heights-oh",
@@ -501,6 +501,256 @@
       "slug": "cicero-in",
       "largestHistoricalPrimaryZipLocations": 135,
       "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "swartz-creek-mi",
+      "largestHistoricalPrimaryZipLocations": 123,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "woodridge-il",
+      "largestHistoricalPrimaryZipLocations": 118,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "schoolcraft-mi",
+      "largestHistoricalPrimaryZipLocations": 115,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "savage-mn",
+      "largestHistoricalPrimaryZipLocations": 114,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "morristown-mn",
+      "largestHistoricalPrimaryZipLocations": 111,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "conover-nc",
+      "largestHistoricalPrimaryZipLocations": 109,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "lake-villa-il",
+      "largestHistoricalPrimaryZipLocations": 102,
+      "evidenceTier": "primary-historical-ZIP"
+    },
+    {
+      "slug": "abita-springs-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "alafaya-fl",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "amite-city-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "anderson-creek-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "augusta-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "battle-ground-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "birmingham-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "black-forest-co",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "bondurant-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "brownfields-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "burr-ridge-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "carlyss-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "dewitt-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "donnelsville-oh",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "downs-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "edwardsburg-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "eldridge-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "elkhart-ia",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "elkhart-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "fern-park-fl",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "geneseo-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "grand-meadow-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "grape-creek-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "green-isle-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "gretna-ne",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "hanover-park-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "hickory-corners-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "independence-la",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "independence-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "janesville-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "kasson-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "kingston-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "la-feria-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "lake-colorado-city-tx",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "lansing-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "lawrenceville-il",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "lonsdale-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "lumber-bridge-nc",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "mantorville-mn",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "marshall-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "mason-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "mendon-mi",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
+    },
+    {
+      "slug": "milton-in",
+      "largestHistoricalPrimaryZipLocations": 0,
+      "evidenceTier": "shared-historical-ZIP"
     }
   ],
   "slugs": [
@@ -603,6 +853,56 @@
     "new-smyrna-beach-fl",
     "north-sioux-city-sd",
     "oak-park-mi",
-    "cicero-in"
+    "cicero-in",
+    "swartz-creek-mi",
+    "woodridge-il",
+    "schoolcraft-mi",
+    "savage-mn",
+    "morristown-mn",
+    "conover-nc",
+    "lake-villa-il",
+    "abita-springs-la",
+    "alafaya-fl",
+    "amite-city-la",
+    "anderson-creek-nc",
+    "augusta-mi",
+    "battle-ground-in",
+    "birmingham-mi",
+    "black-forest-co",
+    "bondurant-ia",
+    "brownfields-la",
+    "burr-ridge-il",
+    "carlyss-la",
+    "dewitt-mi",
+    "donnelsville-oh",
+    "downs-il",
+    "edwardsburg-mi",
+    "eldridge-ia",
+    "elkhart-ia",
+    "elkhart-in",
+    "fern-park-fl",
+    "geneseo-il",
+    "grand-meadow-mn",
+    "grape-creek-tx",
+    "green-isle-mn",
+    "gretna-ne",
+    "hanover-park-il",
+    "hickory-corners-mi",
+    "independence-la",
+    "independence-mn",
+    "janesville-mn",
+    "kasson-mn",
+    "kingston-il",
+    "la-feria-tx",
+    "lake-colorado-city-tx",
+    "lansing-mn",
+    "lawrenceville-il",
+    "lonsdale-mn",
+    "lumber-bridge-nc",
+    "mantorville-mn",
+    "marshall-mi",
+    "mason-mi",
+    "mendon-mi",
+    "milton-in"
   ]
 }
