@@ -10,7 +10,7 @@ import { HeroConversionCtas } from "@/components/hero-conversion-ctas"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import {
   getAllCitySlugs, slugToCity, getStateForSlug, getCitiesForState,
-  cityToSlug, getStateAbbreviation, stateToSlug, PRIORITY_MARKET_SLUGS,
+  cityToSlug, getStateAbbreviation, stateToSlug, PRIORITY_MARKET_SLUGS, getExpansionEvidence,
 } from "@/lib/city-data"
 import { cityIntro, cityAngle, cityAvailabilityNote, cityFaqs, citySecondaryContent } from "@/lib/city-content"
 import { getPriorityCityContent } from "@/lib/priority-city-content"
@@ -55,7 +55,8 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
   const angle = priorityContent?.angle ?? cityAngle(city)
   const secondary = priorityContent?.secondary ?? citySecondaryContent(city, state)
   const availabilityNote = priorityContent?.availability ?? cityAvailabilityNote(city)
-  const faqs = cityFaqs(city, state, abbr)
+  const candidate = Boolean(getExpansionEvidence(slug))
+  const faqs = cityFaqs(city, state, abbr).map(faq => !candidate ? faq : { ...faq, answer: faq.answer.replace(`Metroconet offers Metronet's current lineup in ${city}:`, `The published plan catalog for eligible addresses includes`).replace(`Pricing in ${city} matches Metronet's standard residential pricing:`, `Published residential plan pricing, subject to address eligibility:`).replace(`Enter your zip code in the availability checker to confirm your area`, `Use the availability checker as a starting point`).replace(`for new Metronet service in ${city} and across ${state}`, `for eligible new Metronet service`) })
 
   return (
     <>
@@ -65,7 +66,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
         { name: city, url: `https://metroconet.com${getCanonicalCityPath(slug)}` },
       ])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localServiceSchema(`${city}, ${abbr}`, "City")) }} />
+      {!candidate && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localServiceSchema(`${city}, ${abbr}`, "City")) }} />}
 
       <section className="relative pt-12 pb-10 overflow-hidden" data-testid="city-hero">
         <div className="absolute inset-0 tech-grid -z-10 opacity-60" aria-hidden="true" />
@@ -95,8 +96,8 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
             eyebrow={`${city} plans`}
             accent="green"
             className="mb-12"
-            title={`Metronet plans available in ${city}`}
-            copy={`Pricing in ${city} matches Metronet's standard residential pricing. Every plan includes symmetrical speeds, unlimited data, and no annual contract.`}
+            title={candidate ? `Compare Metronet plans for ${city}` : `Metronet plans available in ${city}`}
+            copy={candidate ? "Compare the published residential plan catalog. Plan selection and pricing are subject to service-address eligibility." : `Pricing in ${city} matches Metronet's standard residential pricing. Every plan includes symmetrical speeds, unlimited data, and no annual contract.`}
           />
           <PlanCards />
         </div>
@@ -109,13 +110,13 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
               <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-white leading-[1.15] mb-6">
                 Why choose Metronet fiber in {city}?
               </h2>
-              <p>{intro}</p>
+              <p>{candidate ? `Compare the current published Metronet plans while researching internet for ${city}, ${abbr}. Availability and offers depend on the exact installation address.` : intro}</p>
 
               <h3>{angle.heading}</h3>
               <p>{angle.body}</p>
 
               <h2>Fiber internet coverage in {city}, {abbr}</h2>
-              <p>{availabilityNote}</p>
+              <p>{candidate ? `Historical network information can help you compare options in ${city}, but it does not confirm that new residential service can be ordered at a particular address.` : availabilityNote}</p>
               <p>
                 Availability is address-specific. If you want to check your location before ordering, use the{" "}
                 <Link href="/check-availability">availability tool</Link>. You can still compare published plans and pricing
@@ -155,7 +156,7 @@ export default async function CityPage({ params }: { params: Promise<{ slug: str
                 <dl className="space-y-5">
                   {[
                     { q: "State", a: `${state} (${abbr})` },
-                    { q: "Speeds available", a: PLANS.map((p) => p.speed).join(" · ") },
+                    { q: candidate ? "Published speed tiers" : "Speeds available", a: PLANS.map((p) => p.speed).join(" · ") },
                     { q: "Starting price", a: `${PLANS[0].priceLabel}/mo with AutoPay` },
                     { q: "Most popular", a: "1 Gig at $70/mo" },
                     { q: "Data cap", a: "None" },
